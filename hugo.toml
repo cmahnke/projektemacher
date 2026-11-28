@@ -432,3 +432,7 @@ enableRobotsTXT = true
 
 [params.robots]
   llmsTXT = true
+
+[params.oai]
+  endpoint = 'https://static.projektemacher.org/services/oai/oai.php'
+  adminEmail = 'projektemacher@projektemacher.org'

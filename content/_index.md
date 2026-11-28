@@ -3,6 +3,7 @@ outputs:
   - iiif-collection
   - html
   - rss
+  - oai-data
 cascade:
   - target:
       kind: 'page'
