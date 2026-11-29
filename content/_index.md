@@ -4,7 +4,16 @@ outputs:
   - html
   - rss
   - oai-data
+  - rs-description
+  - rs-capabilitylist
+  - rs-resourcelist
 cascade:
+  - target:
+      kind: 'section'
+      path: '/post/**'
+    outputs:
+      - rs-capabilitylist
+      - rs-resourcelist
   - target:
       kind: 'page'
       path: '/privacy'
