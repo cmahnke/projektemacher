@@ -129,7 +129,7 @@ enableRobotsTXT = true
     [[module.mounts]]
       source = "blogs/never-built/content"
       target = "content/post/never-built"
-      files = ['! /**/*.jxl', '! /**/*.jpg']
+      files = ['! /**/*.jxl', '! /**/*.jpg', '! /404.md']
 
     [[module.mounts]]
       source = "blogs/plastikwarenfabrik/content"
