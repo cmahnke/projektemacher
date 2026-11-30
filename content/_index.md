@@ -3,10 +3,10 @@ outputs:
   - iiif-collection
   - html
   - rss
-  - oai-data
   - rs-description
   - rs-capabilitylist
   - rs-resourcelist
+  - rs-well-known
 cascade:
   - target:
       kind: 'section'

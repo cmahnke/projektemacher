@@ -311,6 +311,19 @@ enableRobotsTXT = true
     isPlainText = true
     notAlternative = true
 
+  # ResourceSync well-known URI (ANSI/NISO Z39.99-2017 §6.3.2). Same
+  # Source Description as the theme's 'rs-description' output
+  # ('/resourcesync.xml'), generated from 'layouts/home.rs-well-known.xml'
+  # so the two can never drift apart. Enabled on the home page in
+  # 'content/_index.md'.
+  [outputFormats.rs-well-known]
+    mediaType = "application/xml"
+    baseName = "resourcesync"
+    path = ".well-known"
+    isPlainText = true
+    isHTML = false
+    notAlternative = true
+
   [outputFormats.print]
     mediaType = "text/html"
     baseName = "print"
@@ -432,7 +445,3 @@ enableRobotsTXT = true
 
 [params.robots]
   llmsTXT = true
-
-[params.oai]
-  endpoint = 'https://static.projektemacher.org/services/oai/oai.php'
-  adminEmail = 'projektemacher@projektemacher.org'

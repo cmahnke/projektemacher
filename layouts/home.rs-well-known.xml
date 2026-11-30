@@ -1,0 +1,24 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- /* ResourceSync well-known URI (ANSI/NISO Z39.99-2017 §6.3.2): the Source
+       Description is also published at '/.well-known/resourcesync' (extensionless).
+       Byte-identical in meaning to the theme's 'home.rs-description.xml'
+       ('/resourcesync.xml') — both are generated at build time from the live
+       section/capability-list state, so they can never drift apart. */}}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/">
+  <rs:md capability="description" />
+{{- with .OutputFormats.Get "rs-capabilitylist" }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <rs:md capability="capabilitylist" />
+  </url>
+{{- end }}
+{{- range where site.Sections "Section" "post" -}}
+  {{- with .OutputFormats.Get "rs-capabilitylist" -}}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <rs:md capability="capabilitylist" />
+  </url>
+  {{- end -}}
+{{- end }}
+</urlset>
