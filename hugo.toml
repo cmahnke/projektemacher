@@ -119,7 +119,7 @@ enableRobotsTXT = true
     [[module.mounts]]
       source = "blogs/christianmahnke/content"
       target = "content/post/christianmahnke"
-      files = ['! /**/*.jxl', '! /**/*.jpg']
+      files = ['! /**/*.jxl', '! /**/*.jpg', '! /_index.md', '! /_index.en.md']
 
     [[module.mounts]]
       source = "blogs/merch.projektemacher/content"
