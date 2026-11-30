@@ -1,0 +1,56 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- /* Site override of themes/projektemacher-base/layouts/home.rs-capabilitylist.xml.
+       ResourceSync Capability List (capability="capabilitylist", §9 of
+       ANSI/NISO Z39.99-2017). Enumerates the capabilities supported for
+       the single set of resources (the 'post' section). The 'up' link
+       (mandatory) points at the Source Description, which is the
+       'rs-description' output on the home page. Only the Resource List
+       capability is implemented; the Change List, Resource Dump and
+       Change Dump capabilities of the spec are not.
+       Multi-set: the site-wide set advertises this home Capability List's
+       own resourcelist; each section that enables the per-section outputs
+       AND has at least one resource under the dual filter (archive filter,
+       then has-manifest subset) contributes one entry. Empty sections are
+       hidden, mirroring home.rs-description.xml. */}}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/">
+{{- with .OutputFormats.Get "rs-description" }}
+  <rs:ln rel="up" href="{{ .Permalink }}" />
+{{- end }}
+  <rs:md capability="capabilitylist" />
+{{- with .OutputFormats.Get "rs-resourcelist" }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <rs:md capability="resourcelist" />
+  </url>
+{{- end }}
+{{- range where site.Sections "Section" "post" -}}
+  {{/* Dual filter per section (archive filter, then has-manifest subset),
+       same logic as layouts/section.rs-resourcelist.xml. */}}
+  {{- $cand := (partial "blog-posts.html" (dict "context" . "type" "archive")).ByDate -}}
+  {{- $sectionDir := strings.TrimPrefix "/" .File.Dir -}}
+  {{- $sectionDir = strings.TrimSuffix "/" $sectionDir -}}
+  {{- $candFiltered := slice -}}
+  {{- range $cand -}}
+    {{- if hasPrefix (strings.TrimPrefix "/" .File.Dir) (printf "%s/" $sectionDir) -}}
+      {{- $candFiltered = $candFiltered | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $cand = $candFiltered -}}
+  {{- $candFiltered = slice -}}
+  {{- range $cand -}}
+    {{- if partial "functions/iiif/has-manifest.html" . -}}
+      {{- $candFiltered = $candFiltered | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $cand = $candFiltered -}}
+  {{- if gt (len $cand) 0 -}}
+    {{- with .OutputFormats.Get "rs-capabilitylist" -}}
+    <url>
+      <loc>{{ .Permalink }}</loc>
+      <rs:md capability="capabilitylist" />
+    </url>
+    {{- end -}}
+  {{- end -}}
+{{- end }}
+</urlset>

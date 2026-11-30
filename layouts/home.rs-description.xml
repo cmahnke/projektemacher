@@ -1,0 +1,50 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- /* Site override of themes/projektemacher-base/layouts/home.rs-description.xml.
+       ResourceSync Source Description (capability="description", §8 of
+       ANSI/NISO Z39.99-2017). Enumerates the Capability Lists of this
+       source, one per set of resources. The site-wide set advertises this
+       home Capability List; each section that enables the per-section
+       outputs (see section.rs-*.xml) AND has at least one resource under
+       the dual filter (archive filter, then has-manifest subset) contributes
+       one entry. Empty sections are hidden so harvesters never follow a
+       pointer to an empty <urlset>. All documents are static build output
+       (no live freshness required). */}}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/">
+  <rs:md capability="description" />
+{{- with .OutputFormats.Get "rs-capabilitylist" }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <rs:md capability="capabilitylist" />
+  </url>
+{{- end }}
+{{- range where site.Sections "Section" "post" -}}
+  {{/* Dual filter per section (archive filter, then has-manifest subset),
+       same logic as layouts/section.rs-resourcelist.xml. */}}
+  {{- $cand := (partial "blog-posts.html" (dict "context" . "type" "archive")).ByDate -}}
+  {{- $sectionDir := strings.TrimPrefix "/" .File.Dir -}}
+  {{- $sectionDir = strings.TrimSuffix "/" $sectionDir -}}
+  {{- $candFiltered := slice -}}
+  {{- range $cand -}}
+    {{- if hasPrefix (strings.TrimPrefix "/" .File.Dir) (printf "%s/" $sectionDir) -}}
+      {{- $candFiltered = $candFiltered | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $cand = $candFiltered -}}
+  {{- $candFiltered = slice -}}
+  {{- range $cand -}}
+    {{- if partial "functions/iiif/has-manifest.html" . -}}
+      {{- $candFiltered = $candFiltered | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $cand = $candFiltered -}}
+  {{- if gt (len $cand) 0 -}}
+    {{- with .OutputFormats.Get "rs-capabilitylist" -}}
+    <url>
+      <loc>{{ .Permalink }}</loc>
+      <rs:md capability="capabilitylist" />
+    </url>
+    {{- end -}}
+  {{- end -}}
+{{- end }}
+</urlset>

@@ -1,0 +1,70 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- /* Site override of themes/projektemacher-base/layouts/home.rs-resourcelist.xml.
+       ResourceSync Resource List (capability="resourcelist").
+       A snapshot of the blog posts at build time;
+       the mandatory 'at' attribute says when that snapshot was taken
+       (build time, in UTC). Each loc carries the external blog URL
+       (link and linkPrefix from the blog pages, same resolution as
+       layouts/archive.html) instead of the local Permalink. Page
+       selection applies the archive filter FIRST
+       (layouts/_partials/blog-posts.html with type "archive": displayinlist,
+       metaPage and date exclusions plus blog-level 'archive false'), THEN the
+       IIIF has-manifest subset. Each resource carries only loc and an
+       optional lastmod (same format as layouts/sitemap.xml); no fixity
+       (hash, length) is computed. Static build output only; no PHP. */}}
+{{- $pages := (partial "blog-posts.html" (dict "context" . "type" "archive")).ByDate -}}
+{{/* Restrict to IIIF entities (has-manifest) after the archive filter:
+     resources that have no manifest URL must not appear here even when
+     they sit in the post section (PDF and screenshot pages). */}}
+{{- $filtered := slice -}}
+{{- range $pages -}}
+  {{- if partial "functions/iiif/has-manifest.html" . -}}
+    {{- $filtered = $filtered | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages = $filtered -}}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/">
+{{- with .OutputFormats.Get "rs-capabilitylist" }}
+  <rs:ln rel="up" href="{{ .Permalink }}" />
+{{- end }}
+  <rs:md capability="resourcelist"
+         at="{{ now.Format "2006-01-02T15:04:05Z07:00" }}" />
+{{- range $pages }}
+  {{/* External URL resolution verbatim from layouts/archive.html:111-148,
+       except the nil-linkPrefix fallback uses the absolute Permalink
+       (ResourceSync loc must be absolute). */}}
+  {{- $dir := strings.Substr (string (path.Dir .Path)) 1 -}}
+  {{- $dir = split $dir "/" -}}
+  {{- $postLink := "" -}}
+  {{- $linkPrefix := "" -}}
+  {{- $prefix := index $dir 1 -}}
+  {{- $blogPage := site.GetPage (printf "/%s" (delimit (slice "blog" $prefix) "/")) -}}
+  {{- if eq (printf "%T" $blogPage) "*page.nopPage" -}}
+    {{- $blogPage = site.GetPage "/blog/projektemacher/index.md" -}}
+    {{- $prefix = "projektemacher" -}}
+  {{- end -}}
+  {{- if ($blogPage.Param "linkPrefix") -}}
+    {{- $linkPrefix = $blogPage.Param "linkPrefix" -}}
+  {{- else -}}
+    {{- $linkPrefix = $blogPage.Param "link" -}}
+  {{- end -}}
+  {{- $postLinkSuffix := split (strings.Substr (string .Path) 1) "/" -}}
+  {{- if eq (len $dir) 2 -}}
+    {{- $postLinkSuffix = last (sub (len $postLinkSuffix) 0) $postLinkSuffix -}}
+  {{- else -}}
+    {{- $postLinkSuffix = last (sub (len $postLinkSuffix) 2) $postLinkSuffix -}}
+  {{- end -}}
+  {{- $postLink = delimit $postLinkSuffix "/" -}}
+  {{- $postLink = replaceRE "^(.*/)\\w*\\..*$" "$1" $postLink -}}
+  {{- $postLink = printf "%s%s" $linkPrefix $postLink -}}
+  {{/* This is a hack, empty $linkPrefix means this site */}}
+  {{- if eq $linkPrefix nil -}}
+    {{- $postLink = .Permalink -}}
+  {{- end -}}
+  <url>
+    <loc>{{ $postLink }}</loc>{{ if not .Lastmod.IsZero }}
+    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}
+  </url>
+{{- end }}
+</urlset>
