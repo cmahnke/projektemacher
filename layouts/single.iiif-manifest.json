@@ -1,0 +1,63 @@
+{{- /*
+  Site-level override of themes/projektemacher-base/layouts/single.iiif-manifest.json.
+  The theme template evaluates functions/iiif/is-leaflet.html (nil-`where`
+  on pages without params.resources) and then iiif/3/manifest.json ->
+  iiif/3/common.json -> iiif/3/thumbnail.json, which fails when a preview
+  image resource has a nil MediaType (e.g. .jxl derivatives absent in the
+  central build).
+
+  Skip every page except /logo (the only site page that legitimately
+  ships a IIIF manifest), rendering a minimal empty manifest instead of
+  delegating to the theme partials. No leaflet handling anywhere.
+*/ -}}
+{{- if eq .Path "/logo" -}}
+  {{- /* Single-canvas manifest against the bundled img001 Image Service (info.json: 5324x3260) */ -}}
+  {{- $width := 5324 -}}
+  {{- $height := 3260 -}}
+  {{- $imageServiceId := printf "%s%s" .Permalink "img001" -}}
+  {{- $imageId := printf "%s%s" $imageServiceId "/full/full/0/default.jpg" -}}
+  {{- $canvasId := printf "%scanvas/img001" .Permalink -}}
+  {{- $annId := printf "%sannotation/img001" .Permalink -}}
+  {{- $canvas := dict
+    "id" $canvasId
+    "type" "Canvas"
+    "label" (dict "none" (slice "img001"))
+    "width" $width
+    "height" $height
+    "items" (slice
+      (dict
+        "id" $annId
+        "type" "AnnotationPage"
+        "items" (slice
+          (dict
+            "id" (printf "%s/image" $annId)
+            "type" "Annotation"
+            "motivation" "painting"
+            "body" (dict
+              "id" $imageId
+              "type" "Image"
+              "format" "image/jpeg"
+              "width" $width
+              "height" $height
+              "service" (slice
+                (dict
+                  "id" $imageServiceId
+                  "type" "ImageService2"
+                  "profile" (slice "level0"))))
+            "target" $canvasId)))) -}}
+  {{- $manifest := dict
+    "@context" "http://iiif.io/api/presentation/3/context.json"
+    "id" (printf "%smanifest.json" .Permalink)
+    "type" "Manifest"
+    "label" (dict "none" (slice (default "Logo" .Title)))
+    "items" (slice $canvas) -}}
+  {{- $manifest | jsonify -}}
+{{- else -}}
+  {{- $manifest := dict
+    "@context" "http://iiif.io/api/presentation/3/context.json"
+    "id" (printf "%smanifest.json" .Permalink)
+    "type" "Manifest"
+    "label" (dict "none" (slice (default "Manifest" .Title)))
+    "items" (slice) -}}
+  {{- $manifest | jsonify -}}
+{{- end -}}

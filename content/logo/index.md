@@ -1,6 +1,7 @@
 ---
 title: Über das Logo
 slug: logo
+outputs: [html, iiif-manifest]
 params:
   displayinlist: false
   metaPage: true

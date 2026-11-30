@@ -1,11 +1,17 @@
 {{- /*
   Site-level override of themes/projektemacher-base/layouts/section.iiif-manifest.json.
-  The theme template delegates to functions/iiif/is-leaflet.html, which runs
+
+  The theme template evaluates functions/iiif/is-leaflet.html, which runs
   `where .Params.resources` unguarded and crashes with "can't iterate over
   <nil>" on sections whose child pages lack params.resources (e.g. the
   resourceless meta pages about/links/timeline under blaufusstoelpel).
-  Blog sections only declare iiif-collection, never iiif-manifest, so render
-  a minimal empty manifest instead of delegating to the theme partials.
+  That partial then chains into iiif/3/manifest.json -> iiif/3/common.json
+  -> iiif/3/thumbnail.json, which fails when a preview image resource has
+  a nil MediaType.
+
+  No site-level site override may evaluate leaflet dispatch: blog sections
+  only declare iiif-collection, never iiif-manifest, so render a minimal
+  empty manifest instead of delegating to the theme partials.
 */ -}}
 {{- $manifest := dict
   "@context" "http://iiif.io/api/presentation/3/context.json"
