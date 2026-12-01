@@ -1,0 +1,141 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- /* Unqualified Dublin Core (oai_dc) record for a single post.
+       One DC file per post ('<post>/dc.xml'), emitted by the 'dc-xml'
+       output format (see 'content/_index.md' cascade and 'hugo.toml').
+       Served from this site; ResourceSync Resource Lists link to it
+       via 'rs:ln rel="describedby"' (ANSI/NISO Z39.99-2017 §14.5).
+       Field mapping restored from themes/projektemacher-base commit
+       ee43aa2b ('services/oai/lib/render.php:oaiRenderRecord' +
+       'home.oai-data.json'), adapted to a static per-post file:
+       title/date/type/language/identifier are always emitted; the
+       rest only when non-empty (oai_dc tolerates both).
+       Identifier is the external landing URL (same resolution as
+       'layouts/archive.html'); the IIIF manifest is emitted as the
+       first dc:relation, externalized via the blog linkPrefix. */}}
+
+{{- /* External landing URL — archive.html resolution, except the
+       nil-linkPrefix fallback uses the absolute Permalink so
+       dc:identifier is always absolute. */}}
+{{- $dir := strings.Substr (string (path.Dir .Path)) 1 -}}
+{{- $dir = split $dir "/" -}}
+{{- $linkPrefix := "" -}}
+{{- $prefix := index $dir 1 -}}
+{{- $blogPage := site.GetPage (printf "/%s" (delimit (slice "blog" $prefix) "/")) -}}
+{{- if eq (printf "%T" $blogPage) "*page.nopPage" -}}
+  {{- $blogPage = site.GetPage "/blog/projektemacher/index.md" -}}
+  {{- $prefix = "projektemacher" -}}
+{{- end -}}
+{{- if ($blogPage.Param "linkPrefix") -}}
+  {{- $linkPrefix = $blogPage.Param "linkPrefix" -}}
+{{- else -}}
+  {{- $linkPrefix = $blogPage.Param "link" -}}
+{{- end -}}
+{{- $postLinkSuffix := split (strings.Substr (string .Path) 1) "/" -}}
+{{- if eq (len $dir) 2 -}}
+  {{- $postLinkSuffix = last (sub (len $postLinkSuffix) 0) $postLinkSuffix -}}
+{{- else -}}
+  {{- $postLinkSuffix = last (sub (len $postLinkSuffix) 2) $postLinkSuffix -}}
+{{- end -}}
+{{- $postLink := delimit $postLinkSuffix "/" -}}
+{{- $postLink = replaceRE "^(.*/)\\w*\\..*$" "$1" $postLink -}}
+{{- $postLink = printf "%s%s" $linkPrefix $postLink -}}
+{{- if eq $linkPrefix nil -}}
+  {{- $postLink = .Permalink -}}
+{{- end -}}
+
+{{- /* External IIIF manifest URL: linkPrefix + post suffix +
+       'manifest.json'. Own posts resolve to the local manifest. */}}
+{{- $manifestURL := "" -}}
+{{- if eq $linkPrefix nil -}}
+  {{- with .OutputFormats.Get "iiif-manifest" -}}
+    {{- $manifestURL = .Permalink -}}
+  {{- end -}}
+{{- else -}}
+  {{- if partial "functions/iiif/has-manifest.html" . -}}
+    {{- $manifestURL = printf "%smanifest.json" $postLink -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* DC type from params.itemType (restored type-map partial). */}}
+{{- $dcType := partial "functions/dc/type-map.html" . -}}
+
+{{- /* Tags → dc:subject (verbatim, order-stable, dedup'd). */}}
+{{- $subjects := slice -}}
+{{- range .Params.tags -}}
+  {{- $t := printf "%v" . -}}
+  {{- if and (ne $t "") (not (in $subjects $t)) -}}
+    {{- $subjects = $subjects | append $t -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Coverage from the shared IIIF extractor; years join places. */}}
+{{- $cov := partial "functions/iiif/coverage.html" . -}}
+{{- $coverage := slice -}}
+{{- range $cov.places -}}
+  {{- if not (in $coverage .) }}{{ $coverage = $coverage | append . }}{{ end -}}
+{{- end -}}
+{{- range $cov.years -}}
+  {{- if not (in $coverage .) }}{{ $coverage = $coverage | append . }}{{ end -}}
+{{- end -}}
+{{- range $cov.addresses -}}
+  {{- if not (in $coverage .) }}{{ $coverage = $coverage | append . }}{{ end -}}
+{{- end -}}
+{{- range $cov.coordinates -}}
+  {{- if not (in $coverage .) }}{{ $coverage = $coverage | append . }}{{ end -}}
+{{- end -}}
+
+{{- $relations := slice -}}
+{{- with .Params.wikidata -}}
+  {{- if reflect.IsSlice . -}}
+    {{- range . }}{{ $relations = $relations | append (printf "%v" .) }}{{ end -}}
+  {{- else }}
+    {{- $relations = $relations | append (printf "%v" .) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $rights := "" -}}
+{{- with .Params.iiif -}}
+  {{- $rights = printf "%v" (index . "rights" | default "") -}}
+{{- end -}}
+{{- $source := printf "%v" (.Params.source | default "") -}}
+
+<metadata>
+  <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+{{- with .Title }}
+    <dc:title>{{ . }}</dc:title>
+{{- end }}
+{{- with .Date }}
+    <dc:date>{{ .Format "2006-01-02" }}</dc:date>
+{{- end }}
+{{- with $postLink }}
+    <dc:identifier>{{ . }}</dc:identifier>
+{{- end }}
+{{- with $dcType }}
+    <dc:type>{{ . }}</dc:type>
+{{- end }}
+{{- with .Language.Lang }}
+    <dc:language>{{ . }}</dc:language>
+{{- end }}
+{{- with .Description }}
+    <dc:description>{{ . }}</dc:description>
+{{- end }}
+{{- range $subjects }}
+    <dc:subject>{{ . }}</dc:subject>
+{{- end }}
+{{- range $coverage }}
+    <dc:coverage>{{ . }}</dc:coverage>
+{{- end }}
+{{- with $rights }}
+    <dc:rights>{{ . }}</dc:rights>
+{{- end }}
+{{- with $source }}
+    <dc:source>{{ . }}</dc:source>
+{{- end }}
+{{- with $manifestURL }}
+    <dc:relation>{{ . }}</dc:relation>
+{{- end }}
+{{- range $relations }}
+    <dc:relation>{{ . }}</dc:relation>
+{{- end }}
+  </oai_dc:dc>
+</metadata>

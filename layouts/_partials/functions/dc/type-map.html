@@ -1,0 +1,32 @@
+{{- /*
+  Maps a post's `params.itemType` to a Dublin Core Type (DCMI),
+  the only type vocabulary unqualified `oai_dc` can carry honestly.
+  Restored from themes/projektemacher-base (commit ee43aa2b, removed
+  in 77abb035 when the OAI-PMH endpoint was retired) — the DC field
+  mapping now lives in 'layouts/single.dc.xml'.
+
+  Input: page (expects `.Params.itemType`).
+  Output: one of the 12 DCMI types; unknown/missing falls back to "Text"
+  (the historical default of the OAI renderer).
+
+  Current map covers the itemTypes used in the measured corpus
+  (`book`, `postcard`, `hanger`, `3d`, `frame`, `single`, `work`)
+  and the DCMI-defined `Image`/`Text` cluster.
+*/ -}}
+{{- $map := dict
+  "book" "Text"
+  "postcard" "Image"
+  "hanger" "Text"
+  "3d" "PhysicalObject"
+  "frame" "Image"
+  "single" "Text"
+  "work" "Text"
+  "image" "Image"
+  "text" "Text"
+-}}
+{{- $itemType := "" -}}
+{{- with .Params.itemType -}}
+  {{- $itemType = printf "%v" . | lower -}}
+{{- end -}}
+{{- $dcType := index $map $itemType | default "Text" -}}
+{{- return $dcType -}}

@@ -311,6 +311,19 @@ enableRobotsTXT = true
     isPlainText = true
     notAlternative = true
 
+  # Unqualified Dublin Core XML (oai_dc) — one file per post at
+  # '<post>/dc.xml', emitted by 'layouts/single.dc.xml'. Served from
+  # this site; ResourceSync Resource Lists link to it via
+  # 'rs:ln rel="describedby"' (ANSI/NISO Z39.99-2017 §14.5).
+  # The IIIF manifest is linked as 'rel="alternate"' instead and is
+  # served from the external blog origin.
+  [outputFormats.dc-xml]
+    mediaType = "application/xml"
+    baseName = "dc"
+    isPlainText = true
+    isHTML = false
+    notAlternative = true
+
   # ResourceSync well-known URI (ANSI/NISO Z39.99-2017 §6.3.2). Same
   # Source Description as the theme's 'rs-description' output
   # ('/resourcesync.xml'), generated from 'layouts/home.rs-well-known.xml'

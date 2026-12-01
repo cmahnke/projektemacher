@@ -70,9 +70,30 @@
   {{- if eq $linkPrefix nil -}}
     {{- $postLink = .Permalink -}}
   {{- end -}}
+  {{- /* Local DC file (this site) and external IIIF manifest.
+         DC is 'describedby' (§14.5), manifest is 'alternate' (§14.3).
+         DC href uses the local page Permalink; manifest href uses the
+         external post link. Each link is only emitted when the
+         corresponding output format exists for the page. */}}
+  {{- $dcURL := "" -}}
+  {{- with .OutputFormats.Get "dc-xml" -}}
+    {{- $dcURL = .Permalink -}}
+  {{- end -}}
+  {{- $manifestURL := "" -}}
+  {{- if eq $linkPrefix nil -}}
+    {{- with .OutputFormats.Get "iiif-manifest" -}}
+      {{- $manifestURL = .Permalink -}}
+    {{- end -}}
+  {{- else -}}
+    {{- if partial "functions/iiif/has-manifest.html" . -}}
+      {{- $manifestURL = printf "%smanifest.json" $postLink -}}
+    {{- end -}}
+  {{- end -}}
   <url>
     <loc>{{ $postLink }}</loc>{{ if not .Lastmod.IsZero }}
-    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}
+    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}{{ with $dcURL }}
+    <rs:ln rel="describedby" href="{{ . }}" type="application/xml" />{{ end }}{{ with $manifestURL }}
+    <rs:ln rel="alternate" href="{{ . }}" type="application/ld+json" />{{ end }}
   </url>
 {{- end }}
 </urlset>

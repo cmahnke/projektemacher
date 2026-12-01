@@ -16,6 +16,11 @@ cascade:
       - rs-resourcelist
   - target:
       kind: 'page'
+      path: '/post/**'
+    outputs:
+      - dc-xml
+  - target:
+      kind: 'page'
       path: '/privacy'
     params:
       sitemap:
