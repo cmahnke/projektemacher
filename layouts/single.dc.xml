@@ -52,7 +52,7 @@
   {{- end -}}
 {{- else -}}
   {{- if partial "functions/iiif/has-manifest.html" . -}}
-    {{- $manifestURL = printf "%smanifest.json" $postLink -}}
+    {{- $manifestURL = printf "%s/manifest.json" (strings.TrimSuffix "/" $postLink) -}}
   {{- end -}}
 {{- end -}}
 
