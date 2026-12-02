@@ -1,0 +1,56 @@
+{{- /* Site override of themes/projektemacher-base/layouts/robots.txt.
+       Keeps the theme's disallow/sitemap/LLMS blocks. ResourceSync
+       Sitemap entries (§6.3.4) advertise only live per-blog sets —
+       same dual filter as home.rs-description.xml /
+       home.rs-capabilitylist.xml — so §6.3.4, the well-known Source
+       Description (/.well-known/resourcesync) and the Capability
+       List enumerate the same sets. */}}
+User-agent: *
+{{- $disallowed := union (where .Data.Pages "Params.robotsdisallow" true) (where .Pages "Params.sitemap_exclude" "eq" true) -}}
+
+{{- $disallowedExtensions := slice "/*.bib$" "/*.json$" "/*.xml$" -}}
+
+{{ range $disallowed }}
+Disallow: {{ .RelPermalink }}
+{{ end }}
+{{ range $disallowedExtensions }}
+Disallow: {{ . }}
+{{ end }}
+Sitemap: {{ "sitemap.xml" | absLangURL }}
+{{- with site.Home.OutputFormats.Get "rs-resourcelist" -}}
+Sitemap: {{ .Permalink }}
+{{- end -}}
+{{- range where site.Sections "Section" "post" -}}
+  {{- $cand := (partial "blog-posts.html" (dict "context" . "type" "archive")).ByDate -}}
+  {{- $sectionDir := strings.TrimPrefix "/" .File.Dir -}}
+  {{- $sectionDir = strings.TrimSuffix "/" $sectionDir -}}
+  {{- $candFiltered := slice -}}
+  {{- range $cand -}}
+    {{- if hasPrefix (strings.TrimPrefix "/" .File.Dir) (printf "%s/" $sectionDir) -}}
+      {{- $candFiltered = $candFiltered | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $cand = $candFiltered -}}
+  {{- $candFiltered = slice -}}
+  {{- range $cand -}}
+    {{- if partial "functions/iiif/has-manifest.html" . -}}
+      {{- $candFiltered = $candFiltered | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $cand = $candFiltered -}}
+  {{- if gt (len $cand) 0 -}}
+    {{- with .OutputFormats.Get "rs-resourcelist" -}}
+Sitemap: {{ .Permalink }}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{/* See https://discourse.gohugo.io/t/support-for-llms-txt-standard-for-ai-crawlers/53782/3 */}}
+
+{{/* LLMS */}}
+{{- $llmsGoTXT := resources.Get "llms.go.txt" -}}
+{{- if and $llmsGoTXT site.Params.robots.llmsTXT -}}
+  {{- $llmsTXT := $llmsGoTXT | resources.ExecuteAsTemplate "llms.txt" . -}}
+  {{- with $llmsTXT.Permalink -}}
+llms-txt: {{ . }}
+  {{- end -}}
+{{- end -}}
