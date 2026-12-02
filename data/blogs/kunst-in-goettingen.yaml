@@ -1,0 +1,19 @@
+name: kunst-in-goettingen
+date: 2021-03-28 10:41:14+01:00
+draft: true
+title:
+  de: Kunst in Göttingen
+  en: Kunst in Göttingen
+description:
+  de: Künstler und Kunst aus und in Göttingen
+  en: Artists and art from and in Göttingen
+body:
+  de: Wird im Frühjahr 2028 gestartet.
+  en: Will be launched in Spring 2028.
+screenshot: blog/kunst-in-goettingen/screenshot.png
+params:
+  link: https://art.goettingen.xyz
+  status: planned
+  private: true
+  lang:
+  - de

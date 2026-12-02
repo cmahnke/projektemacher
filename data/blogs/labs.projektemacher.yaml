@@ -1,0 +1,20 @@
+name: labs.projektemacher
+date: 2021-04-28 10:41:14+01:00
+title:
+  de: Projektemacher Labs
+  en: Projektemacher Labs
+description:
+  de: Experimente zu Inhalten und Blogs
+  en: Experiments on media types and blogs
+body:
+  de: Im Lab werden neue Inhaltstypen ausprobiert und dann auf bestehende Blogs ausgerollt...
+  en: In the lab implementations of new content types are tried out and then rolled out to existing blogs ...
+screenshot: blog/labs.projektemacher/screenshot.png
+params:
+  link: https://labs.projektemacher.org/
+  archive: false
+  news: false
+  displayinlist: false
+  lang:
+  - de
+  - en

@@ -1,0 +1,18 @@
+name: backsteinexpressionismus
+date: 2020-09-30 18:25:07+02:00
+title:
+  de: Backsteinexpressionismus
+  en: Backsteinexpressionismus
+description:
+  de: Backsteinexpressionismus in alten Ansichten
+  en: Old illustrations of brick expressionism
+body:
+  de: In den 20er Jahren gab es eine ungewöhnlichen Architekturstil, der mich immer schon fasziniert hat...
+  en: In the 20ies there was an unusual architectural style that always fascinated me...
+screenshot: blog/backsteinexpressionismus/screenshot.png
+params:
+  link: https://backsteinexpressionismus.projektemacher.org/
+  status: active
+  lang:
+  - de
+  - en

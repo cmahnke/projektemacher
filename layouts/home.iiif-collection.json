@@ -1,6 +1,6 @@
 {{- $manifest := "collection.json" -}}
 {{- $pages := where site.Pages "Kind" "section" -}}
-{{- range site.Sites -}}
+{{- range hugo.Sites -}}
   {{- $pages = $pages | union (where .Pages "Kind" "section") -}}
 {{- end -}}
 

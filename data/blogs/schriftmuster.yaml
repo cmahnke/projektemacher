@@ -1,0 +1,18 @@
+name: schriftmuster
+date: 2020-10-10 14:49:14+02:00
+title:
+  de: Schriftmuster
+  en: Vorsatzpapier
+description:
+  de: Dieses Blog präsentiert alte Schriftmuster
+  en: This blog presents old type tables
+body:
+  de: Vor den Zeiten von DTP und [Google fonts](https://fonts.google.com/) gab es Bücher voll mit Schriftbeispielen...
+  en: Before the age of desktop publishing and [Google fonts](https://fonts.google.com/) there where type tables...
+screenshot: blog/schriftmuster/screenshot.png
+params:
+  link: https://schriftmuster.projektemacher.org/
+  status: active
+  lang:
+  - de
+  - en

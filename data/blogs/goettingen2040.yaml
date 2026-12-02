@@ -1,0 +1,20 @@
+name: goettingen2040
+date: 2020-10-02 18:45:20+02:00
+draft: true
+title:
+  de: Göttingen
+  en: Göttingen
+description:
+  de: Göttingen im Jahr 2040
+  en: Göttingen in 20404
+body:
+  de: Wird im Frühjahr 2028 gestartet.
+  en: Will be launched in spring 2028.
+screenshot: blog/goettingen2040/screenshot.png
+params:
+  link: https://2040.goettingen.xyz
+  status: planned
+  private: true
+  lang:
+  - de
+  - en

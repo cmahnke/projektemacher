@@ -1,0 +1,22 @@
+name: merch.projektemacher
+date: 2022-10-26 06:41:14+01:00
+entryType: site
+title:
+  de: Projektemacher Merch
+  en: Projektemacher Merch
+description:
+  de: Produktentwürfe aus meinen Sammlungen
+  en: Product designs for my collections
+body:
+  de: Hier werden verschieden Produktentwürfe präsentiert...
+  en: Various product designs are presented here...
+screenshot: blog/merch.projektemacher/screenshot.png
+params:
+  link: https://merch.projektemacher.org/
+  itemType: site
+  archive: true
+  news: true
+  displayinlist: false
+  lang:
+  - de
+  - en

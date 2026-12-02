@@ -1,0 +1,26 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- /* Aggregated Dublin Core document ('<records><record path="…">'
+       with one oai_dc <metadata> block per post page, rendered by
+       '_partials/dc/record.html'). scripts/split-dc.py splits this file —
+       and its '/en/' counterpart — into per-post 'dc.xml' files next to
+       the posts, which the ResourceSync Resource Lists link via
+       'rs:ln rel="describedby"' (ANSI/NISO Z39.99-2017 §14.5). The
+       'path' attribute is the page's RelPermalink and is consumed by the
+       splitter only. The record set covers every post page ('Section'
+       "post"); the Resource List gate decides publication. Static build
+       output; no PHP — this replaces the historic oai-data.json +
+       render.php flow. */ -}}
+<records>
+{{- range where site.RegularPages "Section" "post" }}
+  {{- /* The record path is the post's HTML directory (root-relative):
+         a page's RelPermalink points at its FIRST output — 'manifest.json'
+         for posts declaring iiif-manifest before html. */ -}}
+  {{- $path := .RelPermalink -}}
+  {{- with .OutputFormats.Get "html" -}}
+    {{- with .RelPermalink -}}{{- $path = . -}}{{- end -}}
+  {{- end -}}
+  <record path="{{ $path }}">
+{{- partial "dc/record.html" . }}
+  </record>
+{{- end }}
+</records>

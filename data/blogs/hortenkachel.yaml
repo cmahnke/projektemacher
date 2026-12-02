@@ -1,0 +1,19 @@
+name: hortenkachel
+date: 2020-10-09 09:41:14+02:00
+draft: true
+title:
+  de: Hortenkachel
+  en: Hortenkachel
+description:
+  de: Wir basteln uns eine Hortenkachel
+  en: Wir basteln uns eine Hortenkachel
+body:
+  de: Wird im Sommer 2026 gestartet.
+  en: Will be launched in Summer 2026.
+screenshot: blog/hortenkachel/screenshot.png
+params:
+  link: null
+  status: planned
+  private: true
+  lang:
+  - de

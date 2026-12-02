@@ -1,0 +1,27 @@
+{{- /*
+  ResourceSync <url> entries for a filtered post slice (used by the
+  site-wide and the per-blog Resource Lists). Per entry:
+  - loc = the post's landing URL (layouts/_partials/functions/post-link.html),
+    never the dc.xml URL;
+  - lastmod when known (same format as layouts/sitemap.xml);
+  - rs:ln rel="describedby" → up to three descriptions when they exist:
+    the local dc.xml next to the post's HTML page (written by
+    scripts/split-dc.py), the origin-served linkedart.json and
+    codemeta.json (§14.5 allows multiple descriptions per resource) —
+    omitted when absent (no stray references);
+  - rs:ln rel="alternate" → the origin-served IIIF manifest and METS
+    document, each only when the post enables the corresponding output.
+  Input: the filtered page slice.
+*/ -}}
+{{- range . }}
+  {{- $urls := partial "functions/post-link.html" . -}}
+  <url>
+    <loc>{{ $urls.link }}</loc>{{ if not .Lastmod.IsZero }}
+    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}{{ with $urls.dc }}
+    <rs:ln rel="describedby" href="{{ . }}" type="application/xml" />{{ end }}{{ with $urls.linkedart }}
+    <rs:ln rel="describedby" href="{{ . }}" type="application/ld+json" />{{ end }}{{ with $urls.codemeta }}
+    <rs:ln rel="describedby" href="{{ . }}" type="application/ld+json" />{{ end }}{{ with $urls.manifest }}
+    <rs:ln rel="alternate" href="{{ . }}" type="application/ld+json" />{{ end }}{{ with $urls.mets }}
+    <rs:ln rel="alternate" href="{{ . }}" type="application/xml" />{{ end }}
+  </url>
+{{- end -}}

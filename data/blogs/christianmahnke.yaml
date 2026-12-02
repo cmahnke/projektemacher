@@ -1,0 +1,22 @@
+name: christianmahnke
+date: 2021-04-28 10:41:14+01:00
+entryType: site
+title:
+  de: ChristianMahnke.de
+  en: ChristianMahnke.de
+description:
+  de: Über mich
+  en: About me
+body:
+  de: Meine eigene Homepage...
+  en: My personal homepage...
+screenshot: blog/christianmahnke/screenshot.png
+params:
+  link: https://christianmahnke.de/
+  itemType: site
+  archive: true
+  news: true
+  weight: 1
+  lang:
+  - de
+  - en

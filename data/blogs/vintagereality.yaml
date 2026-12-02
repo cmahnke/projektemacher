@@ -1,0 +1,17 @@
+name: vintagereality
+date: 2024-01-01 00:00:00+02:00
+title:
+  de: Vintage Reality
+  en: Vintage Reality
+description:
+  de: '"Virtuelle Realität" im 19. und 20. Jahrhundert'
+  en: 19th and 20th century "virtual reality"
+body:
+  de: 3D Bilder sind keine neue Erfindung - bereits Ende des 19. Jahrhunderts gab es 3D Betrachter…
+  en: 3D images are not a new invention - 3D viewers already existed at the end of the 19th century...
+screenshot: blog/vintagereality/screenshot.png
+params:
+  link: https://vintagereality.projektemacher.org/
+  status: active
+  lang:
+  - de

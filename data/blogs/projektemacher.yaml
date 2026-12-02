@@ -1,0 +1,21 @@
+name: projektemacher
+date: 2020-08-08 09:23:46+02:00
+title:
+  de: Projektemacher
+  en: Projektemacher
+description:
+  de: Überblog (dieses Blog)
+  en: Umbrella blog (this Blog)
+body:
+  de: '"Projektemacher" ist das Überblog um meine verschiedenen Blogprojekete unter einem Dach zusammenzuführen.'
+  en: '"Projektemacher" is the Überblog for my different projects.'
+screenshot: blog/projektemacher/screenshot.png
+params:
+  archive: true
+  news: true
+  link: https://projektemacher.org/
+  linkPrefix: ''
+  status: active
+  lang:
+  - de
+  - en

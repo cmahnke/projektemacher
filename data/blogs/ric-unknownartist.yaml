@@ -1,0 +1,19 @@
+name: ric-unknownartist
+date: 2019-03-27 19:30:39+00:00
+title:
+  de: Ric - An unknown artist
+  en: Ric - An unknown artist
+description:
+  de: Dieses Blog begibt sich auf die Spuren eines unbekannten Künstlers - Ric
+  en: This blog tries to help to solve the mystery „Who was Ric?“
+body:
+  de: '"Ric" hat in der zweiten Hälfte des 20. Jahrhunderts gewirkt und hat seine Druck nur mit "Ric" signiert. Das Blog stellt seine Werke vor und beteiligt sich an der internationalen Suche nach Ric''s Identität.'
+  en: '"Ric" worked in the second half of the 20th century and only signed his prints with "Ric". The blog presents his works and participates in the international search for Ric''s identity.'
+screenshot: blog/ric-unknownartist/screenshot.png
+params:
+  link: https://ric-unknownartist.projektemacher.org/
+  status: active
+  private: true
+  lang:
+  - en
+  - de

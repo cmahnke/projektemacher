@@ -1,0 +1,190 @@
+{{- /*
+  Shared post URL resolution — the single implementation used by the
+  ResourceSync documents (rs/set-entries.html, dc/record.html) and the
+  listing consumers (archive.html, archive.csv, posts.html, blogs.rss.xml,
+  page-url.html).
+
+  Mirrors layouts/_partials/page-url.html (proven in production): blog page
+  lookup via '/blog/<prefix>' with the '/blog/projektemacher' fallback,
+  'linkPrefix'/'link' params, landing URL = prefix + the post path minus
+  its first two segments ('post/<blog>'), no drop for this site's own
+  posts ('projektemacher'). Note: page-url.html's language-segment branch
+  is inert for this site (logical paths are language-independent, segment
+  1 is never 'en'/'de'), so it is not replicated here.
+
+  Hardened against the cases the inline copies got wrong:
+  - the prefix lookup is length-guarded (shallow announcement posts like
+    '/post/911tv' have a one-segment directory — the inline copies'
+    'index $dir 1' silently returned nil there);
+  - a missing blog page (nil OR nopPage) falls back to '/blog/projektemacher'
+    — by PATH form, which matches adapter-generated blog pages (the former
+    '/blog/projektemacher/index.md' file-form lookups stopped resolving);
+  - the landing URL falls back to the page's HTML permalink when no blog
+    prefix resolves or the suffix is empty — loc is never the dc.xml URL,
+    and dot-slugs ('post/christianmahnke.de') are not mangled by the old
+    filename-stripping regex;
+  - 'manifest' is the IIIF manifest URL: linkPrefix + '/manifest.json' when
+    the blog externalizes (gated by functions/iiif/has-manifest), the local
+    'iiif-manifest' output permalink otherwise, empty when the page has
+    none (no stray references);
+  - 'dc' is the local per-post dc.xml URL next to the HTML page, written by
+    scripts/split-dc.py (ResourceSync 'describedby'); empty for pages
+    without an HTML output;
+  - 'external' reports whether the landing URL points off-site (same test
+    baseof.html uses for the meta-refresh);
+  - 'title'/'prefix' expose the resolved blog page for the listing
+    consumers (displayName / per-blog CSS classes).
+
+  Input: a post page. Returns a dict: link, manifest, dc, linkedart,
+  codemeta, linkPrefix, title, prefix, external.
+*/ -}}
+{{- $page := . -}}
+{{- $dir := split (strings.Substr (string $page.Path) 1) "/" -}}
+{{- $prefix := "" -}}
+{{- if ge (len $dir) 2 -}}
+  {{- $prefix = index $dir 1 -}}
+{{- end -}}
+
+{{- $blogPage := site.GetPage (printf "/blog/%s" $prefix) -}}
+{{- /* Guard against fuzzy lookups: a prefix like 'christianmahnke.de'
+       must not resolve to the 'christianmahnke' blog page — the found
+       page's path has to match the requested one exactly. (nil-safe:
+       .Path is only touched inside the non-nil branches.) */ -}}
+{{- if and $blogPage (eq (printf "%T" $blogPage) "*page.nopPage") -}}
+  {{- $blogPage = "" -}}
+{{- end -}}
+{{- if $blogPage -}}
+  {{- if ne (printf "%s" $blogPage.Path) (printf "/blog/%s" $prefix) -}}
+    {{- $blogPage = "" -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $blogPage -}}
+  {{- $blogPage = site.GetPage "/blog/projektemacher" -}}
+  {{- $prefix = "projektemacher" -}}
+{{- end -}}
+
+{{- $title := "" -}}
+{{- $linkPrefix := "" -}}
+{{- with $blogPage -}}
+  {{- $title = .Title -}}
+  {{- if .Param "linkPrefix" -}}
+    {{- $linkPrefix = .Param "linkPrefix" -}}
+  {{- else -}}
+    {{- $linkPrefix = .Param "link" -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Landing URL: linkPrefix + post path minus the first two segments.
+       Own-site posts ('projektemacher') keep their full path, mirroring
+       page-url.html; when the suffix ends up empty (shallow paths) or no
+       prefix resolves, the HTML output permalink is the landing URL. */ -}}
+{{- $link := "" -}}
+{{- if and $linkPrefix (ne $linkPrefix "") -}}
+  {{- $parts := split (strings.Substr (string $page.Path) 1) "/" -}}
+  {{- if ne $prefix "projektemacher" -}}
+    {{- if ge (len $parts) 3 -}}
+      {{- $parts = last (sub (len $parts) 2) $parts -}}
+    {{- else -}}
+      {{- $parts = slice -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $suffix := delimit $parts "/" -}}
+  {{- if ne $suffix "" -}}
+    {{- $link = printf "%s%s" $linkPrefix $suffix -}}
+  {{- end -}}
+{{- end -}}
+{{- if eq $link "" -}}
+  {{- with $page.OutputFormats.Get "html" -}}
+    {{- $link = .Permalink -}}
+  {{- end -}}
+  {{- if eq $link "" -}}
+    {{- $link = $page.Permalink -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* IIIF manifest: external origin (gated) or local output format.
+       Both branches resolve the format through the enabled-formats
+       iteration (see functions/iiif/has-manifest.html) — Hugo ≥ 0.171's
+       OutputFormats.Get returns a stub for disabled formats. */ -}}
+{{- $manifest := "" -}}
+{{- if and $linkPrefix (ne $linkPrefix "") -}}
+  {{- if partial "functions/iiif/has-manifest.html" $page -}}
+    {{- $manifest = printf "%s/manifest.json" (strings.TrimSuffix "/" $link) -}}
+  {{- end -}}
+{{- else -}}
+  {{- if partial "functions/iiif/has-manifest.html" $page -}}
+    {{- range $page.OutputFormats -}}
+      {{- if eq .Name "iiif-manifest" -}}
+        {{- $manifest = .Permalink -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Local dc.xml (describedby) next to the post's HTML page on this
+       site. The HTML output permalink is authoritative: a page's
+       RelPermalink points at its FIRST output — 'manifest.json' for posts
+       declaring iiif-manifest before html, 'print.html' for print-only
+       pages. Pages without an HTML output get no dc URL (the describedby
+       link is omitted — no stray references). */ -}}
+{{- $dc := "" -}}
+{{- with $page.OutputFormats.Get "html" -}}
+  {{- with .RelPermalink -}}
+    {{- $dc = printf "%s/dc.xml" (strings.TrimSuffix "/" .) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Linked-art and CodeMeta describedby targets: ORIGIN-served (the
+       blog origins render the same 'linkedart'/'codemeta' outputs their
+       front matter enables — the enabled-formats check is the same proxy
+       the manifest alternate uses), constructed from the landing URL like
+       the manifest. Own-site posts without a linkPrefix fall back to the
+       local output permalink; posts without the outputs stay empty (no
+       stray references). */ -}}
+{{- $hasLinkedart := false -}}
+{{- $hasCodemeta := false -}}
+{{- range $page.OutputFormats -}}
+  {{- if eq .Name "linkedart" -}}{{- $hasLinkedart = true -}}{{- end -}}
+  {{- if eq .Name "codemeta" -}}{{- $hasCodemeta = true -}}{{- end -}}
+{{- end -}}
+{{- $linkedart := "" -}}
+{{- $codemeta := "" -}}
+{{- if $hasLinkedart -}}
+  {{- if and $linkPrefix (ne $linkPrefix "") -}}
+    {{- $linkedart = printf "%s/linkedart.json" (strings.TrimSuffix "/" $link) -}}
+  {{- else -}}
+    {{- range $page.OutputFormats -}}
+      {{- if eq .Name "linkedart" -}}{{- $linkedart = .RelPermalink -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $hasCodemeta -}}
+  {{- if and $linkPrefix (ne $linkPrefix "") -}}
+    {{- $codemeta = printf "%s/codemeta.json" (strings.TrimSuffix "/" $link) -}}
+  {{- else -}}
+    {{- range $page.OutputFormats -}}
+      {{- if eq .Name "codemeta" -}}{{- $codemeta = .RelPermalink -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* METS alternate: ORIGIN-served, exactly like the IIIF manifest —
+       the landing URL + '/mets.xml', gated on the page's enabled 'mets'
+       output (the origin build enables the same front matter). No local
+       fallback: own-site posts without a linkPrefix get no mets link
+       (nothing site-built is referenced); posts without 'mets' stay
+       empty (no stray references). */ -}}
+{{- $hasMets := false -}}
+{{- range $page.OutputFormats -}}
+  {{- if eq .Name "mets" -}}{{- $hasMets = true -}}{{- end -}}
+{{- end -}}
+{{- $mets := "" -}}
+{{- if and $hasMets $linkPrefix (ne $linkPrefix "") -}}
+  {{- $mets = printf "%s/mets.xml" (strings.TrimSuffix "/" $link) -}}
+{{- end -}}
+
+{{- /* 'external': the landing URL points off-site (the consumers'
+       openExternal/target=_blank and baseof's refresh test). */ -}}
+{{- $external := not (hasPrefix $link site.BaseURL) -}}
+
+{{- return (dict "link" $link "manifest" $manifest "dc" $dc "linkedart" $linkedart "codemeta" $codemeta "mets" $mets "linkPrefix" $linkPrefix "title" $title "prefix" $prefix "external" $external) -}}

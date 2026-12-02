@@ -1,0 +1,24 @@
+{{- /*
+  Returns true when a page is a IIIF entity: the build actually emits a
+  `manifest.json` for it (the `iiif-manifest` output format is enabled
+  and a template will render it). This is the single shared predicate
+  for ResourceSync resource lists and sitemap harvesting.
+
+  Root override of the theme's partial: Hugo ≥ 0.171 changed
+  'OutputFormats.Get' to return a non-nil stub for unknown and disabled
+  formats, which made the previous 'eq (.OutputFormats.Get "iiif-manifest")
+  nil' check true for EVERY page (the gate stopped filtering). This
+  variant iterates the page's ENABLED output formats and compares names —
+  the same pattern 'layouts/home.iiif-collection.json' already uses.
+
+  Expects a page as input, returns a bool.
+*/ -}}
+{{- $has := false -}}
+{{- if eq .Kind "page" -}}
+  {{- range .OutputFormats -}}
+    {{- if eq .Name "iiif-manifest" -}}
+      {{- $has = true -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $has -}}

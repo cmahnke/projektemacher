@@ -1,0 +1,17 @@
+name: flohmarktfunde
+date: 2014-06-30 23:22:13+00:00
+title:
+  de: Flohmarktfunde
+  en: Flohmarktfunde
+description:
+  de: Fundstücke vom Flohmarkt und aus Trödelläden
+  en: Findings from flea markets and junk shops
+body:
+  de: Flohmarktbesuche in Göttingen und Bremen.
+  en: Flea markets visits in Göttingen and Bremen.
+screenshot: blog/flohmarktfunde/screenshot.png
+params:
+  link: https://flohmarktfunde.projektemacher.org/
+  status: inactive
+  lang:
+  - de

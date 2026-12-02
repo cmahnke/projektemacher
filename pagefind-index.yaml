@@ -25,6 +25,8 @@ files:
     - 'en/meta/**'
     - 'privacy/**'
     - 'en/privacy/**'
+    - 'rs/**'
+    - 'en/rs/**'
     - '404.html'
     - 'post/**/article.html'
     - 'en/post/**/article.html'

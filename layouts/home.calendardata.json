@@ -1,0 +1,20 @@
+{{- printf "" -}}{{/* The gated post set for the iCalendar export (see
+     'hugo.toml' [outputFormats.calendardata] and
+     'scripts/post-calendar.py'): the archive filter — the same
+     'blog-posts.html' type "archive" gate the archive page and the
+     Resource Lists' selection start from, WITHOUT the has-manifest step
+     (the calendar lists dated site events, not IIIF availability).
+     One JSON record per post; the blog display name comes from the
+     shared 'functions/post-link.html' resolution so announcement posts
+     carry their blog ("Projektemacher"), matching the archive's
+     displayName. Rendered per language ('/calendar-data.json' and
+     '/en/calendar-data.json'); 'scripts/post-calendar.py' dedupes by
+     (path, lang). */ -}}
+{{- $pages := (partial "blog-posts.html" (dict "context" . "type" "archive")).ByDate -}}
+[
+{{- range $i, $page := $pages -}}
+  {{- $urls := partial "functions/post-link.html" $page -}}
+  {{- if $i }},{{ end }}
+  { "title": {{ $page.Title | jsonify }}, "date": {{ $page.Date.Format "2006-01-02" | jsonify }}, "blog": {{ $urls.title | jsonify }}, "path": {{ $page.RelPermalink | jsonify }}, "lang": {{ $page.Lang | jsonify }} }
+{{- end }}
+]

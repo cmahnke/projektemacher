@@ -109,43 +109,14 @@
 
                                     <span class="month">{{ $monthName }}</span>
                                     {{- range (where $yearPages ".Date.Month" "==" $month).Reverse -}}
-                                      {{- $dir := strings.Substr (string (path.Dir .Path)) 1 -}}
-                                      {{- $dir = split $dir "/" -}}
-
-                                      {{- $displayName := "" -}}
-                                      {{- $postLink := "" -}}
-                                      {{- $linkPrefix := "" -}}
-                                      {{- $prefix := index $dir 1 -}}
-                                      {{- $sectionHeading := printf "/%s" (delimit (slice "blog" $prefix) "/") -}}
-                                      {{- $blogPage := site.GetPage $sectionHeading -}}
-                                      {{- if eq (printf "%T" $blogPage) "*page.nopPage" -}}
-                                          {{- $blogPage = site.GetPage "/blog/projektemacher/index.md" -}}
-                                          {{- $sectionHeading = "" -}}
-                                          {{- $prefix = "projektemacher" -}}
-                                      {{- end -}}
-
-                                      {{- $displayName = printf "%s: " $blogPage.Title -}}
-                                      {{- if ($blogPage.Param "linkPrefix") -}}
-                                        {{ $linkPrefix = $blogPage.Param "linkPrefix" -}}
-                                      {{- else -}}
-                                        {{ $linkPrefix = $blogPage.Param "link" -}}
-                                      {{- end -}}
-                                      {{- $postLink = split (strings.Substr (string .Path) 1) "/" -}}
-
-                                      {{- if eq (len $dir) 2 -}}
-                                          {{- $postLink = last (sub (len $postLink) 0) $postLink -}}
-                                      {{ else }}
-                                          {{- $postLink = last (sub (len $postLink) 2) $postLink -}}
-                                      {{- end -}}
-                                      {{- $postLink = delimit $postLink "/" -}}
-                                      {{- $postLink = replaceRE "^(.*/)\\w*\\..*$" "$1" $postLink -}}
-                                      {{- $postLink = printf "%s%s" $linkPrefix $postLink -}}
-                                      {{- $openExternal := true -}}
-                                      {{/* This is a hack, empty $linkPrefix means this site */}}
-                                      {{- if eq $linkPrefix nil -}}
-                                        {{- $postLink = (string .Path) -}}
-                                        {{- $openExternal = false -}}
-                                      {{- end -}}
+                                      {{- /* Shared post URL resolution (functions/post-link.html):
+                                             landing URL, blog display name, per-blog prefix
+                                             class and the external flag. */ -}}
+                                      {{- $urls := partial "functions/post-link.html" . -}}
+                                      {{- $displayName := printf "%s: " $urls.title -}}
+                                      {{- $postLink := $urls.link -}}
+                                      {{- $prefix := $urls.prefix -}}
+                                      {{- $openExternal := $urls.external -}}
 
                                       <li class="archive-link {{ $prefix }}" data-post-date="{{ .Date }}">
                                         <div class="post-heading">

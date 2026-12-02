@@ -1,0 +1,21 @@
+name: briefsteller
+date: 2021-01-31 13:04:53+02:00
+title:
+  de: Briefsteller
+  en: Briefsteller
+description:
+  de: Beispielbriefe aus alten Briefstellern (um 1900)
+  en: Sample letters from old letter-writer's guides (around 1900)
+body:
+  de: 'Musterbriefe bieten einen interessanten Einblick in vergangene kommunikative Gepflogenheiten.
+
+    Netiquette 0.1 sozusagen.'
+  en: 'Sample letters offer an interesting insight into past communicative practices.
+
+    Netiquette 0.1..'
+screenshot: blog/briefsteller/screenshot.png
+params:
+  link: https://briefsteller.de/
+  status: active
+  lang:
+  - de

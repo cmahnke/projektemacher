@@ -1,0 +1,21 @@
+name: 911tv
+date: 2023-11-01 12:00:00+01:00
+entryType: site
+title:
+  de: 9/11 TV
+  en: 9/11 TV
+description:
+  de: 9/11 Echtzeit TV
+  en: 9/11 TV live coverage
+body:
+  de: ''
+  en: ''
+screenshot: blog/911tv/screenshot.png
+params:
+  link: https://911tv.projektemacher.org/
+  itemType: site
+  archive: false
+  news: false
+  weight: 3
+  lang:
+  - en

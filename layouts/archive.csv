@@ -12,22 +12,9 @@ Date,Blog,Title{{ printf "\n" }}
       {{- $month := . -}}
       {{- if len (where $yearPages ".Date.Month" "==" $month) -}}
         {{- range (where $yearPages ".Date.Month" "==" $month).Reverse -}}
-          {{/* Blog name */}}
-          {{- $dir := strings.Substr (string (path.Dir .Path)) 1 -}}
-          {{- $dir = split $dir "/" -}}
-
-          {{- $displayName := "" -}}
-          {{- $postLink := "" -}}
-          {{- $linkPrefix := "" -}}
-          {{- $prefix := index $dir 1 -}}
-          {{- $sectionHeading := printf "/%s" (delimit (slice "blog" $prefix) "/") -}}
-          {{- $blogPage := site.GetPage $sectionHeading -}}
-          {{- if eq (printf "%T" $blogPage) "*page.nopPage" -}}
-              {{- $blogPage = site.GetPage "/blog/projektemacher/index.md" -}}
-              {{- $sectionHeading = "" -}}
-              {{- $prefix = "projektemacher" -}}
-          {{- end -}}
-          {{- $displayName = $blogPage.Title -}}
+          {{/* Blog display name via the shared resolution */}}
+          {{- $urls := partial "functions/post-link.html" . -}}
+          {{- $displayName := $urls.title -}}
 
           {{/* Post title */}}
           {{- $postTitle := "" -}}

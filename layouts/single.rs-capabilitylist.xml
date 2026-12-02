@@ -1,0 +1,27 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- /* ResourceSync Capability List (capability="capabilitylist", §9 of
+       ANSI/NISO Z39.99-2017) for one blog — rendered for the virtual page
+       created by 'content/rs/_content.gotmpl' from 'data/blogs/<name>.yaml'
+       (this site's ResourceSync set at '/rs/<blog>/'). The 'up' link points
+       at the site-wide Source Description. The Resource List entry is only
+       emitted when the blog has at least one gated resource (archive
+       filter, then has-manifest — see '_partials/rs/blog-resources.html');
+       empty blogs keep the well-formed envelope but advertise no
+       capability. Only the Resource List capability is implemented. All
+       output is static build output; no PHP. */ -}}
+{{- $pages := partial "rs/blog-resources.html" (dict "context" . "blog" .Params.blog) -}}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/">
+{{- with site.Home.OutputFormats.Get "rs-description" }}
+  <rs:ln rel="up" href="{{ .Permalink }}" />
+{{- end }}
+  <rs:md capability="capabilitylist" />
+{{- if gt (len $pages) 0 -}}
+  {{- with .OutputFormats.Get "rs-resourcelist" }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <rs:md capability="resourcelist" />
+  </url>
+  {{- end }}
+{{- end }}
+</urlset>

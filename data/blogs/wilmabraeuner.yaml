@@ -1,0 +1,22 @@
+name: wilmabraeuner
+date: 2022-12-01 00:00:00+02:00
+entryType: site
+title:
+  de: Wilma Bräuner
+  en: Wilma Bräuner
+description:
+  de: Ausstellung 6. Bis 17 Dezember 2022 in der Stadtgalerie „Alte Post“, Westerland
+  en: Exhibition 6 to 17 December 2022 in the town gallery "Alte Post", Westerland
+body:
+  de: 'Die Seite zur Ausstellung: Spurensuche im Sylter Archiv: Zum Leben und Werk von Wilma Bräuner (1891 – 1985)'
+  en: 'The page of the exhibition: Searching for traces in the Sylt archive: On the Life and Work of Wilma Bräuner (1891 - 1985)'
+screenshot: blog/wilmabraeuner/screenshot.png
+params:
+  link: https://xn--wilmabruner-r8a.projektemacher.org/
+  itemType: site
+  status: inactive
+  private: true
+  archive: false
+  news: false
+  lang:
+  - de

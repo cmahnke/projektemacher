@@ -1,0 +1,18 @@
+name: yaapb
+date: 2016-02-23 22:54:03+00:00
+title:
+  de: Yaapb
+  en: Yaapb
+description:
+  de: Yet another analog photo blog
+  en: Yet another analog photo blog
+body:
+  de: Analog war gestern - und hat trotzdem funktioniert. Für "Yaapb" werden verschiedene alte Kameras ausprobiert. Zusätzlich werden auf dem Flohmarkt gefundene Filme und Negative präsentiert.
+  en: Analog photography is a thing from the past, this blog presents photos taken with analog cameras and presents found films from flea markets.
+screenshot: blog/yaapb/screenshot.png
+params:
+  link: https://yaapb.projektemacher.org/
+  status: active
+  private: true
+  lang:
+  - en

@@ -1,0 +1,22 @@
+name: kaleidoskope
+date: 2020-09-08 20:41:14+02:00
+draft: true
+title:
+  de: Kaleidoskope
+  en: Kaleidoskope
+description:
+  de: Dieses Blog präsentiert Kaleidoskope
+  en: This blog presents old kaleidoscopes
+body:
+  de: 'Wird im Sommer 2025 gestartet.
+
+
+    Ein optisches Gerät für Kinder...'
+  en: Will be launched in Summer 2025.
+screenshot: blog/kaleidoskope/screenshot.png
+params:
+  link: null
+  status: planned
+  private: true
+  lang:
+  - de

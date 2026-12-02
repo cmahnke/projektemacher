@@ -1,0 +1,93 @@
+{{- /* JSON Feed 1.1 for the news feed — root override of the theme's
+     'home.jsonfeed.json' (which lists ALL posts ungated). Mirrors the
+     site's RSS ('_partials/blogs.rss.xml') exactly: the same
+     'blog-posts.html' type "feed" gate (blogs with news: true, the 20
+     newest posts) and the same item shape via the shared
+     'functions/post-link.html' resolution — external landing URLs as
+     id/url, the blog display name prefixed to the title (with the
+     untitled-post fallback), and the content's relative hrefs rewritten
+     to the external origin. */ -}}
+{{- $authorEmail := "" }}
+{{- with site.Params.author }}
+  {{- if reflect.IsMap . }}
+    {{- with .email }}{{ $authorEmail = . }}{{ end }}
+  {{- end }}
+{{- end }}
+
+{{- $authorName := "" }}
+{{- with site.Params.author }}
+  {{- if reflect.IsMap . }}
+    {{- with .name }}{{ $authorName = . }}{{ end }}
+  {{- else }}
+    {{- $authorName = . }}
+  {{- end }}
+{{- end }}
+
+{{- $pages := partial "blog-posts.html" (dict "context" . "type" "feed") -}}
+
+{{- $feedURL := "" }}
+{{- with .OutputFormats.Get "jsonfeed" }}
+  {{- $feedURL = .Permalink }}
+{{- end }}
+
+{{- $authors := slice }}
+{{- if or $authorName $authorEmail }}
+  {{- $author := dict }}
+  {{- with $authorName }}{{ $author = $author | merge (dict "name" .) }}{{ end }}
+  {{- with site.BaseURL }}{{ $author = $author | merge (dict "url" .) }}{{ end }}
+  {{- $authors = $authors | append $author }}
+{{- end }}
+
+{{- $items := slice }}
+{{- range $pages }}
+  {{- $urls := partial "functions/post-link.html" . -}}
+  {{- $itemAuthors := slice }}
+  {{- with $authorEmail }}
+    {{- $itemAuthors = $itemAuthors | append (dict "name" (default $authorEmail $authorName) "url" (printf "mailto:%s" .)) }}
+  {{- end }}
+  {{- $permalink := $urls.link }}
+  {{- $tags := slice }}
+  {{- range .Params.tags }}
+    {{- $tag := . }}
+    {{- if or (hasPrefix $tag "hidden_") (hasPrefix $tag "_") }}{{ continue }}{{ end }}
+    {{- if ne $tag "" }}
+      {{- $translatedTag := $tag }}
+      {{- with i18n $tag }}{{ $translatedTag = . }}{{ end }}
+      {{- $tags = $tags | append $translatedTag }}
+    {{- end }}
+  {{- end }}
+  {{- $postTitle := .Title }}
+  {{- if eq $postTitle "" }}
+    {{- $postTitle = i18n "untitledPost" }}
+  {{- end }}
+  {{- $content := .Content | html }}
+  {{- with $urls.linkPrefix }}
+    {{- $content = $content | replaceRE `href=&#34;(/.*?)&#34;` (printf `href=&#34;%s$1&#34;` (trim . "/")) }}
+  {{- end }}
+  {{- $item := dict
+      "id" $permalink
+      "url" $permalink
+      "title" (printf "%s: %s" $urls.title $postTitle)
+      "content_html" $content
+      "date_published" (.PublishDate.Format "2006-01-02T15:04:05Z07:00")
+  }}
+  {{- with .Summary | plainify }}{{ $item = $item | merge (dict "summary" .) }}{{ end }}
+  {{- with $tags }}{{ $item = $item | merge (dict "tags" $tags) }}{{ end }}
+  {{- with $itemAuthors }}{{ $item = $item | merge (dict "authors" $itemAuthors) }}{{ end }}
+  {{- $items = $items | append $item }}
+{{- end }}
+
+{{- $feed := dict
+    "version" "https://jsonfeed.org/version/1.1"
+    "title" (strings.TrimSpace (printf "%s %s" site.Title (i18n "Feed")))
+    "home_page_url" .Permalink
+    "feed_url" $feedURL
+    "description" (strings.TrimSpace (printf "%s %s %s" (i18n "LatestPosts") (i18n "By") site.Title))
+    "language" site.Language.Locale
+    "items" $items
+}}
+{{- with $authors }}{{ $feed = $feed | merge (dict "authors" $authors) }}{{ end }}
+{{- $favicon := site.Params.favicon_32 | default "/images/favicon-32.png" }}
+{{- $feed = $feed | merge (dict "favicon" (absURL $favicon)) }}
+{{- with site.Params.favicon_svg }}{{ $feed = $feed | merge (dict "icon" (absURL .)) }}{{ end }}
+{{- $feed | jsonify }}

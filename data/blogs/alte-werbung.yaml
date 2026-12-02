@@ -1,0 +1,25 @@
+name: alte-werbung
+date: 2021-04-12 17:07:33+01:00
+draft: true
+title:
+  de: Alte Werbung
+  en: Alte Ads
+description:
+  de: Alte Werbeanzeigen
+  en: Old advertisements
+body:
+  de: 'Wird im Winter 2027/2028 gestartet.
+
+
+    Alte Werbung: Manchmal lustig, manchmal fragwürdig, manchmal eigenartig...'
+  en: 'Will be launched in winter 2027/2028.
+
+
+    Old advertisements: sometimes funny, sometimes questionable, sometimes weird ...'
+screenshot: blog/alte-werbung/screenshot.png
+params:
+  link: null
+  status: planned
+  private: true
+  lang:
+  - de

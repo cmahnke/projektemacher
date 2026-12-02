@@ -1,0 +1,19 @@
+name: flugzeugbesteck
+date: 2026-04-08 18:41:14+02:00
+draft: true
+title:
+  de: Flugzeugbesteck
+  en: Flugzeugbesteck
+description:
+  de: Bestecke - Hauptsächlich aus Flugzeugen
+  en: Cutlery - Mainly from aeroplanes
+body:
+  de: Meine Bestecksammlung, hauptsächlich aus Flugzeugen, aber auch Kantinen...
+  en: My cutlery collection, mainly from aeroplanes, but also from canteens...
+screenshot: blog/flugzeugbesteck/screenshot.png
+params:
+  link: https://flugzeugbesteck.projektemacher.org/
+  status: active
+  lang:
+  - de
+  - en

@@ -29,6 +29,14 @@ enableRobotsTXT = true
       source = "assets/ts"
       target = "assets/ts"
 
+    # Blog screenshots ('data/blogs/<name>.yaml' → 'screenshot:'), attached
+    # as page resources named 'screenshot' by 'content/blog/_content.gotmpl'.
+    # The explicit component mounts above drop the implicit whole-'assets'
+    # mount, so this subtree needs its own mount.
+    [[module.mounts]]
+      source = "assets/blog"
+      target = "assets/blog"
+
     [[module.mounts]]
       source = "static"
       target = "static"
@@ -246,6 +254,11 @@ enableRobotsTXT = true
 [mediaTypes]
   [mediaTypes."application/json"]
     suffixes = ["geojson", "gjson"]
+  # The iCalendar source data ('calendardata' output format) — its own
+  # media type so it keeps the plain 'json' suffix (the generic
+  # 'application/json' is repurposed to geojson/gjson above).
+  [mediaTypes."application/calendar+json"]
+    suffixes = ["json"]
   [mediaTypes."application/ld+json"]
     suffixes = ["json"]
   [mediaTypes."application/activity+json"]
@@ -425,6 +438,24 @@ enableRobotsTXT = true
 [outputs]
     page = ["HTML"]
     section = ["HTML"]
+    # Home outputs for BOTH languages (the front-matter list on the home
+    # page does not carry over to the auto-created EN home): the
+    # ResourceSync documents, the aggregated DC document, the IIIF
+    # collection aggregator and the iCalendar source data
+    # ('scripts/post-calendar.py' → '/projektemacher.ics').
+    home = ["HTML", "RSS", "jsonfeed", "iiif-collection", "rs-description", "rs-capabilitylist", "rs-resourcelist", "rs-well-known", "dc-xml", "calendardata"]
+
+[outputFormats.calendardata]
+    # The gated post set for the iCalendar export ('/projektemacher.ics'):
+    # the archive filter (layouts/_partials/blog-posts.html, type "archive")
+    # rendered as JSON by 'layouts/home.calendardata.json', converted by
+    # 'scripts/post-calendar.py' in the post-build step. Gate parity by
+    # construction — the calendar lists exactly what the archive page lists.
+    mediaType = "application/calendar+json"
+    baseName = "calendar-data"
+    isPlainText = true
+    isHTML = false
+    notAlternative = true
 
 [sitemap]
   changeFreq = 'weekly'

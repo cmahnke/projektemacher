@@ -1,0 +1,34 @@
+{{- /*
+  ResourceSync per-blog set pages (ANSI/NISO Z39.99-2017).
+
+  One virtual page per blog entry in 'data/blogs/<name>.yaml'; each page
+  renders the blog's Capability List ('single.rs-capabilitylist.xml') and
+  Resource List ('single.rs-resourcelist.xml') via the 'rs-capabilitylist'
+  and 'rs-resourcelist' output formats, so every blog gets its own
+  ResourceSync set at '/rs/<blog>/capabilitylist.xml' and
+  '/rs/<blog>/resourcelist.xml' — including '/en/rs/…' via
+  EnableAllLanguages. The pages carry no HTML output. The Source
+  Description enumerates the resulting Capability Lists through
+  '_partials/rs/capabilitylist-links.html'; blogs without gated resources
+  stay unlinked (see that partial). Blog content itself is untouched —
+  this adapter only reads 'data/blogs/'.
+
+  Note: 'outputs' is a front matter field set through AddPage; if a Hugo
+  version refuses it here, the fallback is one committed
+  'content/rs/<name>.md' file per blog with the same front matter.
+*/ -}}
+{{ .EnableAllLanguages }}
+{{- range $key, $blog := hugo.Data.blogs -}}
+  {{- $name := index $blog "name" | default $key -}}
+  {{- $.AddPage (dict
+      "kind" "page"
+      "path" $name
+      "title" $name
+      "outputs" (slice "rs-capabilitylist" "rs-resourcelist")
+      "params" (dict
+        "blog" $name
+        "displayinlist" false
+        "metaPage" true
+        "sitemap" (dict "disable" true)
+        "robotsdisallow" true)) -}}
+{{- end -}}

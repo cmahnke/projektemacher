@@ -1,84 +1,20 @@
-{{- $debug := partialCached "functions/debug/enabled.html" . -}}
-{{- $defaultPrefix := "projektemacher" -}}
+{{- /*
+  Post URL resolution for the meta-refresh layer (baseof.html, single.html,
+  section.html, page.html). Thin wrapper over the shared
+  'functions/post-link.html'; the former inline implementation (site.Store
+  cache, language-segment branch, filename-stripping regex, errorf) is
+  replaced by the shared, hardened resolution — the shallow announcement
+  posts now resolve to their own HTML permalink instead of their external
+  origin root, so they render instead of redirecting.
 
-{{- $postLink := "" -}}
-{{- $title := "" -}}
+  The trailing slash is kept for the refresh URLs (the external post
+  landing pages are directory URLs).
 
-{{- with . -}}
-  {{- $dir := strings.Substr (string (.Path)) 1 -}}
-  {{- $dir := split $dir "/" -}}
-  {{- $lang := "" -}}
-  {{- $prefix := "" -}}
-  {{- if in (index $dir 1) (slice "en" "de") -}}
-    {{- $prefix = index $dir 2 -}}
-    {{- $lang = index $dir 1 -}}
-  {{- else -}}
-    {{- $prefix = index $dir 1 -}}
-  {{- end -}}
-
-  {{- $linkPrefix := "" -}}
-
-  {{- if ne $prefix nil -}}
-    {{- $linkPrefix = index (index (site.Store.Get "blogs") $prefix) "linkPrefix" -}}
-    {{- $title = index (index (site.Store.Get "blogs") $prefix) "title" -}}
-  {{- end -}}
-
-  {{- if not $linkPrefix -}}
-    {{- $sectionHeading := printf "/%s" (delimit (slice "blog" $prefix) "/") -}}
-    {{- $blogPage := site.GetPage $sectionHeading -}}
-
-    {{- if eq (printf "%T" $blogPage) "*page.nopPage" -}}
-      {{- $blogPage = site.GetPage "/blog/projektemacher/index.md" -}}
-      {{- $prefix = $defaultPrefix -}}
-    {{- end -}}
-
-    {{- if $blogPage.Param "linkPrefix" -}}
-      {{- $linkPrefix = $blogPage.Param "linkPrefix" -}}
-    {{- else -}}
-      {{- $linkPrefix = $blogPage.Param "link" -}}
-    {{- end -}}
-
-    {{- $title := $blogPage.Title -}}
-
-    {{- if ne $linkPrefix nil -}}
-      {{- site.Store.SetInMap "blogs" $prefix (dict "title" $title "linkPrefix" $linkPrefix) -}}
-    {{- end -}}
-  {{- end -}}
-
-  {{- $postPath := strings.Substr (string .Path) 1 -}}
-  {{- $postLinkParts := split $postPath "/" -}}
-
-  {{- if ne $linkPrefix "" -}}
-    {{- $linkSuffix := "" -}}
-
-    {{- if and (ne $prefix $defaultPrefix) (ne $prefix nil) -}}
-      {{/* Sanity check */}}
-      {{- if lt (sub (len $postLinkParts) 2) 0 -}}
-        {{- errorf "[page-url.html] Path length is to short for %s (path prefix resolved to %s)" .RelPermalink $prefix -}}
-      {{- end -}}
-
-      {{- $postLinkParts = last (sub (len $postLinkParts) 2) $postLinkParts -}}
-    {{- end -}}
-
-    {{- if ne $lang "" -}}
-      {{- $postLinkParts = slice $lang | append $postLinkParts -}}
-    {{- else -}}
-
-    {{- end -}}
-    {{- $linkSuffix = delimit $postLinkParts "/" -}}
-
-    {{- $postLink = printf "%s%s" $linkPrefix $linkSuffix -}}
-    {{- if not (hasSuffix $postLink "/") -}}
-      {{- $postLink = printf "%s/" $postLink -}}
-    {{- end -}}
-
-  {{- else -}}
-    {{- $linkPrefix = site.BaseURL -}}
-  {{- end -}}
-{{- else -}}
-  {{- errorf "[page-url.html] Error getting full URL for post, %s" . -}}
+  Input: a post page. Returns a dict: link, title.
+*/ -}}
+{{- $urls := partial "functions/post-link.html" . -}}
+{{- $link := $urls.link -}}
+{{- if and $link (not (hasSuffix $link "/")) -}}
+  {{- $link = printf "%s/" $link -}}
 {{- end -}}
-{{- if $debug -}}
-  {{- warnf "[page-url.html] Resolved %s to %s" . $postLink -}}
-{{- end -}}
-{{- return (dict "link" $postLink "title" $title) -}}
+{{- return (dict "link" $link "title" $urls.title) -}}

@@ -1,0 +1,21 @@
+name: kinderbuecher
+date: 2020-08-05 19:36:07+02:00
+title:
+  de: Kinderbücher
+  en: Kinderbücher
+description:
+  de: Alte, schöne und fragwürdige Kinderbücher
+  en: Old beautiful and questionable children's books
+body:
+  de: 'Wir zeigen unseren Kindern Dinge wovon wir glauben das sie gut (für sie) sind...
+
+    Nur hatten vergangene Generationen andere Wertvorstellungen als wir heute.'
+  en: 'We show our children things that we believe are good (for them) ...
+
+    Only had past generations different values ​​than we do today.'
+screenshot: blog/kinderbuecher/screenshot.png
+params:
+  link: https://xn--kinderbcher-zhb.projektemacher.org/
+  status: active
+  lang:
+  - de

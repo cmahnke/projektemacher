@@ -1,0 +1,19 @@
+name: haesslicheplastiktiereundzeugs
+date: 2009-08-20 15:02:00+00:00
+title:
+  de: Hässliche Plastiktiere und Zeugs
+  en: Hässliche Plastiktiere und Zeugs
+description:
+  de: Fotodokumentation über Tierparaden
+  en: Photo documentation about animal parades
+body:
+  de: Tierparaden als Stadtverschönerungsmaßnahme sind ein fragwürdiger Trend des frühen 21. Jahrhunderts. Dieses Blog zeigt zahlreiche Beispiele.
+  en: A questionable trend of the early 21st century are animal parades. This blog shows numerous examples.
+screenshot: blog/haesslicheplastiktiereundzeugs/screenshot.png
+params:
+  private: true
+  link: https://haesslicheplastiktiereundzeugs.projektemacher.org/
+  status: inactive
+  yearsActive: 2009 - 2016
+  lang:
+  - de

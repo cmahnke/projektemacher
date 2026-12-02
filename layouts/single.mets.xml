@@ -1,0 +1,16 @@
+{{- /*
+  Root override of the theme's 'single.mets.xml' — renders an empty
+  document instead of executing the theme's METS chain.
+
+  Rationale: the ResourceSync Resource Lists link the METS documents as
+  origin-served 'alternate' targets ('functions/post-link.html' builds
+  '<landing>/mets.xml' from the blog origins, which render the real METS
+  from the same front matter). Nothing on this site references a locally
+  built METS document. Executing the theme's chain here would fail anyway:
+  'mets/document.xml' expands the posts' 'iiif.structure' entries through
+  'iiif/3/structures.html', which cannot resolve the referenced pages in
+  the central build (the blog deployments serve those pages/images).
+
+  The empty output is discarded by the deploy cleanup (which removes
+  everything nested under docs/post/**); locally it is a harmless stub.
+*/ -}}

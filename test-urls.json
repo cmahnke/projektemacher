@@ -4,5 +4,12 @@
   {"url": "https://projektemacher.org/archive/"},
   {"url": "https://projektemacher.org/logo/"},
   {"url": "https://projektemacher.org/collection-browser/"},
-  {"url": "https://projektemacher.org/en/collection-browser/"}
+  {"url": "https://projektemacher.org/en/collection-browser/"},
+  {"url": "https://projektemacher.org/resourcesync.xml"},
+  {"url": "https://projektemacher.org/.well-known/resourcesync"},
+  {"url": "https://projektemacher.org/capabilitylist.xml"},
+  {"url": "https://projektemacher.org/resourcelist.xml"},
+  {"url": "https://projektemacher.org/dc.xml"},
+  {"url": "https://projektemacher.org/rs/backsteinexpressionismus/capabilitylist.xml"},
+  {"url": "https://projektemacher.org/rs/backsteinexpressionismus/resourcelist.xml"}
 ]

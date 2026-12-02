@@ -1,0 +1,19 @@
+{{- /*
+  Per-blog Capability List entries for the ResourceSync Source Description
+  ('home.rs-description.xml' and the well-known variant), the home
+  Capability List and the home Resource List cross-links. Only blogs with
+  at least one gated resource are enumerated — a harvester never follows a
+  pointer to an empty set. Input: the context page (site/language).
+*/ -}}
+{{- $context := . -}}
+{{- range where site.RegularPages "Section" "rs" -}}
+  {{- $pages := partial "rs/blog-resources.html" (dict "context" $context "blog" .Params.blog) -}}
+  {{- if gt (len $pages) 0 -}}
+    {{- with .OutputFormats.Get "rs-capabilitylist" -}}
+    <url>
+      <loc>{{ .Permalink }}</loc>
+      <rs:md capability="capabilitylist" />
+    </url>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

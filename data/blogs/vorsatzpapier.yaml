@@ -1,0 +1,22 @@
+name: vorsatzpapier
+date: 2020-08-05 19:36:07+02:00
+title:
+  de: Vorsatzpapier
+  en: Vorsatzpapier
+description:
+  de: Dieses Blog präsentiert alte Vorsatzpapiere
+  en: This blog presents old book end paper
+body:
+  de: 'Um die vorletzte Jahrhundertwende wurden viele Bücher mit besonders schmuckvollen Vorsatzpapieren ausgestattet, dieses Blog zeigt einige...
+
+    Und Tapeten.'
+  en: 'Around 1900 many books were produced with beautiful book end papers. This blog shows some of them...
+
+    And wallpapers.'
+screenshot: blog/vorsatzpapier/screenshot.png
+params:
+  link: https://vorsatzpapier.projektemacher.org/
+  status: active
+  lang:
+  - de
+  - en

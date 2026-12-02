@@ -1,0 +1,19 @@
+name: schatten
+date: 2024-11-27 19:30:39+00:00
+draft: true
+title:
+  de: Nächtliche Schatten
+  en: Nocturnal shadows
+description:
+  de: Ein Fotografie Projekt über künstliches Licht
+  en: A photography project about artificial light
+body:
+  de: ''
+  en: ''
+params:
+  link: https://schatten.yaapb.projektemacher.org/
+  status: planned
+  private: true
+  lang:
+  - en
+  - de

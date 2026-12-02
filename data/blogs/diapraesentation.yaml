@@ -1,0 +1,19 @@
+name: diapraesentation
+date: 2013-08-28 02:32:00+00:00
+title:
+  de: Diapraesentation
+  en: Diapraesentation
+description:
+  de: Moderne Präsentationen mit alter Technik
+  en: Modern presentations with old technology
+body:
+  de: Über ein Experiment alte Diaprojektoren für Präsentationen einzusetzen.
+  en: About using old slide projectors for presentations.
+screenshot: blog/diapraesentation/screenshot.png
+params:
+  link: https://diapraesentation.projektemacher.org/
+  status: inactive
+  yearsActive: 2013 - 2015
+  private: true
+  lang:
+  - de

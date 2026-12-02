@@ -1,0 +1,19 @@
+name: unterfuehrungen
+date: 2020-12-03 09:41:14+02:00
+draft: true
+title:
+  de: Unterführungen
+  en: Unterführungen
+description:
+  de: Die hässlichste Schwester der autogerechten Stadt
+  en: The ugliest sister of the car-friendly city
+body:
+  de: Wird im Frühjahr 2025 gestartet.
+  en: Will be launched in spring 2025.
+screenshot: blog/unterfuehrungen/screenshot.png
+params:
+  link: null
+  status: planned
+  private: true
+  lang:
+  - de

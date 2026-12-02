@@ -1,24 +1,21 @@
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
-{{- /* Site override of themes/projektemacher-base/layouts/home.rs-resourcelist.xml.
-       ResourceSync Resource List (capability="resourcelist").
-       A snapshot of the blog posts at build time;
-       the mandatory 'at' attribute says when that snapshot was taken
-       (build time, in UTC). Each loc carries the external blog URL
-       (link and linkPrefix from the blog pages, same resolution as
-       layouts/archive.html) instead of the local Permalink. Page
-       selection applies the archive filter FIRST
-       (layouts/_partials/blog-posts.html with type "archive": displayinlist,
-       metaPage and date exclusions plus blog-level 'archive false'), THEN the
-       IIIF has-manifest subset. Each resource carries only loc and an
-       optional lastmod (same format as layouts/sitemap.xml); no fixity
-       (hash, length) is computed. Static build output only; no PHP. */}}
+{{- /* Site-wide ResourceSync Resource List (capability="resourcelist",
+       §10.1 of ANSI/NISO Z39.99-2017). A snapshot of all gated blog posts
+       at build time; the mandatory 'at' attribute says when it was taken
+       (build time, UTC). Page selection: archive filter first
+       (layouts/_partials/blog-posts.html with type "archive"), then the
+       listable subset (functions/post-listable.html: posts carrying a
+       IIIF manifest, a linked-art or a CodeMeta output — resources
+       without any of those must not appear even when they sit in the
+       post section, e.g. PDF/screenshot announcement pages). Entries and
+       cross-links to the per-blog sets come from the shared partials
+       ('_partials/rs/set-entries.html',
+       '_partials/rs/capabilitylist-links.html'). No fixity (hash,
+       length) is computed. Static build output only; no PHP. */ -}}
 {{- $pages := (partial "blog-posts.html" (dict "context" . "type" "archive")).ByDate -}}
-{{/* Restrict to IIIF entities (has-manifest) after the archive filter:
-     resources that have no manifest URL must not appear here even when
-     they sit in the post section (PDF and screenshot pages). */}}
 {{- $filtered := slice -}}
 {{- range $pages -}}
-  {{- if partial "functions/iiif/has-manifest.html" . -}}
+  {{- if partial "functions/post-listable.html" . -}}
     {{- $filtered = $filtered | append . -}}
   {{- end -}}
 {{- end -}}
@@ -30,93 +27,8 @@
 {{- end }}
   <rs:md capability="resourcelist"
          at="{{ now.Format "2006-01-02T15:04:05Z07:00" }}" />
-{{- /* Cross-link per-blog sets (§9) so a harvester that only
-       fetches this single home resourcelist still discovers every
-       per-blog capability list. Same dual filter as
-       home.rs-capabilitylist.xml; a post in two sets stays in both. */}}
-{{- range where site.Sections "Section" "post" -}}
-  {{- $cand := (partial "blog-posts.html" (dict "context" . "type" "archive")).ByDate -}}
-  {{- $sectionDir := strings.TrimPrefix "/" .File.Dir -}}
-  {{- $sectionDir = strings.TrimSuffix "/" $sectionDir -}}
-  {{- $candFiltered := slice -}}
-  {{- range $cand -}}
-    {{- if hasPrefix (strings.TrimPrefix "/" .File.Dir) (printf "%s/" $sectionDir) -}}
-      {{- $candFiltered = $candFiltered | append . -}}
-    {{- end -}}
-  {{- end -}}
-  {{- $cand = $candFiltered -}}
-  {{- $candFiltered = slice -}}
-  {{- range $cand -}}
-    {{- if partial "functions/iiif/has-manifest.html" . -}}
-      {{- $candFiltered = $candFiltered | append . -}}
-    {{- end -}}
-  {{- end -}}
-  {{- $cand = $candFiltered -}}
-  {{- if gt (len $cand) 0 -}}
-    {{- with .OutputFormats.Get "rs-capabilitylist" -}}
-    <url>
-      <loc>{{ .Permalink }}</loc>
-      <rs:md capability="capabilitylist" />
-    </url>
-    {{- end -}}
-  {{- end -}}
-{{- end -}}
-{{- range $pages }}
-  {{/* External URL resolution verbatim from layouts/archive.html:111-148,
-       except the nil-linkPrefix fallback uses the absolute Permalink
-       (ResourceSync loc must be absolute). */}}
-  {{- $dir := strings.Substr (string (path.Dir .Path)) 1 -}}
-  {{- $dir = split $dir "/" -}}
-  {{- $postLink := "" -}}
-  {{- $linkPrefix := "" -}}
-  {{- $prefix := index $dir 1 -}}
-  {{- $blogPage := site.GetPage (printf "/%s" (delimit (slice "blog" $prefix) "/")) -}}
-  {{- if eq (printf "%T" $blogPage) "*page.nopPage" -}}
-    {{- $blogPage = site.GetPage "/blog/projektemacher/index.md" -}}
-    {{- $prefix = "projektemacher" -}}
-  {{- end -}}
-  {{- if ($blogPage.Param "linkPrefix") -}}
-    {{- $linkPrefix = $blogPage.Param "linkPrefix" -}}
-  {{- else -}}
-    {{- $linkPrefix = $blogPage.Param "link" -}}
-  {{- end -}}
-  {{- $postLinkSuffix := split (strings.Substr (string .Path) 1) "/" -}}
-  {{- if eq (len $dir) 2 -}}
-    {{- $postLinkSuffix = last (sub (len $postLinkSuffix) 0) $postLinkSuffix -}}
-  {{- else -}}
-    {{- $postLinkSuffix = last (sub (len $postLinkSuffix) 2) $postLinkSuffix -}}
-  {{- end -}}
-  {{- $postLink = delimit $postLinkSuffix "/" -}}
-  {{- $postLink = replaceRE "^(.*/)\\w*\\..*$" "$1" $postLink -}}
-  {{- $postLink = printf "%s%s" $linkPrefix $postLink -}}
-  {{/* This is a hack, empty $linkPrefix means this site */}}
-  {{- if eq $linkPrefix nil -}}
-    {{- $postLink = .Permalink -}}
-  {{- end -}}
-  {{- /* Local DC file (this site) and external IIIF manifest.
-         DC is 'describedby' (§14.5), manifest is 'alternate' (§14.3).
-         DC href uses the local page Permalink; manifest href uses the
-         external post link. Each link is only emitted when the
-         corresponding output format exists for the page. */}}
-  {{- $dcURL := "" -}}
-  {{- with .OutputFormats.Get "dc-xml" -}}
-    {{- $dcURL = .Permalink -}}
-  {{- end -}}
-  {{- $manifestURL := "" -}}
-  {{- if eq $linkPrefix nil -}}
-    {{- with .OutputFormats.Get "iiif-manifest" -}}
-      {{- $manifestURL = .Permalink -}}
-    {{- end -}}
-  {{- else -}}
-    {{- if partial "functions/iiif/has-manifest.html" . -}}
-      {{- $manifestURL = printf "%s/manifest.json" (strings.TrimSuffix "/" $postLink) -}}
-    {{- end -}}
-  {{- end -}}
-  <url>
-    <loc>{{ $postLink }}</loc>{{ if not .Lastmod.IsZero }}
-    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}{{ with $dcURL }}
-    <rs:ln rel="describedby" href="{{ . }}" type="application/xml" />{{ end }}{{ with $manifestURL }}
-    <rs:ln rel="alternate" href="{{ . }}" type="application/ld+json" />{{ end }}
-  </url>
-{{- end }}
+{{- /* Cross-links to the per-blog sets (§9): only blogs with at least one
+       gated resource are enumerated. */}}
+{{- partial "rs/capabilitylist-links.html" . }}
+{{- partial "rs/set-entries.html" $pages }}
 </urlset>

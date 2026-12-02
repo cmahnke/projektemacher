@@ -1,0 +1,17 @@
+name: never-built
+date: 2025-03-13 18:41:14+02:00
+title:
+  de: Never Built Göttingen
+  en: Never Built Göttingen
+description:
+  de: Dieses Blog präsentiert nie gebaute Architektur in Göttingen
+  en: This blog presents never-built architecture in Göttingen
+body:
+  de: 'Alternative Architekturgeschichte: Ambitionierte Bauprojekte für Göttingen, die das Stadtbild geändert hätten.'
+  en: 'Alternative architectural history: Ambitious building projects for Göttingen that would have changed the cityscape.'
+screenshot: blog/never-built/screenshot.png
+params:
+  link: https://never-built.goettingen.xyz/
+  status: active
+  lang:
+  - de

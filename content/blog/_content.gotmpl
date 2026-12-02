@@ -1,0 +1,62 @@
+{{- /*
+  Blog overview pages ('/blog/<name>/') generated from
+  'data/blogs/<name>.yaml' — replaces the former per-blog markdown files
+  (content/blog/<name>/index.md + index.en.md). EnableAllLanguages runs
+  this adapter once per language, so the de/en pages exist as proper
+  translations (same logical path); titles, descriptions and bodies come
+  from the per-language data fields.
+
+  Faithfulness notes:
+  - 'params' is carried verbatim from the former front matter (weight and
+    lang stay INSIDE params — promoting them to front-matter fields would
+    change ordering and page language semantics);
+  - 'draft' stays a front-matter-level field (draft blogs are excluded
+    from production builds, exactly like before);
+  - the sitemap priority 0.1 that the section's cascade used to set on
+    file-based children does not reach adapter-added pages, so it is set
+    explicitly in the params here (mirrors 'content/blog/_index.md');
+  - the screenshot is attached as a page resource named 'screenshot' from
+    'assets/blog/<name>/screenshot.png' — consumers
+    ('_partials/portfolio-list.html', og-image) match the resource by that
+    name. Blogs without a screenshot field/data file get none, matching
+    the previous behaviour.
+*/ -}}
+{{ .EnableAllLanguages }}
+{{- $lang := .Site.Language.Lang -}}
+{{- range $key, $blog := hugo.Data.blogs -}}
+  {{- $name := index $blog "name" | default $key -}}
+  {{- $title := index (index $blog "title") $lang -}}
+  {{- if not $title -}}
+    {{- continue -}}
+  {{- end -}}
+  {{- $params := merge $blog.params (dict "sitemap" (dict "priority" 0.1)) -}}
+  {{- /* The overview group ('portfolio.html' splits /blogs/ into
+         „Webseiten"/„Sites" and „Blogs" via Params.entryType) — carried
+         from the data record into the params; historically 'params.type'
+         before the 'itemType' rename. Deliberately a param, NOT the Hugo
+         content type ('type' front matter / .Type has template-lookup
+         semantics). Records without it keep the plain blog group. */ -}}
+  {{- with $blog.entryType -}}
+    {{- $params = merge $params (dict "entryType" .) -}}
+  {{- end -}}
+  {{- $page := dict
+      "kind" "page"
+      "path" $name
+      "title" $title
+      "description" (index (index $blog "description") $lang)
+      "content" (dict "mediaType" "text/markdown" "value" (index (index $blog "body") $lang))
+      "dates" (dict "date" (time.AsTime (index $blog "date")))
+      "params" $params -}}
+  {{- if $blog.draft -}}
+    {{- $page = merge $page (dict "draft" true) -}}
+  {{- end -}}
+  {{- $.AddPage $page -}}
+  {{- with $blog.screenshot -}}
+    {{- with resources.Get . -}}
+      {{- $.AddResource (dict
+          "path" (printf "%s/screenshot.png" $name)
+          "name" "screenshot"
+          "content" (dict "mediaType" .MediaType.Type "value" .)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

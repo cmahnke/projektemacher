@@ -1,0 +1,18 @@
+name: blaufusstoelpel
+date: 2020-07-28 16:51:27+02:00
+title:
+  de: Blaufußtölpel
+  en: Blaufußtölpel
+description:
+  de: Ein Blog über historische Mode
+  en: A blog about historical fashion
+body:
+  de: Mode ist nicht nur Ausdruck des jeweils herrschenden ästhetischen Zeitgeistes...
+  en: Fashion is not just an expression of the prevailing aesthetic spirit of time...
+screenshot: blog/blaufusstoelpel/screenshot.png
+params:
+  private: true
+  link: https://xn--blaufusstlpel-qmb.de/
+  status: active
+  lang:
+  - de

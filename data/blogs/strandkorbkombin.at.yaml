@@ -1,0 +1,18 @@
+name: strandkorbkombin.at
+date: 2026-11-01 18:41:14+02:00
+draft: true
+title:
+  de: Strandkorbkombin.at
+  en: Strandkorbkombin.at
+description:
+  de: Experimente zu hybriden Medien
+  en: Experiments with Hybrid Media
+body:
+  de: Retro-Ästhetik und Experimentelles
+  en: Retro aesthetics and experimentation...
+screenshot: blog/strandkorbkombin.at/screenshot.png
+params:
+  link: https://strandkorbkombin.at/
+  status: active
+  lang:
+  - de

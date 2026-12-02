@@ -1,0 +1,37 @@
+{{- /*
+  Dual-filtered post set for one blog (ResourceSync Resource List
+  selection, identical to the home Resource List gate):
+  1. archive filter — layouts/_partials/blog-posts.html with type
+     "archive" (displayinlist/metaPage/date exclusions plus blog-level
+     'archive false'),
+  2. this blog's directory — posts whose logical path starts with
+     'post/<blog>/',
+  3. listable entities — functions/post-listable.html (a IIIF manifest,
+     a linked-art or a CodeMeta output; deliberately NOT
+     functions/iiif/has-manifest.html, which only gates the manifest
+     'alternate' link).
+
+  Input: dict "context" (any page of the target site/language — used by
+  blog-posts.html for lang.Merge) and "blog" (the blog name from
+  data/blogs/<name>.yaml). Returns the filtered page slice; empty for
+  blogs without listable resources.
+*/ -}}
+{{- $context := .context -}}
+{{- $blog := .blog -}}
+{{- $pages := (partial "blog-posts.html" (dict "context" $context "type" "archive")).ByDate -}}
+{{- $prefix := printf "post/%s/" $blog -}}
+{{- $sectionFiltered := slice -}}
+{{- range $pages -}}
+  {{- $path := strings.TrimPrefix "/" (string .Path) -}}
+  {{- if hasPrefix $path $prefix -}}
+    {{- $sectionFiltered = $sectionFiltered | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages = $sectionFiltered -}}
+{{- $filtered := slice -}}
+{{- range $pages -}}
+  {{- if partial "functions/post-listable.html" . -}}
+    {{- $filtered = $filtered | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $filtered -}}

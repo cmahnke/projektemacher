@@ -1,0 +1,17 @@
+name: plastikwarenfabrik
+date: 2026-01-30 18:41:14+02:00
+title:
+  de: Plastikwarenfabrik
+  en: Plastikwarenfabrik
+description:
+  de: KI Experimente - Hauptsächlich Slop
+  en: AI experiments – mainly slop
+body:
+  de: 'Ergebnisse verschiedener KI-Experimente: Es erscheinen hauptsächlich Kochrezepte und Bilder.'
+  en: 'Results of various AI experiments: mainly recipes and images.'
+screenshot: blog/plastikwarenfabrik/screenshot.png
+params:
+  link: https://plastikwarenfabrik.projektemacher.org/
+  status: active
+  lang:
+  - de

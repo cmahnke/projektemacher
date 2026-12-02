@@ -1,0 +1,101 @@
+{{- /*
+  Unqualified Dublin Core (oai_dc) record for one post page.
+
+  Ported from the former 'layouts/single.dc.xml' (field mapping restored
+  from themes/projektemacher-base commit ee43aa2b,
+  'services/oai/lib/render.php:oaiRenderRecord' + 'home.oai-data.json').
+  Rendered by 'layouts/home.dc-xml.xml' into the aggregated '/dc.xml'
+  ('<record path="…">' per post); scripts/split-dc.py then writes one
+  'dc.xml' per post, which the ResourceSync Resource Lists link via
+  'rs:ln rel="describedby"' (ANSI/NISO Z39.99-2017 §14.5).
+
+  Identifier is the external landing URL (shared resolution via
+  'functions/post-link.html' — never the dc.xml URL); the IIIF manifest is
+  emitted as the first dc:relation, only when it exists. title/date/type/
+  language/identifier are always emitted; the rest only when non-empty
+  (oai_dc tolerates both).
+
+  Input: the post page.
+*/ -}}
+{{- $urls := partial "functions/post-link.html" . -}}
+{{- $dcType := partial "functions/dc/type-map.html" . -}}
+
+{{- /* Tags → dc:subject (order-stable, dedup'd). */ -}}
+{{- $subjects := slice -}}
+{{- range .Params.tags -}}
+  {{- $t := printf "%v" . -}}
+  {{- if and (ne $t "") (not (in $subjects $t)) -}}
+    {{- $subjects = $subjects | append $t -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Coverage from the shared IIIF extractor; years join places. */ -}}
+{{- $cov := partial "functions/iiif/coverage.html" . -}}
+{{- $coverage := slice -}}
+{{- range $cov.places -}}
+  {{- if not (in $coverage .) }}{{ $coverage = $coverage | append . }}{{ end -}}
+{{- end -}}
+{{- range $cov.years -}}
+  {{- if not (in $coverage .) }}{{ $coverage = $coverage | append . }}{{ end -}}
+{{- end -}}
+{{- range $cov.addresses -}}
+  {{- if not (in $coverage .) }}{{ $coverage = $coverage | append . }}{{ end -}}
+{{- end -}}
+{{- range $cov.coordinates -}}
+  {{- if not (in $coverage .) }}{{ $coverage = $coverage | append . }}{{ end -}}
+{{- end -}}
+
+{{- $relations := slice -}}
+{{- with .Params.wikidata -}}
+  {{- if reflect.IsSlice . -}}
+    {{- range . }}{{ $relations = $relations | append (printf "%v" .) }}{{ end -}}
+  {{- else }}
+    {{- $relations = $relations | append (printf "%v" .) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $rights := "" -}}
+{{- with .Params.iiif -}}
+  {{- $rights = printf "%v" (index . "rights" | default "") -}}
+{{- end -}}
+{{- $source := printf "%v" (.Params.source | default "") -}}
+  <metadata>
+    <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+{{- with .Title }}
+      <dc:title>{{ . }}</dc:title>
+{{- end }}
+{{- with .Date }}
+      <dc:date>{{ .Format "2006-01-02" }}</dc:date>
+{{- end }}
+{{- with $urls.link }}
+      <dc:identifier>{{ . }}</dc:identifier>
+{{- end }}
+{{- with $dcType }}
+      <dc:type>{{ . }}</dc:type>
+{{- end }}
+{{- with .Language.Lang }}
+      <dc:language>{{ . }}</dc:language>
+{{- end }}
+{{- with .Description }}
+      <dc:description>{{ . }}</dc:description>
+{{- end }}
+{{- range $subjects }}
+      <dc:subject>{{ . }}</dc:subject>
+{{- end }}
+{{- range $coverage }}
+      <dc:coverage>{{ . }}</dc:coverage>
+{{- end }}
+{{- with $rights }}
+      <dc:rights>{{ . }}</dc:rights>
+{{- end }}
+{{- with $source }}
+      <dc:source>{{ . }}</dc:source>
+{{- end }}
+{{- with $urls.manifest }}
+      <dc:relation>{{ . }}</dc:relation>
+{{- end }}
+{{- range $relations }}
+      <dc:relation>{{ . }}</dc:relation>
+{{- end }}
+    </oai_dc:dc>
+  </metadata>

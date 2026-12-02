@@ -18,9 +18,13 @@
             {{- end -}}
             {{- $pages = where $pages "Params.displayinlist" "!=" false -}}
             {{- $pages = where $pages "Params.displayInList" "!=" false -}}
-            {{- $sites := where $pages "Type" "==" "site" -}}
+            {{- /* Overview group: 'site' entries („Webseiten") vs blogs —
+                  via the entryType param carried by
+                  'content/blog/_content.gotmpl' from 'data/blogs/'.
+                  Deliberately NOT the Hugo content type ('.Type'). */ -}}
+            {{- $sites := where $pages "Params.entryType" "==" "site" -}}
             {{- $sites = (sort $sites ".Title" "asc") -}}
-            {{- $pages = where $pages "Type" "!=" "site" -}}
+            {{- $pages = where $pages "Params.entryType" "!=" "site" -}}
             {{- $sorted := (sort $pages ".Date" "asc").ByParam "status" -}}
 
             {{- if ($sites | len) -}}

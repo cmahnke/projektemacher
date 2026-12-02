@@ -1,0 +1,24 @@
+name: aeh.xyz
+date: 2023-11-01 12:00:00+01:00
+draft: true
+entryType: site
+title:
+  de: Äh.XYZ
+  en: Äh.XYZ
+description:
+  de: Ein statischer URL Shortener und Link Resolver
+  en: A static URL shortener and link resolver
+body:
+  de: ''
+  en: ''
+screenshot: blog/aeh.xyz/screenshot.png
+params:
+  link: https://xn--h-zfa.xyz/
+  itemType: site
+  status: planned
+  draft: true
+  private: true
+  archive: false
+  news: false
+  lang:
+  - en

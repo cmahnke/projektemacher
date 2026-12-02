@@ -1,0 +1,18 @@
+name: besteck
+date: 2026-01-30 18:41:14+02:00
+draft: true
+title:
+  de: Bestecksammlung
+  en: Cutlery collection
+description:
+  de: Verschiedene Bestecke, hauptsächlich aus Flugzeugen
+  en: Various items of cutlery, mainly from aeroplanes
+body:
+  de: Eine Sammlung geklauter Bestecke, hauptsächlich aus Flugzeugen.
+  en: A collection of stolen cutlery, mainly from aeroplanes.
+params:
+  link: https://flugzeugbesteck.projektemacher.org/
+  status: active
+  lang:
+  - de
+  - en

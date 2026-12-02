@@ -19,39 +19,20 @@
     {{- end -}}
     {{- range $pages -}}
       <item>
-        {{- $dir := strings.Substr (string (path.Dir .Path)) 1 -}}
-        {{- $dir = split $dir "/" -}}
-
-        {{- $displayName := "" -}}
-        {{- $postLink := "" -}}
-
-        {{- $linkPrefix := "" -}}
-        {{- $prefix := index $dir 1 -}}
-        {{- $sectionHeading := printf "/%s" (delimit (slice "blog" $prefix) "/") -}}
-
-        {{- $blogPage := site.GetPage $sectionHeading -}}
-        {{- if eq (printf "%T" $blogPage) "*page.nopPage" -}}
-            {{- $blogPage = site.GetPage "/blog/projektemacher/index.md" -}}
-            {{- $sectionHeading = "" -}}
-            {{- $prefix = "projektemacher" -}}
+        {{- /* Shared post URL resolution (functions/post-link.html) */ -}}
+        {{- $urls := partial "functions/post-link.html" . -}}
+        {{- $displayName := printf "%s: " $urls.title -}}
+        {{- $postLink := $urls.link -}}
+        {{- $linkPrefix := $urls.linkPrefix -}}
+        {{- /* Audio enclosure lookup below needs the page path and the
+               blog section heading ('/blogs/<prefix>' → local file path) */ -}}
+        {{- $dir := .Path -}}
+        {{- $sectionHeading := printf "/blog/%s" $urls.prefix -}}
+        {{- $postTitle := .Title -}}
+        {{- if eq $postTitle "" -}}
+          {{- $postTitle = i18n "untitledPost" -}}
         {{- end -}}
-        {{- $displayName = printf "%s: " $blogPage.Title -}}
-        {{- if ($blogPage.Param "linkPrefix") -}}
-          {{ $linkPrefix = $blogPage.Param "linkPrefix" -}}
-        {{- else -}}
-          {{- $linkPrefix = $blogPage.Param "link" -}}
-        {{- end -}}
-        {{- $postLink = split (strings.Substr (string .Path) 1) "/" -}}
-
-        {{- if eq (len $dir) 2 -}}
-            {{- $postLink = last (sub (len $postLink) 0) $postLink -}}
-        {{ else }}
-            {{- $postLink = last (sub (len $postLink) 2) $postLink -}}
-        {{- end -}}
-        {{- $postLink = delimit $postLink "/" -}}
-        {{- $postLink = replaceRE "^(.*/)\\w*\\..*$" "$1" $postLink -}}
-        {{- $postLink = printf "%s%s" $linkPrefix $postLink -}}
-        <title>{{- $displayName }}{{ .Title -}}</title>
+        <title>{{- $displayName }}{{ $postTitle -}}</title>
         <link>{{ $postLink }}</link>
         <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
         <guid>{{ $postLink }}</guid>
