@@ -4,18 +4,24 @@
        created by 'content/rs/_content.gotmpl' from 'data/blogs/<name>.yaml'
        (this site's ResourceSync set at '/rs/<blog>/'). A snapshot of the
        blog's gated posts at build time; the mandatory 'at' attribute says
-       when it was taken (build time, UTC). Selection (archive filter, then
+       when it was taken (build time, UTC). The blog's localized name is
+       conveyed as the foreign-namespace extension attribute 'dc:title'
+       ('_partials/rs/blog-title.html') — permitted by §7: extension
+       attributes must use a namespace other than ResourceSync's.
+       Selection (archive filter, then
        has-manifest) lives in '_partials/rs/blog-resources.html'; entry
        rendering (landing URL, describedby → dc.xml, alternate → manifest)
        in '_partials/rs/set-entries.html'. No fixity (hash, length) is
        computed. Static build output only; no PHP. */ -}}
 {{- $pages := partial "rs/blog-resources.html" (dict "context" . "blog" .Params.blog) -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:rs="http://www.openarchives.org/rs/terms/">
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
 {{- with .OutputFormats.Get "rs-capabilitylist" }}
   <rs:ln rel="up" href="{{ .Permalink }}" />
 {{- end }}
   <rs:md capability="resourcelist"
-         at="{{ now.Format "2006-01-02T15:04:05Z07:00" }}" />
+         at="{{ now.Format "2006-01-02T15:04:05Z07:00" }}"
+         dc:title="{{ partial "rs/blog-title.html" .Params.blog }}" />
 {{- partial "rs/set-entries.html" $pages }}
 </urlset>

@@ -4,6 +4,11 @@
   Capability List and the home Resource List cross-links. Only blogs with
   at least one gated resource are enumerated — a harvester never follows a
   pointer to an empty set. Input: the context page (site/language).
+
+  Each entry carries the blog's localized human-readable name as the
+  foreign-namespace extension attribute 'dc:title' — permitted by
+  ANSI/NISO Z39.99-2017 §7 (attributes must use a namespace other than
+  ResourceSync's); the name comes from '_partials/rs/blog-title.html'.
 */ -}}
 {{- $context := . -}}
 {{- range where site.RegularPages "Section" "rs" -}}
@@ -12,7 +17,7 @@
     {{- with .OutputFormats.Get "rs-capabilitylist" -}}
     <url>
       <loc>{{ .Permalink }}</loc>
-      <rs:md capability="capabilitylist" />
+      <rs:md capability="capabilitylist" dc:title="{{ partial "rs/blog-title.html" .Params.blog }}" />
     </url>
     {{- end -}}
   {{- end -}}

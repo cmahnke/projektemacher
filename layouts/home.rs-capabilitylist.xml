@@ -9,7 +9,8 @@
        Resource List capability is implemented; the Change List, Resource
        Dump and Change Dump capabilities of the spec are not. */ -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:rs="http://www.openarchives.org/rs/terms/">
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
 {{- with .OutputFormats.Get "rs-description" }}
   <rs:ln rel="up" href="{{ .Permalink }}" />
 {{- end }}

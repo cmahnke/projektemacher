@@ -3,7 +3,11 @@
        ANSI/NISO Z39.99-2017) for one blog — rendered for the virtual page
        created by 'content/rs/_content.gotmpl' from 'data/blogs/<name>.yaml'
        (this site's ResourceSync set at '/rs/<blog>/'). The 'up' link points
-       at the site-wide Source Description. The Resource List entry is only
+       at the site-wide Source Description. The blog's localized name is
+       conveyed as the foreign-namespace extension attribute 'dc:title'
+       ('_partials/rs/blog-title.html') — permitted by §7: extension
+       attributes must use a namespace other than ResourceSync's. The
+       Resource List entry is only
        emitted when the blog has at least one gated resource (archive
        filter, then has-manifest — see '_partials/rs/blog-resources.html');
        empty blogs keep the well-formed envelope but advertise no
@@ -11,16 +15,17 @@
        output is static build output; no PHP. */ -}}
 {{- $pages := partial "rs/blog-resources.html" (dict "context" . "blog" .Params.blog) -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:rs="http://www.openarchives.org/rs/terms/">
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
 {{- with site.Home.OutputFormats.Get "rs-description" }}
   <rs:ln rel="up" href="{{ .Permalink }}" />
 {{- end }}
-  <rs:md capability="capabilitylist" />
+  <rs:md capability="capabilitylist" dc:title="{{ partial "rs/blog-title.html" .Params.blog }}" />
 {{- if gt (len $pages) 0 -}}
   {{- with .OutputFormats.Get "rs-resourcelist" }}
   <url>
     <loc>{{ .Permalink }}</loc>
-    <rs:md capability="resourcelist" />
+    <rs:md capability="resourcelist" dc:title="{{ partial "rs/blog-title.html" .Params.blog }}" />
   </url>
   {{- end }}
 {{- end }}

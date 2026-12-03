@@ -1,0 +1,31 @@
+{{- /*
+  Localized blog title for ResourceSync documents. Emitted as the
+  foreign-namespace extension attribute 'dc:title'
+  ('http://purl.org/dc/elements/1.1/') on 'rs:md' elements — permitted by
+  ANSI/NISO Z39.99-2017 §7: "Communities may introduce additional
+  attributes when needed but must use an XML Namespace other than that of
+  ResourceSync and must appropriately use namespace prefixes."
+
+  Input: the blog name as used in 'data/blogs/<name>.yaml'. Returns the
+  title of the current language, falling back to any other language in
+  the data and finally to the blog name itself. Quotes, angle brackets
+  and ampersands are escaped for use inside XML attribute values.
+*/ -}}
+{{- $name := . -}}
+{{- $title := $name -}}
+{{- with index site.Data.blogs $name -}}
+  {{- with .title -}}
+    {{- if reflect.IsMap . -}}
+      {{- $t := index . site.Language.Lang -}}
+      {{- if not $t -}}
+        {{- range $lang, $value := . -}}
+          {{- if not $t -}}{{- $t = $value -}}{{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if $t -}}{{- $title = $t -}}{{- end -}}
+    {{- else -}}
+      {{- $title = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $title | replaceRE "&" "&amp;" | replaceRE "<" "&lt;" | replaceRE ">" "&gt;" | replaceRE "\"" "&quot;" -}}

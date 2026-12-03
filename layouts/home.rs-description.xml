@@ -8,7 +8,8 @@
        with the home Capability List / Resource List cross-links). All
        documents are static build output (no live freshness required). */ -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:rs="http://www.openarchives.org/rs/terms/">
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
   <rs:md capability="description" />
 {{- with .OutputFormats.Get "rs-capabilitylist" }}
   <url>
