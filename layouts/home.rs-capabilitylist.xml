@@ -5,9 +5,9 @@
        output on the home page). It advertises this Capability List's own
        Resource List plus every per-blog Capability List with at least one
        gated resource ('_partials/rs/capabilitylist-links.html' — empty
-       blogs are hidden so no pointer leads to an empty set). Only the
-       Resource List capability is implemented; the Change List, Resource
-       Dump and Change Dump capabilities of the spec are not. */ -}}
+        blogs are hidden so no pointer leads to an empty set). Only the
+        Resource List and Change List capabilities are implemented; the
+        Resource Dump and Change Dump capabilities of the spec are not. */ -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:rs="http://www.openarchives.org/rs/terms/"
         xmlns:dc="http://purl.org/dc/elements/1.1/">
@@ -19,6 +19,12 @@
   <url>
     <loc>{{ .Permalink }}</loc>
     <rs:md capability="resourcelist" />
+  </url>
+{{- end }}
+{{- with .OutputFormats.Get "rs-changelist" }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <rs:md capability="changelist" />
   </url>
 {{- end }}
 {{- partial "rs/capabilitylist-links.html" . }}

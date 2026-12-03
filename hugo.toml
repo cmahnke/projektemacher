@@ -443,7 +443,7 @@ enableRobotsTXT = true
     # ResourceSync documents, the aggregated DC document, the IIIF
     # collection aggregator and the iCalendar source data
     # ('scripts/post-calendar.py' → '/projektemacher.ics').
-    home = ["HTML", "RSS", "jsonfeed", "iiif-collection", "rs-description", "rs-capabilitylist", "rs-resourcelist", "rs-well-known", "dc-xml", "calendardata"]
+    home = ["HTML", "RSS", "jsonfeed", "iiif-collection", "rs-description", "rs-capabilitylist", "rs-resourcelist", "rs-changelist", "rs-well-known", "dc-xml", "calendardata"]
 
 [outputFormats.calendardata]
     # The gated post set for the iCalendar export ('/projektemacher.ics'):

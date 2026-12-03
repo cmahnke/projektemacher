@@ -31,5 +31,5 @@
 {{- /* Cross-links to the per-blog sets (§9): only blogs with at least one
        gated resource are enumerated. */}}
 {{- partial "rs/capabilitylist-links.html" . }}
-{{- partial "rs/set-entries.html" $pages }}
+{{- partial "rs/set-entries.html" (dict "pages" $pages) }}
 </urlset>

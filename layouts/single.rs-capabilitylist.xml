@@ -7,25 +7,37 @@
        conveyed as the foreign-namespace extension attribute 'dc:title'
        ('_partials/rs/blog-title.html') — permitted by §7: extension
        attributes must use a namespace other than ResourceSync's. The
-       Resource List entry is only
-       emitted when the blog has at least one gated resource (archive
-       filter, then has-manifest — see '_partials/rs/blog-resources.html');
-       empty blogs keep the well-formed envelope but advertise no
-       capability. Only the Resource List capability is implemented. All
-       output is static build output; no PHP. */ -}}
-{{- $pages := partial "rs/blog-resources.html" (dict "context" . "blog" .Params.blog) -}}
+       Resource List entry is only emitted when the blog has at least one
+       gated resource (archive filter, then has-manifest — see
+       '_partials/rs/blog-resources.html'), the Change List entry
+       ('_partials/rs/changed-pages.html') only when at least one of them
+       changed after publication; empty blogs keep the well-formed
+       envelope but advertise no capability. Only the Resource List and
+       Change List capabilities are implemented. All output is static
+       build output; no PHP. */ -}}
+{{- $blog := .Params.blog -}}
+{{- $pages := partial "rs/blog-resources.html" (dict "context" . "blog" $blog) -}}
+{{- $changes := partial "rs/changed-pages.html" $pages -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:rs="http://www.openarchives.org/rs/terms/"
         xmlns:dc="http://purl.org/dc/elements/1.1/">
 {{- with site.Home.OutputFormats.Get "rs-description" }}
   <rs:ln rel="up" href="{{ .Permalink }}" />
 {{- end }}
-  <rs:md capability="capabilitylist" dc:title="{{ partial "rs/blog-title.html" .Params.blog }}" />
+  <rs:md capability="capabilitylist" dc:title="{{ partial "rs/blog-title.html" $blog }}" />
 {{- if gt (len $pages) 0 -}}
   {{- with .OutputFormats.Get "rs-resourcelist" }}
   <url>
     <loc>{{ .Permalink }}</loc>
-    <rs:md capability="resourcelist" dc:title="{{ partial "rs/blog-title.html" .Params.blog }}" />
+    <rs:md capability="resourcelist" dc:title="{{ partial "rs/blog-title.html" $blog }}" />
+  </url>
+  {{- end }}
+{{- end }}
+{{- if gt (len $changes) 0 -}}
+  {{- with .OutputFormats.Get "rs-changelist" }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <rs:md capability="changelist" dc:title="{{ partial "rs/blog-title.html" $blog }}" />
   </url>
   {{- end }}
 {{- end }}

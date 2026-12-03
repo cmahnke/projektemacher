@@ -12,12 +12,13 @@
 */ -}}
 {{- $context := . -}}
 {{- range where site.RegularPages "Section" "rs" -}}
-  {{- $pages := partial "rs/blog-resources.html" (dict "context" $context "blog" .Params.blog) -}}
+  {{- $blog := .Params.blog -}}
+  {{- $pages := partial "rs/blog-resources.html" (dict "context" $context "blog" $blog) -}}
   {{- if gt (len $pages) 0 -}}
     {{- with .OutputFormats.Get "rs-capabilitylist" -}}
     <url>
       <loc>{{ .Permalink }}</loc>
-      <rs:md capability="capabilitylist" dc:title="{{ partial "rs/blog-title.html" .Params.blog }}" />
+      <rs:md capability="capabilitylist" dc:title="{{ partial "rs/blog-title.html" $blog }}" />
     </url>
     {{- end -}}
   {{- end -}}

@@ -1,0 +1,34 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- /* ResourceSync Change List (capability="changelist", §10.2 of
+       ANSI/NISO Z39.99-2017) for one blog — rendered for the virtual
+       page created by 'content/rs/_content.gotmpl' from
+       'data/blogs/<name>.yaml' (this site's ResourceSync set at
+       '/rs/<blog>/'). A snapshot of the changes to the blog's gated
+       posts at build time: pages whose 'Lastmod' is newer than their
+       creation date ('PublishDate', falling back to 'date'). Each
+       entry carries the change time as the 'datetime' attribute of
+       'rs:md change="updated"' and the entries are ordered
+       most-recent-first (§10.2). Selection (archive filter, then
+       has-manifest) lives in '_partials/rs/blog-resources.html'; the
+       date filter and order in '_partials/rs/changed-pages.html';
+       entry rendering in '_partials/rs/set-entries.html' (changes
+       mode). The blog's localized name is conveyed as the
+       foreign-namespace extension attribute 'dc:title'
+       ('_partials/rs/blog-title.html') — permitted by §7: extension
+       attributes must use a namespace other than ResourceSync's.
+       Deletions cannot be tracked in static build output; no fixity
+       (hash, length) is computed. Static build output only; no PHP. */ -}}
+{{- $blog := .Params.blog -}}
+{{- $pages := partial "rs/blog-resources.html" (dict "context" . "blog" $blog) -}}
+{{- $pages = partial "rs/changed-pages.html" $pages -}}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+{{- with .OutputFormats.Get "rs-capabilitylist" }}
+  <rs:ln rel="up" href="{{ .Permalink }}" />
+{{- end }}
+  <rs:md capability="changelist"
+         at="{{ now.Format "2006-01-02T15:04:05Z07:00" }}"
+         dc:title="{{ partial "rs/blog-title.html" $blog }}" />
+{{- partial "rs/set-entries.html" (dict "pages" $pages "changes" true) }}
+</urlset>

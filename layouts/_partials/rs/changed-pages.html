@@ -1,0 +1,24 @@
+{{- /*
+  Change filter for ResourceSync Change Lists (ANSI/NISO Z39.99-2017
+  §10.2): the input pages whose 'Lastmod' differs from their creation
+  date and is newer. 'PublishDate' falls back to 'date' in Hugo, so the
+  comparison 'Lastmod after PublishDate' means "changed after
+  publication" — the change type emitted for these entries is
+  'updated' ('_partials/rs/set-entries.html'). Deletions cannot be
+  tracked in static build output and 'created' would need a window
+  heuristic, so 'updated' is the only change type. The returned order
+  is most-recent-first (§10.2 requires Change Lists sorted in reverse
+  chronological order).
+
+  Input: a filtered page slice (the Resource List selection, e.g.
+  '_partials/rs/blog-resources.html' or the home Resource List
+  pipeline); returns the changed subset sorted by 'Lastmod'
+  descending, an empty slice when nothing changed.
+*/ -}}
+{{- $changed := slice -}}
+{{- range . -}}
+  {{- if .Lastmod.After .PublishDate -}}
+    {{- $changed = $changed | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return sort $changed ".Lastmod" "desc" -}}

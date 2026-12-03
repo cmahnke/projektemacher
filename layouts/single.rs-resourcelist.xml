@@ -23,5 +23,5 @@
   <rs:md capability="resourcelist"
          at="{{ now.Format "2006-01-02T15:04:05Z07:00" }}"
          dc:title="{{ partial "rs/blog-title.html" .Params.blog }}" />
-{{- partial "rs/set-entries.html" $pages }}
+{{- partial "rs/set-entries.html" (dict "pages" $pages) }}
 </urlset>

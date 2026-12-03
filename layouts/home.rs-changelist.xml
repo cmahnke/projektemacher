@@ -1,0 +1,34 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- /* ResourceSync Change List (capability="changelist", §10.2 of
+       ANSI/NISO Z39.99-2017) for the site-wide set. A snapshot of the
+       changes to all gated posts at build time: pages whose 'Lastmod'
+       is newer than their creation date ('PublishDate', falling back
+       to 'date'). Each entry carries the change time as the 'datetime'
+       attribute of 'rs:md change="updated"' and the entries are
+       ordered most-recent-first (§10.2). Page selection mirrors
+       'layouts/home.rs-resourcelist.xml' (archive filter first —
+       layouts/_partials/blog-posts.html with type "archive", then the
+       listable subset — functions/post-listable.html); the date filter
+       and order come from '_partials/rs/changed-pages.html'; entry
+       rendering (landing URL, describedby → dc.xml, alternate →
+       manifest) reuses '_partials/rs/set-entries.html' in changes
+       mode. Deletions cannot be tracked in static build output; no
+       fixity (hash, length) is computed. Static build output only; no
+       PHP. */ -}}
+{{- $pages := (partial "blog-posts.html" (dict "context" . "type" "archive")).ByDate -}}
+{{- $filtered := slice -}}
+{{- range $pages -}}
+  {{- if partial "functions/post-listable.html" . -}}
+    {{- $filtered = $filtered | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages = partial "rs/changed-pages.html" $filtered -}}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/">
+{{- with .OutputFormats.Get "rs-capabilitylist" }}
+  <rs:ln rel="up" href="{{ .Permalink }}" />
+{{- end }}
+  <rs:md capability="changelist"
+         at="{{ now.Format "2006-01-02T15:04:05Z07:00" }}" />
+{{- partial "rs/set-entries.html" (dict "pages" $pages "changes" true) }}
+</urlset>
