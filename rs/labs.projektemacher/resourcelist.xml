@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/rs/labs.projektemacher/capabilitylist.xml" />
+  <rs:md capability="resourcelist"
+         at="2026-12-05T12:50:42Z"
+         dc:title="Projektemacher Labs" /><url>
+    <loc>https://labs.projektemacher.org/post/tactile-feedback</loc>
+    <lastmod>2020-12-04T18:22:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/labs.projektemacher/post/tactile-feedback/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://labs.projektemacher.org/post/tactile-feedback/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://labs.projektemacher.org/post/fold-out</loc>
+    <lastmod>2021-02-26T18:22:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/labs.projektemacher/post/fold-out/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://labs.projektemacher.org/post/fold-out/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://labs.projektemacher.org/post/jpeg-xl</loc>
+    <lastmod>2021-04-17T11:22:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/labs.projektemacher/post/jpeg-xl/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://labs.projektemacher.org/post/jpeg-xl/manifest.json" type="application/ld+json" />
+  </url>
+</urlset>

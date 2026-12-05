@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/rs/merch.projektemacher/capabilitylist.xml" />
+  <rs:md capability="resourcelist"
+         at="2026-12-05T12:50:42Z"
+         dc:title="Projektemacher Merch" /><url>
+    <loc>https://merch.projektemacher.org/clothing/wir-wollen-nur-eure-seele</loc>
+    <lastmod>2021-07-25T20:45:46+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/merch.projektemacher/clothing/wir-wollen-nur-eure-seele/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://merch.projektemacher.org/clothing/wir-wollen-nur-eure-seele/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://merch.projektemacher.org/clothing/der-praktische-hypnotiseur</loc>
+    <lastmod>2022-07-19T15:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/merch.projektemacher/clothing/der-praktische-hypnotiseur/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://merch.projektemacher.org/clothing/der-praktische-hypnotiseur/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://merch.projektemacher.org/clothing/sherlock-holmes</loc>
+    <lastmod>2022-12-31T19:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/merch.projektemacher/clothing/sherlock-holmes/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://merch.projektemacher.org/clothing/sherlock-holmes/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://merch.projektemacher.org/clothing/der-flammende-baum</loc>
+    <lastmod>2025-12-01T05:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/merch.projektemacher/clothing/der-flammende-baum/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://merch.projektemacher.org/clothing/der-flammende-baum/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://merch.projektemacher.org/print/kleiderbuegel</loc>
+    <lastmod>2026-01-01T20:45:46+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/merch.projektemacher/print/kleiderbuegel/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://merch.projektemacher.org/print/kleiderbuegel/manifest.json" type="application/ld+json" />
+  </url>
+</urlset>

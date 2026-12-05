@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/en/rs/kinderbuecher/capabilitylist.xml" />
+  <rs:md capability="resourcelist"
+         at="2026-12-05T12:51:01Z"
+         dc:title="Kinderbücher" /><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/deutsche-wiegenlieder</loc>
+    <lastmod>2020-08-05T19:36:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/deutsche-wiegenlieder/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/deutsche-wiegenlieder/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/deutsche-wiegenlieder/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/glueckliche-kinderzeit</loc>
+    <lastmod>2020-09-17T07:37:34+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/glueckliche-kinderzeit/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/glueckliche-kinderzeit/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/glueckliche-kinderzeit/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/der-baer-und-das-schneiderlein</loc>
+    <lastmod>2020-10-01T17:21:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/der-baer-und-das-schneiderlein/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/der-baer-und-das-schneiderlein/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/der-baer-und-das-schneiderlein/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/kleines-volk</loc>
+    <lastmod>2020-11-01T17:21:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/kleines-volk/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/kleines-volk/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/kleines-volk/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/vieilles-chansons-et-rondes</loc>
+    <lastmod>2020-12-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/vieilles-chansons-et-rondes/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/vieilles-chansons-et-rondes/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/vieilles-chansons-et-rondes/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/100-schnurrpfeifereien</loc>
+    <lastmod>2020-12-30T07:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/100-schnurrpfeifereien/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/100-schnurrpfeifereien/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/100-schnurrpfeifereien/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/vater-ist-im-kriege</loc>
+    <lastmod>2021-02-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/vater-ist-im-kriege/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/vater-ist-im-kriege/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/vater-ist-im-kriege/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/kleksographien</loc>
+    <lastmod>2021-03-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/kleksographien/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/kleksographien/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/kleksographien/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/girls-pastimes-in-japan</loc>
+    <lastmod>2021-04-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/girls-pastimes-in-japan/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/girls-pastimes-in-japan/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/girls-pastimes-in-japan/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/ein-fabelbuch</loc>
+    <lastmod>2021-05-01T17:21:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/ein-fabelbuch/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/ein-fabelbuch/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/ein-fabelbuch/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/siebenmal-krause</loc>
+    <lastmod>2021-06-01T17:21:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/siebenmal-krause/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/siebenmal-krause/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/siebenmal-krause/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/bummelklaus</loc>
+    <lastmod>2021-07-01T17:21:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/bummelklaus/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/bummelklaus/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/bummelklaus/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/was-sagt-die-teddypolizei</loc>
+    <lastmod>2021-08-01T17:21:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/was-sagt-die-teddypolizei/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/was-sagt-die-teddypolizei/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/was-sagt-die-teddypolizei/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/das-schlaraffenland</loc>
+    <lastmod>2021-10-01T17:21:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/das-schlaraffenland/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/das-schlaraffenland/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/das-schlaraffenland/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/der-baeckerjunge-und-die-prinzessin</loc>
+    <lastmod>2021-11-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/der-baeckerjunge-und-die-prinzessin/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/der-baeckerjunge-und-die-prinzessin/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/der-baeckerjunge-und-die-prinzessin/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/vom-jochen-der-nicht-aufraumen-wollte</loc>
+    <lastmod>2021-12-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/vom-jochen-der-nicht-aufraumen-wollte/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/vom-jochen-der-nicht-aufraumen-wollte/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/fidipus-pass-auf</loc>
+    <lastmod>2022-01-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/fidipus-pass-auf/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/fidipus-pass-auf/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/fidipus-pass-auf/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/tante-anstand</loc>
+    <lastmod>2022-02-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/tante-anstand/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/tante-anstand/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/tante-anstand/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/quenottes-et-menottes</loc>
+    <lastmod>2022-03-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/quenottes-et-menottes/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/quenottes-et-menottes/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/quenottes-et-menottes/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/fliegende-untertassen</loc>
+    <lastmod>2022-04-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/fliegende-untertassen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/fliegende-untertassen/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/fliegende-untertassen/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/was-faehrt-den-da</loc>
+    <lastmod>2024-08-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/was-faehrt-den-da/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/was-faehrt-den-da/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/was-faehrt-den-da/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/ringel-ringel-reihe</loc>
+    <lastmod>2024-09-01T17:21:11+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/ringel-ringel-reihe/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/ringel-ringel-reihe/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/ringel-ringel-reihe/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/hoert-auf-den-uhu</loc>
+    <lastmod>2024-10-01T17:21:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/hoert-auf-den-uhu/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/hoert-auf-den-uhu/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/hoert-auf-den-uhu/mets.xml" type="application/xml" />
+  </url><url>
+    <loc>https://xn--kinderbcher-zhb.projektemacher.org/post/weihnachts-maerchenbuch</loc>
+    <lastmod>2024-12-01T12:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/kinderbuecher/post/weihnachts-maerchenbuch/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/weihnachts-maerchenbuch/manifest.json" type="application/ld+json" />
+    <rs:ln rel="alternate" href="https://xn--kinderbcher-zhb.projektemacher.org/post/weihnachts-maerchenbuch/mets.xml" type="application/xml" />
+  </url>
+</urlset>

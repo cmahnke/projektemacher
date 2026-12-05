@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/rs/schriftmuster/capabilitylist.xml" />
+  <rs:md capability="resourcelist"
+         at="2026-12-05T12:50:42Z"
+         dc:title="Schriftmuster" /><url>
+    <loc>https://schriftmuster.projektemacher.org/post/sonderbund-denkschrift</loc>
+    <lastmod>2020-11-01T11:25:43+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/sonderbund-denkschrift/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/sonderbund-denkschrift/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/rechnungen</loc>
+    <lastmod>2020-11-13T10:25:43+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/rechnungen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/rechnungen/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/die-weihnachtsgeschichte</loc>
+    <lastmod>2020-11-29T07:15:43+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/die-weihnachtsgeschichte/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/die-weihnachtsgeschichte/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/stickmuster-1</loc>
+    <lastmod>2020-12-13T13:59:43+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/stickmuster-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/stickmuster-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/postkarten-1</loc>
+    <lastmod>2020-12-22T17:18:43+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/postkarten-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/postkarten-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/postkarte-neujahr</loc>
+    <lastmod>2020-12-31T10:25:43+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/postkarte-neujahr/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/postkarte-neujahr/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/uhlig-metallbuchstabenfabrik</loc>
+    <lastmod>2021-04-17T11:22:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/uhlig-metallbuchstabenfabrik/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/uhlig-metallbuchstabenfabrik/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/fuehrer-durch-magdeburg</loc>
+    <lastmod>2021-07-24T18:25:06+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/fuehrer-durch-magdeburg/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/fuehrer-durch-magdeburg/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/maler-zeitung</loc>
+    <lastmod>2023-11-10T17:18:43+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/maler-zeitung/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/maler-zeitung/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/der-tanz</loc>
+    <lastmod>2024-04-01T22:10:43+01:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/der-tanz/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/der-tanz/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://schriftmuster.projektemacher.org/post/fette-metropolis</loc>
+    <lastmod>2025-07-10T12:25:06+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/schriftmuster/post/fette-metropolis/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://schriftmuster.projektemacher.org/post/fette-metropolis/manifest.json" type="application/ld+json" />
+  </url>
+</urlset>

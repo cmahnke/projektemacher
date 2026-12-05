@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/en/rs/christianmahnke/capabilitylist.xml" />
+  <rs:md capability="resourcelist"
+         at="2026-12-05T12:51:01Z"
+         dc:title="ChristianMahnke.de" /><url>
+    <loc>https://christianmahnke.de/post/print-georges-braque</loc>
+    <lastmod>2021-02-25T14:12:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-georges-braque/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-georges-braque/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-gerhard-wendland</loc>
+    <lastmod>2021-04-09T16:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-gerhard-wendland/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-gerhard-wendland/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/jpeg-xl</loc>
+    <lastmod>2021-04-17T11:22:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/jpeg-xl/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://christianmahnke.de/post/jpeg-xl/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-hermann-zapf</loc>
+    <lastmod>2021-07-03T13:42:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-hermann-zapf/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-hermann-zapf/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-gerhard-oberlaender</loc>
+    <lastmod>2021-07-04T13:42:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-gerhard-oberlaender/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-gerhard-oberlaender/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-rolf-escher</loc>
+    <lastmod>2021-08-19T15:12:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-rolf-escher/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-rolf-escher/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/photo-max-baur</loc>
+    <lastmod>2021-09-13T17:31:44+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/photo-max-baur/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/photo-max-baur/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/painting-hans-ebers</loc>
+    <lastmod>2021-10-13T15:18:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/painting-hans-ebers/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/painting-hans-ebers/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-christa-von-lettow-vorbeck</loc>
+    <lastmod>2026-04-29T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-christa-von-lettow-vorbeck/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-christa-von-lettow-vorbeck/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-helmut-boenitz</loc>
+    <lastmod>2022-02-17T17:57:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-helmut-boenitz/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-helmut-boenitz/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-computergrafik</loc>
+    <lastmod>2024-07-25T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-computergrafik/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-computergrafik/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-wolfgang-m-ludwig</loc>
+    <lastmod>2022-05-09T17:22:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-wolfgang-m-ludwig/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-wolfgang-m-ludwig/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-leslie-g-hunt</loc>
+    <lastmod>2022-08-29T17:57:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-leslie-g-hunt/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-leslie-g-hunt/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-barlach-heuer</loc>
+    <lastmod>2022-09-09T15:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-barlach-heuer/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-barlach-heuer/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/painting-francois-poggi</loc>
+    <lastmod>2022-11-23T17:18:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/painting-francois-poggi/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/painting-francois-poggi/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-eva-roemer</loc>
+    <lastmod>2026-01-02T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-eva-roemer/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-eva-roemer/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-unknown-1</loc>
+    <lastmod>2023-06-02T11:55:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-unknown-1/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-unknown-1/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-otto-richard-bossert</loc>
+    <lastmod>2023-07-08T15:15:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-otto-richard-bossert/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-otto-richard-bossert/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-elsa-hoppe</loc>
+    <lastmod>2023-07-27T09:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-elsa-hoppe/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-elsa-hoppe/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-erich-zimmer</loc>
+    <lastmod>2023-07-31T19:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-erich-zimmer/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-erich-zimmer/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-oscar-droege</loc>
+    <lastmod>2023-09-09T15:15:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-oscar-droege/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-oscar-droege/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/911tv</loc>
+    <lastmod>2026-05-11T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/911tv/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/911tv/codemeta.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/collage-helmut-boenitz</loc>
+    <lastmod>2023-11-10T17:27:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/collage-helmut-boenitz/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/collage-helmut-boenitz/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-hans-martin-erhardt</loc>
+    <lastmod>2023-12-15T16:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-hans-martin-erhardt/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-hans-martin-erhardt/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-maria-gey-heinze</loc>
+    <lastmod>2024-02-02T14:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-maria-gey-heinze/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-maria-gey-heinze/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/3d-models</loc>
+    <lastmod>2024-02-24T10:16:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/3d-models/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://christianmahnke.de/post/3d-models/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-kurt-muhlenhaupt</loc>
+    <lastmod>2024-03-27T16:47:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-kurt-muhlenhaupt/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-kurt-muhlenhaupt/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-iamo-keinen</loc>
+    <lastmod>2024-05-14T19:55:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-iamo-keinen/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-iamo-keinen/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-curt-mucke</loc>
+    <lastmod>2024-06-21T14:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-curt-mucke/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-curt-mucke/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-max-westhauser</loc>
+    <lastmod>2024-07-16T15:00:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-max-westhauser/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-max-westhauser/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-paul-wunderlich</loc>
+    <lastmod>2024-08-03T13:34:44+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-paul-wunderlich/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-paul-wunderlich/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/hdr-iiif</loc>
+    <lastmod>2024-08-28T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/hdr-iiif/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://christianmahnke.de/post/hdr-iiif/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/uv-photogrammetry</loc>
+    <lastmod>2025-09-03T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/uv-photogrammetry/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://christianmahnke.de/post/uv-photogrammetry/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/marmolada-woodcut</loc>
+    <lastmod>2024-09-15T18:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/marmolada-woodcut/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/marmolada-woodcut/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/911tv-desktop</loc>
+    <lastmod>2026-05-11T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/911tv-desktop/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/911tv-desktop/codemeta.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/haptic-feedback</loc>
+    <lastmod>2024-10-15T18:22:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/haptic-feedback/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://christianmahnke.de/post/haptic-feedback/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/drawing-art-brut</loc>
+    <lastmod>2026-04-27T00:00:00+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/drawing-art-brut/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/drawing-art-brut/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-roger-hebbelinck</loc>
+    <lastmod>2024-12-19T15:15:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-roger-hebbelinck/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-roger-hebbelinck/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-malte-sartorius</loc>
+    <lastmod>2026-07-17T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-malte-sartorius/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-malte-sartorius/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/drawing-heinrich-sielken</loc>
+    <lastmod>2024-12-30T14:50:44+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/drawing-heinrich-sielken/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/drawing-heinrich-sielken/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-cornelius-rogge</loc>
+    <lastmod>2024-12-30T14:50:44+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-cornelius-rogge/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-cornelius-rogge/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/painting-kaczmarek-tadeusz</loc>
+    <lastmod>2025-01-23T17:18:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/painting-kaczmarek-tadeusz/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/painting-kaczmarek-tadeusz/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-unknown-2</loc>
+    <lastmod>2026-11-29T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-unknown-2/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-unknown-2/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-paul-kurt-bartzsch</loc>
+    <lastmod>2025-02-11T18:15:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-paul-kurt-bartzsch/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-paul-kurt-bartzsch/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/quantenkosmos-goettingen</loc>
+    <lastmod>2025-03-27T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/quantenkosmos-goettingen/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/quantenkosmos-goettingen/codemeta.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-leo-frank</loc>
+    <lastmod>2025-03-29T13:18:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-leo-frank/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-leo-frank/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-elsa-haensgen-dingkuhn</loc>
+    <lastmod>2025-04-06T13:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-elsa-haensgen-dingkuhn/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-elsa-haensgen-dingkuhn/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-klaus-parche</loc>
+    <lastmod>2025-04-06T13:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-klaus-parche/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-klaus-parche/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-arnold-leissler</loc>
+    <lastmod>2025-04-12T13:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-arnold-leissler/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-arnold-leissler/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/watercolor-neidhardt</loc>
+    <lastmod>2025-05-15T17:45:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/watercolor-neidhardt/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/watercolor-neidhardt/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/paintings-frank-walter</loc>
+    <lastmod>2025-05-24T15:38:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/paintings-frank-walter/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/paintings-frank-walter/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/wallpaper-generator</loc>
+    <lastmod>2025-06-17T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/wallpaper-generator/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/wallpaper-generator/codemeta.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-michael-eisemann</loc>
+    <lastmod>2025-07-13T15:00:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-michael-eisemann/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-michael-eisemann/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-emma-mayer</loc>
+    <lastmod>2025-08-23T13:18:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-emma-mayer/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-emma-mayer/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-frantisek-gross</loc>
+    <lastmod>2025-09-07T14:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-frantisek-gross/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-frantisek-gross/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-alois-janak</loc>
+    <lastmod>2026-01-16T13:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-alois-janak/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-alois-janak/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-max-liebermann</loc>
+    <lastmod>2026-04-26T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-max-liebermann/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-max-liebermann/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-otto-eglau</loc>
+    <lastmod>2026-04-25T10:34:44+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-otto-eglau/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-otto-eglau/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-erich-buchwald-zinnwald</loc>
+    <lastmod>2026-05-17T14:07:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-erich-buchwald-zinnwald/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-erich-buchwald-zinnwald/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-lydia-mark</loc>
+    <lastmod>2026-05-24T15:01:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-lydia-mark/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-lydia-mark/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-unknown-3</loc>
+    <lastmod>2026-05-31T14:31:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-unknown-3/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-unknown-3/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-unknown-4</loc>
+    <lastmod>2026-11-24T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-unknown-4/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-unknown-4/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-unknown-5</loc>
+    <lastmod>2026-07-11T11:31:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-unknown-5/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-unknown-5/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-unknown-6</loc>
+    <lastmod>2026-11-24T00:00:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-unknown-6/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-unknown-6/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-karl-korab</loc>
+    <lastmod>2026-07-14T19:57:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-karl-korab/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-karl-korab/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-anna-kloubek-schrutz</loc>
+    <lastmod>2026-08-08T12:15:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-anna-kloubek-schrutz/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-anna-kloubek-schrutz/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-mehmet-gueler</loc>
+    <lastmod>2026-09-11T15:00:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-mehmet-gueler/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-mehmet-gueler/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/print-malte-sartorius-2</loc>
+    <lastmod>2026-11-13T16:30:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/print-malte-sartorius-2/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/print-malte-sartorius-2/linkedart.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://christianmahnke.de/post/painting-unknown-1</loc>
+    <lastmod>2026-11-27T15:18:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/christianmahnke/post/painting-unknown-1/dc.xml" type="application/xml" />
+    <rs:ln rel="describedby" href="https://christianmahnke.de/post/painting-unknown-1/linkedart.json" type="application/ld+json" />
+  </url>
+</urlset>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>3D Models in the browser</dc:title>
+      <dc:date>2024-02-24</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/3d-models</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>en</dc:language>
+      <dc:description>3D representation of a 60s vase in the browser</dc:description>
+      <dc:subject>Light</dc:subject>
+      <dc:subject>Licht2024</dc:subject>
+      <dc:subject>3D</dc:subject>
+      <dc:subject>Three.js</dc:subject>
+      <dc:subject>Blender</dc:subject>
+      <dc:subject>Photogrammetry</dc:subject>
+      <dc:relation>https://christianmahnke.de/post/3d-models/manifest.json</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q3010266</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q28135989</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q3525922</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  
