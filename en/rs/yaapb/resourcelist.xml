@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/en/rs/yaapb/capabilitylist.xml" />
+  <rs:md capability="resourcelist"
+         at="2026-12-12T19:08:11Z"
+         dc:title="Yaapb" /><url>
+    <loc>https://yaapb.projektemacher.org/post/verden-aller-praktica_bc_1-kodak_gold_200-sunset</loc>
+    <lastmod>2016-02-23T22:54:03+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/verden-aller-praktica_bc_1-kodak_gold_200-sunset/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/verden-aller-praktica_bc_1-kodak_gold_200-sunset/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/bassum-praktica_bc_1-kodak_gold_200-night</loc>
+    <lastmod>2016-02-23T22:55:28+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/bassum-praktica_bc_1-kodak_gold_200-night/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/bassum-praktica_bc_1-kodak_gold_200-night/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/bahnhof-bassum-praktica_bc_1-kodak_gold_200-night</loc>
+    <lastmod>2016-02-23T22:56:27+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/bahnhof-bassum-praktica_bc_1-kodak_gold_200-night/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/bahnhof-bassum-praktica_bc_1-kodak_gold_200-night/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/ueberseemuseum-bremen-praktica_bc_1-kodak_gold_200</loc>
+    <lastmod>2016-02-23T22:57:04+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/ueberseemuseum-bremen-praktica_bc_1-kodak_gold_200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/ueberseemuseum-bremen-praktica_bc_1-kodak_gold_200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/verden-aller-kodak_gold_200-sunset-pacini_x_1</loc>
+    <lastmod>2016-02-23T22:57:52+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/verden-aller-kodak_gold_200-sunset-pacini_x_1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/verden-aller-kodak_gold_200-sunset-pacini_x_1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/bassum-kodak_gold_200-x-pro-praktica_bc_1</loc>
+    <lastmod>2016-03-22T09:51:36+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/bassum-kodak_gold_200-x-pro-praktica_bc_1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/bassum-kodak_gold_200-x-pro-praktica_bc_1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/bremen-praktica_bc_1-kodak_gold_200-x-pro</loc>
+    <lastmod>2016-03-22T09:59:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/bremen-praktica_bc_1-kodak_gold_200-x-pro/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/bremen-praktica_bc_1-kodak_gold_200-x-pro/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-praktica_bc_1-agfa_apx_400</loc>
+    <lastmod>2016-03-26T18:39:54+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-praktica_bc_1-agfa_apx_400/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-praktica_bc_1-agfa_apx_400/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/bremen-praktica_bc_1-agfa_apx_400</loc>
+    <lastmod>2016-03-26T18:40:56+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/bremen-praktica_bc_1-agfa_apx_400/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/bremen-praktica_bc_1-agfa_apx_400/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/bassum-praktica_bc_1-agfa_apx_400</loc>
+    <lastmod>2016-03-26T18:48:17+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/bassum-praktica_bc_1-agfa_apx_400/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/bassum-praktica_bc_1-agfa_apx_400/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/bassum-agfa_optima_500_sensor-kodak_gold_200</loc>
+    <lastmod>2016-04-09T19:58:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/bassum-agfa_optima_500_sensor-kodak_gold_200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/bassum-agfa_optima_500_sensor-kodak_gold_200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-pouva_start-expired_film</loc>
+    <lastmod>2016-11-01T18:58:07+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-pouva_start-expired_film/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-pouva_start-expired_film/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-expired_film-pouva_start</loc>
+    <lastmod>2016-11-01T18:58:10+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-expired_film-pouva_start/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-expired_film-pouva_start/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-kodak_gold_200-praktica_bc_1-campus-cherry_blossom</loc>
+    <lastmod>2017-06-07T19:13:37+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-kodak_gold_200-praktica_bc_1-campus-cherry_blossom/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-kodak_gold_200-praktica_bc_1-campus-cherry_blossom/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-kodak_gold_200-praktica_bc_1</loc>
+    <lastmod>2017-06-07T19:21:46+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-kodak_gold_200-praktica_bc_1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-kodak_gold_200-praktica_bc_1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/expired_film-goettingen-lomographic_actionsampler-agfa_vista_plus_200</loc>
+    <lastmod>2017-06-27T21:13:47+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/expired_film-goettingen-lomographic_actionsampler-agfa_vista_plus_200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/expired_film-goettingen-lomographic_actionsampler-agfa_vista_plus_200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/agfa_vista_plus_200-expired_film-lomographic_actionsampler-goettingen</loc>
+    <lastmod>2017-06-27T21:14:26+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/agfa_vista_plus_200-expired_film-lomographic_actionsampler-goettingen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/agfa_vista_plus_200-expired_film-lomographic_actionsampler-goettingen/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-lomographic_actionsampler-agfa_vista_plus_200-expired_film</loc>
+    <lastmod>2017-06-27T21:15:06+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-lomographic_actionsampler-agfa_vista_plus_200-expired_film/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-lomographic_actionsampler-agfa_vista_plus_200-expired_film/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/lomographic_actionsampler-agfa_vista_plus_200-expired_film-hoher_meissner</loc>
+    <lastmod>2017-06-27T21:17:07+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/lomographic_actionsampler-agfa_vista_plus_200-expired_film-hoher_meissner/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/lomographic_actionsampler-agfa_vista_plus_200-expired_film-hoher_meissner/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-kodak_ektar_100-dacora_daci-levinpark</loc>
+    <lastmod>2017-07-03T16:57:28+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-kodak_ektar_100-dacora_daci-levinpark/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-kodak_ektar_100-dacora_daci-levinpark/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/new_york-found_negative</loc>
+    <lastmod>2017-07-03T16:59:30+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/new_york-found_negative/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/new_york-found_negative/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/paris-found_negative</loc>
+    <lastmod>2017-07-03T16:59:50+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/paris-found_negative/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/paris-found_negative/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/found_film-smena_symbol-expired_film</loc>
+    <lastmod>2017-07-15T14:15:14+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/found_film-smena_symbol-expired_film/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/found_film-smena_symbol-expired_film/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/kodak_star_110-porst_color_cn_200-goettingen-expired_film-levinpark</loc>
+    <lastmod>2017-07-20T17:20:28+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/kodak_star_110-porst_color_cn_200-goettingen-expired_film-levinpark/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/kodak_star_110-porst_color_cn_200-goettingen-expired_film-levinpark/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/porst_color_cn_200-kodak_star_110-goettingen-expired_film</loc>
+    <lastmod>2017-07-20T17:20:32+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/porst_color_cn_200-kodak_star_110-goettingen-expired_film/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/porst_color_cn_200-kodak_star_110-goettingen-expired_film/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/porst_color_cn_200-kodak_star_110-expired_film-goettingen</loc>
+    <lastmod>2017-07-20T17:20:35+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/porst_color_cn_200-kodak_star_110-expired_film-goettingen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/porst_color_cn_200-kodak_star_110-expired_film-goettingen/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/porst_color_cn_200-kodak_star_110-expired_film-hoher_meissner</loc>
+    <lastmod>2017-07-20T17:20:37+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/porst_color_cn_200-kodak_star_110-expired_film-hoher_meissner/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/porst_color_cn_200-kodak_star_110-expired_film-hoher_meissner/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/found_film-kiev_19-expired_film</loc>
+    <lastmod>2017-10-05T19:48:38+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/found_film-kiev_19-expired_film/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/found_film-kiev_19-expired_film/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/expired_film-goettingen-vision_super_color_200-practika_bc_1-levinpark</loc>
+    <lastmod>2018-02-14T18:53:35+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/expired_film-goettingen-vision_super_color_200-practika_bc_1-levinpark/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/expired_film-goettingen-vision_super_color_200-practika_bc_1-levinpark/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/expired_film-praktica_bc_1-goettingen-vision_super_color_200</loc>
+    <lastmod>2018-02-14T18:54:57+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/expired_film-praktica_bc_1-goettingen-vision_super_color_200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/expired_film-praktica_bc_1-goettingen-vision_super_color_200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/praktica_bc_1-expired_film-goettingen-levinpark-vision_super_color_200</loc>
+    <lastmod>2018-02-15T12:00:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/praktica_bc_1-expired_film-goettingen-levinpark-vision_super_color_200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/praktica_bc_1-expired_film-goettingen-levinpark-vision_super_color_200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/found_film-expired_film-iso_100-lomo_lc-a</loc>
+    <lastmod>2019-01-15T10:26:48+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/found_film-expired_film-iso_100-lomo_lc-a/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/found_film-expired_film-iso_100-lomo_lc-a/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-agfa_hdc_plus_200-expired_film-olympus_pen_ee</loc>
+    <lastmod>2019-04-27T14:54:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-agfa_hdc_plus_200-expired_film-olympus_pen_ee/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-agfa_hdc_plus_200-expired_film-olympus_pen_ee/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-expired_film-agfa_hdc_plus_200-olympus_pen_ee-campus-cherry_blossom</loc>
+    <lastmod>2019-04-27T15:01:22+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-expired_film-agfa_hdc_plus_200-olympus_pen_ee-campus-cherry_blossom/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-expired_film-agfa_hdc_plus_200-olympus_pen_ee-campus-cherry_blossom/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-panorama-expired_film-agfa_hdc_plus_200-olympus_pen_ee</loc>
+    <lastmod>2019-04-27T15:11:58+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-panorama-expired_film-agfa_hdc_plus_200-olympus_pen_ee/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-panorama-expired_film-agfa_hdc_plus_200-olympus_pen_ee/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-agfa_vista_plus_200-canon_ae-1</loc>
+    <lastmod>2019-05-17T09:36:11+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-agfa_vista_plus_200-canon_ae-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-agfa_vista_plus_200-canon_ae-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/wendebachstausee-smena_symbol</loc>
+    <lastmod>2019-05-17T09:36:17+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/wendebachstausee-smena_symbol/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/wendebachstausee-smena_symbol/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-campus-spring-canon_ae-1-agfa_vista_plus_200-cherry_blossom</loc>
+    <lastmod>2019-05-17T09:38:12+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-campus-spring-canon_ae-1-agfa_vista_plus_200-cherry_blossom/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-campus-spring-canon_ae-1-agfa_vista_plus_200-cherry_blossom/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/hann-muenden-canon-ae-1_agfa_apx_100</loc>
+    <lastmod>2023-04-08T08:30:06+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/hann-muenden-canon-ae-1_agfa_apx_100/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/hann-muenden-canon-ae-1_agfa_apx_100/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-sonnenuntergang-rollei-35_kodak-200</loc>
+    <lastmod>2023-09-23T08:30:06+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-sonnenuntergang-rollei-35_kodak-200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-sonnenuntergang-rollei-35_kodak-200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/sylt-fuji-disposable-camera-expired_film</loc>
+    <lastmod>2023-11-20T08:30:06+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/sylt-fuji-disposable-camera-expired_film/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/sylt-fuji-disposable-camera-expired_film/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-kirschblueten-rollei-35_kodak-200</loc>
+    <lastmod>2023-12-26T21:15:06+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-kirschblueten-rollei-35_kodak-200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-kirschblueten-rollei-35_kodak-200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-olympus-pen-ee_polaroid-200</loc>
+    <lastmod>2024-01-15T21:15:06+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-olympus-pen-ee_polaroid-200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-olympus-pen-ee_polaroid-200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/sigmaringen-olympus-pen-ee_polaroid-200</loc>
+    <lastmod>2024-02-26T21:15:06+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/sigmaringen-olympus-pen-ee_polaroid-200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/sigmaringen-olympus-pen-ee_polaroid-200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/bremerhaven-rollei-35_kodak-200</loc>
+    <lastmod>2024-03-20T04:06:06+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/bremerhaven-rollei-35_kodak-200/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/bremerhaven-rollei-35_kodak-200/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/goettingen-yashica-samurai</loc>
+    <lastmod>2025-01-17T17:00:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/goettingen-yashica-samurai/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/goettingen-yashica-samurai/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/luebeck-yahica-samurai</loc>
+    <lastmod>2025-08-30T15:00:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/luebeck-yahica-samurai/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/luebeck-yahica-samurai/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/prague-yashica-samurai</loc>
+    <lastmod>2026-03-19T15:00:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/prague-yashica-samurai/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/prague-yashica-samurai/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://yaapb.projektemacher.org/post/bad-driburg-agfa_apx_100-canon_ae_1</loc>
+    <lastmod>2026-10-20T18:52:22+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/yaapb/post/bad-driburg-agfa_apx_100-canon_ae_1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://yaapb.projektemacher.org/post/bad-driburg-agfa_apx_100-canon_ae_1/manifest.json" type="application/ld+json" />
+  </url>
+</urlset>

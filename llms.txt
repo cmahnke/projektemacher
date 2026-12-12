@@ -1,0 +1,85 @@
+# Projektemacher
+
+> Blog Potpourri
+
+## Author
+
+Christian Mahnke
+- [Archiv](https://projektemacher.org/archive/): 
+- [Blogs](https://projektemacher.org/blogs/): 
+- [IIIF-Sammlungs-Browser](https://projektemacher.org/collection-browser/): 
+- [Kontakt](https://projektemacher.org/contact/): 
+- [ResourceSync](https://projektemacher.org/rs/): 
+- [Über das Logo](https://projektemacher.org/logo/): 
+- [Über diese Seite](https://projektemacher.org/about/): 
+
+## Archiv
+
+
+
+
+## Blogs
+
+
+
+- [Plastikwarenfabrik](https://projektemacher.org/blog/plastikwarenfabrik/): KI Experimente - Hauptsächlich Slop
+- [Never Built Göttingen](https://projektemacher.org/blog/never-built/): Dieses Blog präsentiert nie gebaute Architektur in Göttingen
+- [Vintage Reality](https://projektemacher.org/blog/vintagereality/): "Virtuelle Realität" im 19. und 20. Jahrhundert
+- [9/11 TV](https://projektemacher.org/blog/911tv/): 9/11 Echtzeit TV
+- [Wilma Bräuner](https://projektemacher.org/blog/wilmabraeuner/): Ausstellung 6. Bis 17 Dezember 2022 in der Stadtgalerie „Alte Post“, Westerland
+- [Projektemacher Merch](https://projektemacher.org/blog/merch.projektemacher/): Produktentwürfe aus meinen Sammlungen
+- [ChristianMahnke.de](https://projektemacher.org/blog/christianmahnke/): Über mich
+- [Projektemacher Labs](https://projektemacher.org/blog/labs.projektemacher/): Experimente zu Inhalten und Blogs
+- [Briefsteller](https://projektemacher.org/blog/briefsteller/): Beispielbriefe aus alten Briefstellern (um 1900)
+- [Schriftmuster](https://projektemacher.org/blog/schriftmuster/): Dieses Blog präsentiert alte Schriftmuster
+- [Backsteinexpressionismus](https://projektemacher.org/blog/backsteinexpressionismus/): Backsteinexpressionismus in alten Ansichten
+- [Kleiderbügel](https://projektemacher.org/blog/kleiderbuegel/): Alte Kleiderbügel
+- [Projektemacher](https://projektemacher.org/blog/projektemacher/): Überblog (dieses Blog)
+- [Kinderbücher](https://projektemacher.org/blog/kinderbuecher/): Alte, schöne und fragwürdige Kinderbücher
+- [Vorsatzpapier](https://projektemacher.org/blog/vorsatzpapier/): Dieses Blog präsentiert alte Vorsatzpapiere
+- [Blaufußtölpel](https://projektemacher.org/blog/blaufusstoelpel/): Ein Blog über historische Mode
+- [Krähenbeißer](https://projektemacher.org/blog/kraehenbeisser/): Historische Abbildungen von Krähenbeißern
+- [Ric - An unknown artist](https://projektemacher.org/blog/ric-unknownartist/): Dieses Blog begibt sich auf die Spuren eines unbekannten Künstlers - Ric
+- [Yaapb](https://projektemacher.org/blog/yaapb/): Yet another analog photo blog
+- [Flohmarktfunde](https://projektemacher.org/blog/flohmarktfunde/): Fundstücke vom Flohmarkt und aus Trödelläden
+- [Diapraesentation](https://projektemacher.org/blog/diapraesentation/): Moderne Präsentationen mit alter Technik
+- [Hässliche Plastiktiere und Zeugs](https://projektemacher.org/blog/haesslicheplastiktiereundzeugs/): Fotodokumentation über Tierparaden
+
+## ResourceSync
+
+
+
+- [911tv](https://projektemacher.org/rs/911tv/capabilitylist.xml)
+- [aeh.xyz](https://projektemacher.org/rs/aeh.xyz/capabilitylist.xml)
+- [alte-werbung](https://projektemacher.org/rs/alte-werbung/capabilitylist.xml)
+- [backsteinexpressionismus](https://projektemacher.org/rs/backsteinexpressionismus/capabilitylist.xml)
+- [besteck](https://projektemacher.org/rs/besteck/capabilitylist.xml)
+- [blaufusstoelpel](https://projektemacher.org/rs/blaufusstoelpel/capabilitylist.xml)
+- [briefsteller](https://projektemacher.org/rs/briefsteller/capabilitylist.xml)
+- [christianmahnke](https://projektemacher.org/rs/christianmahnke/capabilitylist.xml)
+- [diapraesentation](https://projektemacher.org/rs/diapraesentation/capabilitylist.xml)
+- [flohmarktfunde](https://projektemacher.org/rs/flohmarktfunde/capabilitylist.xml)
+- [flugzeugbesteck](https://projektemacher.org/rs/flugzeugbesteck/capabilitylist.xml)
+- [goettingen2040](https://projektemacher.org/rs/goettingen2040/capabilitylist.xml)
+- [haesslicheplastiktiereundzeugs](https://projektemacher.org/rs/haesslicheplastiktiereundzeugs/capabilitylist.xml)
+- [hortenkachel](https://projektemacher.org/rs/hortenkachel/capabilitylist.xml)
+- [kaleidoskope](https://projektemacher.org/rs/kaleidoskope/capabilitylist.xml)
+- [kinderbuecher](https://projektemacher.org/rs/kinderbuecher/capabilitylist.xml)
+- [kleiderbuegel](https://projektemacher.org/rs/kleiderbuegel/capabilitylist.xml)
+- [kraehenbeisser](https://projektemacher.org/rs/kraehenbeisser/capabilitylist.xml)
+- [kunst-in-goettingen](https://projektemacher.org/rs/kunst-in-goettingen/capabilitylist.xml)
+- [labs.projektemacher](https://projektemacher.org/rs/labs.projektemacher/capabilitylist.xml)
+- [merch.projektemacher](https://projektemacher.org/rs/merch.projektemacher/capabilitylist.xml)
+- [never-built](https://projektemacher.org/rs/never-built/capabilitylist.xml)
+- [plastikwarenfabrik](https://projektemacher.org/rs/plastikwarenfabrik/capabilitylist.xml)
+- [projektemacher](https://projektemacher.org/rs/projektemacher/capabilitylist.xml)
+- [ric-unknownartist](https://projektemacher.org/rs/ric-unknownartist/capabilitylist.xml)
+- [schatten](https://projektemacher.org/rs/schatten/capabilitylist.xml)
+- [schriftmuster](https://projektemacher.org/rs/schriftmuster/capabilitylist.xml)
+- [strandkorbkombin.at](https://projektemacher.org/rs/strandkorbkombin.at/capabilitylist.xml)
+- [unterfuehrungen](https://projektemacher.org/rs/unterfuehrungen/capabilitylist.xml)
+- [vintagereality](https://projektemacher.org/rs/vintagereality/capabilitylist.xml)
+- [vorsatzpapier](https://projektemacher.org/rs/vorsatzpapier/capabilitylist.xml)
+- [wilmabraeuner](https://projektemacher.org/rs/wilmabraeuner/capabilitylist.xml)
+- [yaapb](https://projektemacher.org/rs/yaapb/capabilitylist.xml)
+

@@ -1,0 +1,433 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+    <title>Projektemacher</title>
+    <link>https://projektemacher.org/</link>
+    <description>Recent content on Projektemacher</description>
+    <generator>Hugo 0.170.1</generator><language>de</language><atom:link href="https://projektemacher.org/index.xml" rel="self" type="application/rss+xml" /><item><title>Kleiderbügel: Chemische Reinigung Sievers Bad Lauterberg</title>
+        <link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/219</link>
+        <pubDate>Tue, 08 Dec 2026 12:47:44 +0200</pubDate>
+        <guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/219</guid><description>&lt;p&gt;Chemische Reinigung Sievers Bad Lauterberg&lt;/p&gt;
+</description></item>
+    <item><title>Plastikwarenfabrik: NekloFeed: Nekrolog-Aggregator als RSS-Feed</title>
+        <link>https://plastikwarenfabrik.projektemacher.org/vibe-coding/nekrofeed</link>
+        <pubDate>Tue, 01 Dec 2026 21:43:17 +0100</pubDate>
+        <guid>https://plastikwarenfabrik.projektemacher.org/vibe-coding/nekrofeed</guid><description>&lt;p&gt;&lt;img src=&#34;https://projektemacher.org/post/plastikwarenfabrik/vibe-coding/nekrofeed/logo.jpeg&#34; alt=&#34;NekloFeed Logo&#34;&gt;&lt;/p&gt;
+&lt;p&gt;Wikipedia pflegt mit dem &lt;a href=&#34;https://de.wikipedia.org/wiki/Nekrolog_2026&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;deutschen Nekrolog&lt;/a&gt; und der englischen Seite &lt;a href=&#34;https://en.wikipedia.org/wiki/Deaths_in_2026&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Deaths in 2026&lt;/a&gt; zwei sehr aktive Listen verstorbener Persönlichkeiten. Wer die Entwicklungen lieber in seinem Feed-Reader liest statt die Seiten manuell zu durchstöbern, bekommt mit &lt;strong&gt;NekloFeed&lt;/strong&gt; einen einzigen, deduplizierten RSS-Feed.&lt;/p&gt;
+&lt;p&gt;Live ist das Ganze unter&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://cmahnke.github.io/nekrofeed/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;https://cmahnke.github.io/nekrofeed/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://cmahnke.github.io/nekrofeed/feed.xml&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;https://cmahnke.github.io/nekrofeed/feed.xml&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Die Startseite parst den Feed direkt mit JavaScript (&lt;code&gt;fetch&lt;/code&gt; + &lt;code&gt;DOMParser&lt;/code&gt;) und bietet Abonnieren- und Kopieren-Buttons — ganz ohne Framework.&lt;/p&gt;
+&lt;h2 id=&#34;wie-es-funktioniert&#34;&gt;
+  Wie es funktioniert
+  &lt;a class=&#34;heading-link&#34; href=&#34;#wie-es-funktioniert&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Holt&lt;/strong&gt; die aktuelle Monatsseite beider Sprachversionen über die MediaWiki-API (&lt;code&gt;action=query&lt;/code&gt;, &lt;code&gt;prop=revisions&lt;/code&gt;). „Aktueller Monat“ ist &lt;code&gt;Europe/Berlin&lt;/code&gt; — deutsche Seite &lt;code&gt;Nekrolog_{Monat}_{Jahr}&lt;/code&gt;, englische Seite &lt;code&gt;Deaths_in_{Jahr}&lt;/code&gt; mit dem jeweiligen Monatsabschnitt.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Parst&lt;/strong&gt; die deutsche Tabelle (&lt;code&gt;Tag | Name | Beruf | Alter | Beleg&lt;/code&gt;) und die englischen Tages-Aufzählungen und überführt beides in einen einheitlichen Eintrag.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dedup&lt;/strong&gt; via Wikidata-QID (&lt;code&gt;prop=pageprops&lt;/code&gt;, &lt;code&gt;wikibase_item&lt;/code&gt;). Deutsche und englische Varianten derselben Person fallen in eine Zeile zusammen. Seiten ohne Artikel (Redlinks) bekommen einen Fallback-Key aus Name + Todestag und werden bei jedem Lauf erneut versucht.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Speichert&lt;/strong&gt; in eine SQLite-Datenbank (&lt;code&gt;data/nekrofeed.db&lt;/code&gt;, das „Backlog“ aller verarbeiteten Personen), ein menschenlesbares Archiv (&lt;code&gt;data/archive/&amp;lt;YYYY-MM&amp;gt;.json&lt;/code&gt;) und &lt;code&gt;data/state.json&lt;/code&gt; mit den Seiten-Revisionen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Erzeugt&lt;/strong&gt; &lt;code&gt;docs/feed.xml&lt;/code&gt; (RSS 2.0). GUID ist das Wikidata-Item, &lt;code&gt;pubDate&lt;/code&gt; der Todestag um 12:00 Uhr Berliner Zeit — dadurch bleibt die Sortierung stabil und der Feed springt nicht bei jedem Lauf um. Wenn keine der beiden Quellseiten sich geändert hat, beendet sich der Lauf früh (&lt;code&gt;changed_since&lt;/code&gt;-Check) und es gibt keinen leeren Commit.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;automatik&#34;&gt;
+  Automatik
+  &lt;a class=&#34;heading-link&#34; href=&#34;#automatik&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Ein GitHub-Actions-Workflow läuft alle zwei Stunden (&lt;code&gt;0 */2 * * *&lt;/code&gt;, plus manueller Dispatch), führt &lt;code&gt;python -m nekrofeed&lt;/code&gt; aus und committet &lt;code&gt;data/&lt;/code&gt; und &lt;code&gt;docs/&lt;/code&gt;. Ein weiterer Workflow deployt &lt;code&gt;docs/&lt;/code&gt; auf GitHub Pages. Weibere: Die CI läuft Lint (&lt;code&gt;ruff&lt;/code&gt;) und Tests (&lt;code&gt;pytest&lt;/code&gt;) bei jedem Push und Pull Request — und auch manuell.&lt;/p&gt;
+&lt;h2 id=&#34;technik-im-detail&#34;&gt;
+  Technik im Detail
+  &lt;a class=&#34;heading-link&#34; href=&#34;#technik-im-detail&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Reines Python (Standardbibliothek, kein &lt;code&gt;pip install&lt;/code&gt; nötig) — &lt;code&gt;urllib&lt;/code&gt;, &lt;code&gt;sqlite3&lt;/code&gt;, &lt;code&gt;json&lt;/code&gt;, &lt;code&gt;xml.etree&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Wikimedia-Respekt: identifizierbarer User-Agent (&lt;code&gt;NekloFeed/1.0 (…; User:CMahnke)&lt;/code&gt;), Retries mit exponentiellem Backoff und Beachtung von &lt;code&gt;Retry-After&lt;/code&gt; bei 429/503, Fail-fast bei 4xx-Fehlern.&lt;/li&gt;
+&lt;li&gt;Getestet: 13 Offline-Unit-Tests (Parser inkl. Pipelinks, QID-Merge, RSS-Wohlgeformtheit/-Sortierung, Retry-Verhalten).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;attribution&#34;&gt;
+  Attribution
+  &lt;a class=&#34;heading-link&#34; href=&#34;#attribution&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Wikipedia-Inhalte stehen unter &lt;a href=&#34;https://creativecommons.org/licenses/by-sa/4.0/deed.de&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;CC BY-SA 4.0&lt;/a&gt;. NekloFeed verlinkt auf Wikipedia und Wikidata und republishiert keine Artikeltexte über kurze, faktische Beruf-/Altersfelder hinaus. Der Code steht unter MIT — der Repository-Link steht im NekloFeed-Projekt selbst.&lt;/p&gt;
+</description></item>
+    <item><title>Kleiderbügel: fahning</title>
+        <link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/218</link>
+        <pubDate>Tue, 01 Dec 2026 12:47:44 +0200</pubDate>
+        <guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/218</guid><description>&lt;p&gt;fahning&lt;/p&gt;
+</description></item>
+    <item><title>ChristianMahnke.de: Sinclair FTV 1</title>
+        <link>https://christianmahnke.de/post/object-sinclair-ftv1</link>
+        <pubDate>Sun, 29 Nov 2026 11:30:44 +0200</pubDate>
+        <guid>https://christianmahnke.de/post/object-sinclair-ftv1</guid><description>&lt;p&gt;Ich habe mal wieder ein interessantes Objekt gefunden&amp;hellip;&lt;/p&gt;
+&lt;p&gt;&amp;hellip;diesmal ist es ein tragbarer Fernseher aus dem Jahr 1983:  &lt;a href=&#34;https://en.wikipedia.org/wiki/TV80&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Sinclair FTV 1&lt;/a&gt;. Im Gegensatz zu anderen mobilen Fernsehern aus dieser Zeit ist dieser tatsächlich flach. Dies wird durch eine um 90° angewinkelte Elektronenkanone (der Teil, der die Bildröhre nach hinten verlängert) und eine Linse über der Phosphorschicht, die das Bild vergrößert, erreicht.&lt;/p&gt;
+&lt;ul class=&#34;gallery&#34;&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/object-sinclair-ftv1/citation.bibimg/front.jpg&#34;alt=&#34;Vorderansicht&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/object-sinclair-ftv1/citation.bibimg/side.jpg&#34;alt=&#34;Seitenansicht&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/object-sinclair-ftv1/citation.bibimg/back.jpg&#34;alt=&#34;Rückansicht&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Interessant ist auch die Batterie für die mobile Stromversorgung: Sie konnte von der Seite in einen Schlitz geschoben werden.&lt;/p&gt;
+&lt;p&gt;Das Design des Gehäuses stammt von &lt;a href=&#34;https://en.wikipedia.org/wiki/Rick_Dickinson&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Rick Dickinson&lt;/a&gt; (englisch), die deutlich bekannteren Computer von Sinclair entwarf, zum Beispiel den&lt;a href=&#34;https://en.wikipedia.org/wiki/ZX81&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;ZX81&lt;/a&gt; und den &lt;a href=&#34;https://en.wikipedia.org/wiki/ZX_Spectrum&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;ZX Spectrum&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;videos&#34;&gt;
+  Videos
+  &lt;a class=&#34;heading-link&#34; href=&#34;#videos&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Eine etwas ausführlichere Beschreibung des Geräts:&lt;/p&gt;
+
+    &lt;div class=&#34;youtube-video&#34;&gt;
+    			&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/w3SbEZazxVY?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; title=&#34;DuB-EnG: SINCLAIR TV80 FTV1 Retro POCKET TV with Mini Flat CRT - Teardown and How it works&#34;&gt;&lt;/iframe&gt;
+    		&lt;/div&gt;
+
+
+&lt;p&gt;Eine historische Dokumentation der BBC über &lt;a href=&#34;https://de.wikipedia.org/wiki/Clive_Sinclair&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Clive Sinclair&lt;/a&gt;, in der auch die Bildröhre erwähnt wird.&lt;/p&gt;
+
+    &lt;div class=&#34;youtube-video&#34;&gt;
+    			&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/aRfazZK-nVs?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=398&#34; title=&#34;1981: Inventor CLIVE SINCLAIR on the ZX80 and TV80 | Pacesetters | Retro Tech | BBC Archive&#34;&gt;&lt;/iframe&gt;
+    		&lt;/div&gt;</description></item>
+    <item><title>ChristianMahnke.de: Abstraktes Gemälde unbekannter Herkunft</title>
+        <link>https://christianmahnke.de/post/painting-unknown-1</link>
+        <pubDate>Fri, 27 Nov 2026 15:18:44 +0200</pubDate>
+        <guid>https://christianmahnke.de/post/painting-unknown-1</guid><description>&lt;p&gt;Ich habe ein abstrakte Gemälde eines bisher unbekannte Künstlers gefunden&amp;hellip;&lt;/p&gt;
+&lt;p&gt;Mir gefallen die Farben und der Schwung, der durch die Anordnung der farbigen Flächen entsteht.&lt;/p&gt;
+&lt;ul class=&#34;gallery&#34;&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/painting-unknown-1/citation.bibimg/painting.jpg&#34;alt=&#34;Gemälde&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/painting-unknown-1/citation.bibimg/detail.jpg&#34;alt=&#34;Detail&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/painting-unknown-1/citation.bibimg/back.jpg&#34;alt=&#34;Rückseite&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Leider ist das Bild nicht signiert. Am Rand sind Bleistiftlinien zur Begrenzung sowie Übermalungen in Weiß erkennbar, mit denen der Rand begradigt wurde (siehe Detailaufnahme). Auf der Rückseite befinden sich leider keine weiteren Hinweise. Die Bräunung der Pappe und die Papierklebestreifen deuten jedoch darauf hin, dass das Bild vor mindestens 40 bis 50 Jahren gerahmt wurde.&lt;/p&gt;
+&lt;p&gt;Das Motiv ist ein abstrahiertes Zifferblatt, das einer leichten Spirale (von innen - bei 1 Uhr - nach außen - bei 12 Uhr) folgt.&lt;/p&gt;
+&lt;p&gt;Übrigens hat sich das Bild bisher einer KI-gestützten Analyse entzogen, da bisher kein Modell in der Lage war, das Motiv zu erkennen. Damit dürfte es auch schwer werden, die bisherigen Ansätze zur &lt;a href=&#34;https://christianmahnke.de/post/ai-artist-identification/&#34;ZgotmplZ&gt;KI-unterstützten Zuschreibung&lt;/a&gt; zu nutzen. Dadurch wird dieses Bild zu einem interessanten Fall, um solche Probleme zu untersuchen.&lt;/p&gt;</description></item>
+    <item><title>ChristianMahnke.de: KI unterstützte Zuschreibungen</title>
+        <link>https://christianmahnke.de/post/ai-artist-identification</link>
+        <pubDate>Wed, 25 Nov 2026 22:52:22 +0200</pubDate>
+        <guid>https://christianmahnke.de/post/ai-artist-identification</guid><description>&lt;p&gt;Gestern Abend konnten zwei Werke mit bisher unbekannter Künstlerzuordnung identifiziert werden&amp;hellip;.&lt;/p&gt;
+&lt;p&gt;Diesmal mit Hilfe von KI. Grundsätzlich hat bei beiden geholfen, dass ich (sofern vorhanden) neben einem Foto der Grafik auch immer eine Großaufnahme der Signatur einem Beitrag hinzugefügt habe.&lt;/p&gt;
+&lt;h2 id=&#34;gefunden&#34;&gt;
+  Gefunden
+  &lt;a class=&#34;heading-link&#34; href=&#34;#gefunden&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ein &lt;a href=&#34;https://christianmahnke.de/post/print-unknown-6/&#34;ZgotmplZ&gt;Holzschnitt von Juan Castells Martí (1906-1980)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Eine &lt;a href=&#34;https://christianmahnke.de/post/drawing-art-brut/&#34;ZgotmplZ&gt;Zeichnung von Hartmut Eing (1938-2021)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Beide Zuschreibungen stammen von der KI der Google-Bildersuche. Die erledigt solche Aufgaben übrigens deutlich besser als Gemini, das ist von alleine leider &lt;a href=&#34;https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/grounding/grounding-with-google-search&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;nicht in der Lage mit der Google Bildersuche zu interagieren&lt;/a&gt;. Ich konnte beide Ergebnisse visuell verifizieren (Stil und Signatur). Ein Vergleichsobjekt ist jeweils in dem Beitrag verlinkt.
+Versuche, andere Modelle direkt dazu zu bringen, die Google-Bildersuche zu nutzen, sind an einem Bot-Schutz gescheitert. Allerdings hat es DeepSeek V4.1 Flash 1017 in Verbindung mit &lt;a href=&#34;https://github.com/omkarcloud/google-scraper&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Omkarcloud Camoufox scraper&lt;/a&gt; geschafft beide Namen als jeweils ersten Kandidaten zu finden.&lt;/p&gt;
+&lt;h2 id=&#34;weitere-versuche&#34;&gt;
+  Weitere Versuche
+  &lt;a class=&#34;heading-link&#34; href=&#34;#weitere-versuche&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Übrigens gab es auch bei anderen Bildern Vorschläge, die aber einer Überprüfung der Signaturen nicht standhielten, sofern sie überhaupt zu genügend Referenzmaterialien führten. Die interessantesten Beispiele sind:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://christianmahnke.de/post/print-unknown-1&#34;ZgotmplZ&gt;Siebdruck einer Glühbirne&lt;/a&gt;: Könnte von Helga Jahnke (1939-2024) sein - aber die Signaturen und der Stil (der im Netz verfügbaren) Bilder stimmen nicht überein.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://christianmahnke.de/post/print-unknown-3&#34;ZgotmplZ&gt;Holzschnitt &amp;ldquo;Am Hang&amp;rdquo;&lt;/a&gt;: Hier ist der Künstler zwar dem Namen nach bekannt, aber nicht mehr. Ein Lehrer mit diesem Namen wurde in Danzig identifiziert, allerdings sind keine Vergleichswerke bekannt:
+&lt;ul&gt;
+&lt;li&gt;Im &lt;a href=&#34;https://pbc.gda.pl/Content/3703/Od_714_8_1914.pdf#page=591&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Danziger Adressbuch von 1914&lt;/a&gt; ist unter &amp;ldquo;Winkelmann&amp;rdquo; an der Adresse Am Holzraum 20 &amp;ldquo;Josef, Lehrer&amp;rdquo; aufgeführt. Auch die &lt;a href=&#34;https://data.onb.ac.at/ANNO/clk19130612?seite=1&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Karlsbad-Gästeverzeichnisse für 1913&lt;/a&gt; und &lt;a href=&#34;https://data.onb.ac.at/ANNO/clk19140615?seite=4&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;1914&lt;/a&gt; weisen ihn als Lehrer aus Danzig aus.&lt;/li&gt;
+&lt;li&gt;Das &lt;a href=&#34;https://books.google.com/books?id=pUnxVraz7o0C&amp;amp;dq=%22Winkelmann%22&amp;#43;%22Am&amp;#43;Holzraum%22&amp;#43;%22Lehrer%22&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Danziger Adressbuch von 1939&lt;/a&gt; führt in derselben Straße einen Oberlehrer namens &amp;ldquo;Winkelmann, Jos.&amp;rdquo; auf.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Beide Ergebnisse wurden von GPT-6.2 Sol (max) für jeweils ca. 5$ geliefert.&lt;/p&gt;
+&lt;h2 id=&#34;nächste-schritte&#34;&gt;
+  Nächste Schritte
+  &lt;a class=&#34;heading-link&#34; href=&#34;#n%c3%a4chste-schritte&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Da sich der Bot-Schutz der Google-Bildersuche automatisiert überwinden lässt, ist es möglich, die Suche nach visuell ähnlichen Kandidaten durch einen Agenten durchführen zu lassen, inklusive einer groben Klassifikation (Kandidaten mit Signaturen). Diese Klassifikation könnte dann wiederum genutzt werden, um weitere Recherchen zu Techniken, Stilen und Vergleichsmaterialien zu ermöglichen. ggf. sind so auch direkte Vergleiche von Signaturen möglich. All das könnte in einem allgemeinen Skill für diese Aufgabe münden.&lt;/p&gt;
+&lt;p&gt;Beim Warten auf den Zug heute Morgen sah ich dann noch einen sehr vergleichbaren Ansatz bei Heise Online: &lt;a href=&#34;https://www.heise.de/news/KI-ermittelt-in-22-Minuten-den-unbekannten-Zeichner-eines-Skizzenbuchs-von-1808-11537049.html&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;KI ermittelt in 22 Minuten den unbekannten Zeichner eines Skizzenbuchs von 1808&lt;/a&gt;.&lt;/p&gt;</description></item>
+    <item><title>Kleiderbügel: Kleidung Sauer Frankfurt/M.</title>
+        <link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/217</link>
+        <pubDate>Tue, 24 Nov 2026 12:47:44 +0200</pubDate>
+        <guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/217</guid><description>&lt;p&gt;Spezialhaus für Vetrix - Kleidung Sauer Frankfurt/M., Zeil 111, Tel. 27794&lt;/p&gt;
+</description></item>
+    <item><title>Kleiderbügel: Möller &amp; Schade</title>
+        <link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/216</link>
+        <pubDate>Tue, 17 Nov 2026 12:47:44 +0200</pubDate>
+        <guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/216</guid><description>&lt;p&gt;Möller &amp;amp; Schade
+Das Haus der guten Bekleidung
+Cuxhaven&lt;/p&gt;
+</description></item>
+    <item><title>ChristianMahnke.de: Linolschitt von Malte Sartorius (1933-2017)</title>
+        <link>https://christianmahnke.de/post/print-malte-sartorius-2</link>
+        <pubDate>Fri, 13 Nov 2026 16:30:00 +0200</pubDate>
+        <guid>https://christianmahnke.de/post/print-malte-sartorius-2</guid><description>&lt;p&gt;Ein neuer Linolschitt von &lt;a href=&#34;https://de.wikipedia.org/wiki/Malte_Sartorius&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Malte Sartorius&lt;/a&gt; (1933-2017) (&lt;a href=&#34;https://www.artnet.de/k%C3%BCnstler/malte-sartorius/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;bei artnet&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;Dies ist bereits der zweite Druck von Malte Satorius in der Sammlung, der &lt;a href=&#34;https://christianmahnke.de/post/print-malte-satorius/&#34;ZgotmplZ&gt;Erste war eine Weihnachtskarte&lt;/a&gt;.&lt;/p&gt;
+&lt;ul class=&#34;gallery&#34;&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/print-malte-sartorius-2/citation.bibimg/print.jpg&#34;alt=&#34;Druck&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/print-malte-sartorius-2/citation.bibimg/signature.jpg&#34;alt=&#34;Signatur&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Malte Sartorius (1933–2017) war Maler und Grafiker, der über drei Jahrzehnte als Professor an der Hochschule für Bildende Künste Braunschweig (HBK) lehrte. Heute verwaltet die Künstlerstiftung Malte Sartorius seinen Nachlass.&lt;/p&gt;
+&lt;p&gt;Der Druck ist auch im Werkverzeichnis von Malte Sartorius (&amp;ldquo;Malte Sartorius. Das Graphische Werk - Druckgraphik von 1955 bis 1977&amp;rdquo;) zu finden: &amp;ldquo;Ohne Titel&amp;rdquo;, Katalognummer 233, S. 228. Dort ist er allerdings auf der Seite liegend abgebildet, die Auflage beträgt 100.&lt;/p&gt;</description></item>
+    <item><title>Kleiderbügel: C. Louis Weber Hannover</title>
+        <link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/215</link>
+        <pubDate>Tue, 10 Nov 2026 12:47:44 +0200</pubDate>
+        <guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/215</guid><description>&lt;p&gt;Über 100 Jahre
+C. Louis Weber
+Hannover&lt;/p&gt;
+</description></item>
+    <item><title>Plastikwarenfabrik: Cremiges Kartoffelgratin mit Crème fraîche.</title>
+        <link>https://plastikwarenfabrik.projektemacher.org/vibe-cooking/potato-gratin</link>
+        <pubDate>Sun, 08 Nov 2026 17:33:09 +0200</pubDate>
+        <guid>https://plastikwarenfabrik.projektemacher.org/vibe-cooking/potato-gratin</guid><description>&lt;p&gt;Hier ist das Rezept für das Kartoffelgratin mit Crème fraîche im reinen Markdown-Format:&lt;/p&gt;
+&lt;h1 id=&#34;kartoffelgratin-mit-crème-fraîche&#34;&gt;
+  Kartoffelgratin mit Crème fraîche
+  &lt;a class=&#34;heading-link&#34; href=&#34;#kartoffelgratin-mit-cr%c3%a8me-fra%c3%aeche&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h1&gt;
+&lt;p&gt;Ein klassisches, unglaublich cremiges Kartoffelgratin durch die Verwendung von reichhaltiger Crème fraîche.&lt;/p&gt;
+&lt;h2 id=&#34;zutaten-ca-4-personen&#34;&gt;
+  Zutaten (ca. 4 Personen)
+  &lt;a class=&#34;heading-link&#34; href=&#34;#zutaten-ca-4-personen&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;1 kg Kartoffeln&lt;/strong&gt; (festkochend oder vorwiegend festkochend)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;200 g Crème fraîche&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;150 ml Milch&lt;/strong&gt; (alternativ Gemüsebrühe)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;100 g geriebener Käse&lt;/strong&gt; (z. B. Gruyère, Emmentaler oder Gouda)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;1–2 Knoblauchzehen&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Etwas Butter&lt;/strong&gt; zum Fetten der Form&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Salz und frisch gemahlener Pfeffer&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Frisch geriebene Muskatnuss&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;zubereitung&#34;&gt;
+  Zubereitung
+  &lt;a class=&#34;heading-link&#34; href=&#34;#zubereitung&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Vorbereitung:&lt;/strong&gt; Den Backofen auf &lt;strong&gt;180 °C Ober-/Unterhitze&lt;/strong&gt; (160 °C Umluft) vorheizen. Eine Auflaufform gründlich mit Butter einfetten. Den Knoblauch fein hacken oder pressen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Kartoffeln schneiden:&lt;/strong&gt; Die Kartoffeln schälen und mit einem Gemüsehobel in &lt;strong&gt;ca. 2–3 mm dünne Scheiben&lt;/strong&gt; schneiden. &lt;em&gt;(Die Scheiben nicht abwaschen, da die natürliche Stärke die Sauce bindet).&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Schichten:&lt;/strong&gt; Die Kartoffelscheiben gleichmäßig in der Auflaufform schichten. Den gehackten Knoblauch dazwischen verteilen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Creme anrühren:&lt;/strong&gt; Crème fraîche und Milch in einer Schüssel glattrühren. Kräftig mit Salz, Pfeffer und Muskatnuss würzen. Die Mischung gleichmäßig über die Kartoffeln gießen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Backen (Teil 1):&lt;/strong&gt; Das Gratin im Ofen für ca. &lt;strong&gt;35 bis 40 Minuten&lt;/strong&gt; backen, bis die Kartoffeln weich zu werden beginnen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Käse-Finale:&lt;/strong&gt; Den Käse auf dem Gratin verteilen und für weitere &lt;strong&gt;20 bis 25 Minuten&lt;/strong&gt; goldbraun fertig backen.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Tipp:&lt;/strong&gt; Das Gratin vor dem Anschneiden ca. 5 bis 10 Minuten ruhen lassen, damit sich die cremige Sauce perfekt setzt.&lt;/p&gt;
+&lt;/blockquote&gt;
+</description></item>
+    <item><title>Kleiderbügel: C. Louis Weber Hannover</title>
+        <link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/214</link>
+        <pubDate>Tue, 03 Nov 2026 12:47:44 +0200</pubDate>
+        <guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/214</guid><description>&lt;p&gt;Bekleidung C. Louis Weber Hannover Pelze&lt;/p&gt;
+</description></item>
+    <item><title>Kleiderbügel: Carstens Köln</title>
+        <link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/213</link>
+        <pubDate>Tue, 27 Oct 2026 12:47:44 +0200</pubDate>
+        <guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/213</guid><description>&lt;p&gt;Das große Spezialhaus CarsTens KÖLN HOHE STRASSE,
+ECKE SCHILDERGASSE&lt;/p&gt;
+</description></item>
+    <item><title>ChristianMahnke.de: Tomy Puckman: Pac-Man vor der Namensänderung</title>
+        <link>https://christianmahnke.de/post/tomy-puckman</link>
+        <pubDate>Sun, 25 Oct 2026 10:30:44 +0200</pubDate>
+        <guid>https://christianmahnke.de/post/tomy-puckman</guid><description>&lt;p&gt;Wieder eine mobile Konsole, wenn auch nicht ganz so alt wie die &lt;a href=&#34;https://christianmahnke.de/post/entex-soccer/&#34;ZgotmplZ&gt;letzte&lt;/a&gt;&amp;hellip;&lt;/p&gt;
+&lt;p&gt;Dies ist ein ganz besonderer Fund, denn das, was später unter dem Namen &lt;a href=&#34;https://de.wikipedia.org/wiki/Pac-Man&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Pac-Man&lt;/a&gt; weltberühmt werden sollte, heißt hier noch Puckman.&lt;/p&gt;
+&lt;p&gt;Das Spiel wurde von der japanischen Firma &lt;a href=&#34;https://de.wikipedia.org/wiki/Takara_Tomy&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Tomy&lt;/a&gt; hergestellt, die in den 1980er- und 1990er-Jahre für ihre elektronischen Speiel bekannt war. Es wurde ursprünglich 1981 (ein Jahr nach der Arcade-Version) in Japan auf den Markt gebracht und erschien wohl 1983 in Deutschland.&lt;/p&gt;
+&lt;ul class=&#34;gallery&#34;&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/tomy-puckman/citation.bibtop.jpg&#34;alt=&#34;Ansicht von oben&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/tomy-puckman/citation.bibbox-open.jpg&#34;alt=&#34;Schachtel aufgeklappt&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/tomy-puckman/citation.bibbox.jpg&#34;alt=&#34;Schachtel&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Die Regeln des Spiels sind sicher bekannt: Man steuert Puckman durch ein Labyrinth, um die Punkte zu fressen, während man von vier Gespenstern verfolgt wird. Entweder muss man ihnen ausweichen oder man kann sie (wenn man das entsprechende Power-Up hat) auch selbst (temporär) verspeisen. Das Spiel endet, wenn alle Leben aufgebraucht sind.&lt;/p&gt;
+&lt;p&gt;Das Spiel selbst wurde auch unter dem Namen &lt;a href=&#34;https://en.wikipedia.org/wiki/Munchman_%28tabletop_electronic_game%29&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;&amp;ldquo;Munchman&amp;rdquo;&lt;/a&gt; verkauft.&lt;/p&gt;
+&lt;p&gt;Das Spiel ist auch in verschiedenen Sammlungen zu finden:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Im &lt;a href=&#34;https://artsandculture.google.com/asset/handheld-video-game-tomy-puck-man-tomy/bAFhImCpadJTSw?hl=en&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;The Strong National Museum of Play&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://electronicplastic.com/game/?company=&amp;amp;id=516&amp;amp;skip=&amp;amp;filter=&amp;amp;search=puckman&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Electronic Plastic&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.handheldmuseum.com/Tomy/PacMan.htm&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Handheld Games Museum&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Auf YouTube ist auch ein Review der Konsole zu finden (englisch):&lt;/p&gt;
+
+    &lt;div class=&#34;youtube-video&#34;&gt;
+    			&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/Zx2Ay9l_zmI?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; title=&#34;Arcade Hunters: Tomy Puck Man Tabletop Game Review&#34;&gt;&lt;/iframe&gt;
+    		&lt;/div&gt;</description></item>
+    <item><title>Hässliche Plastiktiere und Zeugs: Bremerhaven: Hein Mück IV</title>
+        <link>https://haesslicheplastiktiereundzeugs.projektemacher.org/post/bremerhaven-2026-01</link>
+        <pubDate>Sat, 24 Oct 2026 20:24:59 +0200</pubDate>
+        <guid>https://haesslicheplastiktiereundzeugs.projektemacher.org/post/bremerhaven-2026-01</guid><description>
+
+
+&lt;figure&gt;
+    
+        &lt;img src=&#34;https://projektemacher.org/post/haesslicheplastiktiereundzeugs/post/bremerhaven-2026-01/IMG_6257.jpeg&#34; alt=&#34;&#34;/&gt; &lt;/figure&gt;
+
+</description></item>
+    <item><title>Hässliche Plastiktiere und Zeugs: Unbenannter Eintrag</title>
+        <link>https://haesslicheplastiktiereundzeugs.projektemacher.org/post</link>
+        <pubDate>Sat, 24 Oct 2026 20:24:59 +0200</pubDate>
+        <guid>https://haesslicheplastiktiereundzeugs.projektemacher.org/post</guid><description></description></item>
+    <item><title>ChristianMahnke.de: Brutalistische Architektur in Bad Driburg</title>
+        <link>https://christianmahnke.de/post/brutalism-bad-driburg</link>
+        <pubDate>Tue, 20 Oct 2026 18:52:22 +0200</pubDate>
+        <guid>https://christianmahnke.de/post/brutalism-bad-driburg</guid><description>&lt;p&gt;Aus der losen Serie über Kurorte: Nun sind auch die Bilder vom vorletzten Ortsbesuch aus dem Labor zurück&amp;hellip;&lt;/p&gt;
+&lt;p&gt;Nach dem letzten kurzen Reisebericht über &lt;a href=&#34;https://christianmahnke.de/post/art-deco-bad-nenndorf&#34;ZgotmplZ&gt;Bad Nenndorf&lt;/a&gt; hier nun ein paar Bilder aus &lt;a href=&#34;https://de.wikipedia.org/wiki/Bad_Driburg&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Bad Driburg&lt;/a&gt;.
+Natürlich gelten auch in Bad Driburg die im letzten Beitrag erwähnten geänderten Rahmenbedingungen, aber hier lassen sich auch einiger der Auswirkungen direkter beobachten. Eine der auffälligsten ist sicher dieses Gebäude, das relativ prominent von der Brunnenstraße aus sichtbar ist:&lt;/p&gt;
+
+  
+
+
+&lt;p&gt;Es handelt sich um das ehemalige Hotel Neuhaus im Steinbergstieg 18, das im Jahre 2009 geschlossen wurde. &lt;a href=&#34;https://www.nw.de/lokal/kreis_hoexter/bad_driburg/22120952_Hollaender-will-Driburger-Hotel-kaufen.html&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;2018 gab es Interesse eines Investors&lt;/a&gt;, aber bisher hat sich am Zustand nichts geändert.&lt;/p&gt;
+&lt;ul class=&#34;gallery&#34;&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/brutalism-bad-driburg/citation.bibimg/004_N3.jpg&#34;alt=&#34;Ansicht von unten&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/brutalism-bad-driburg/citation.bibimg/009_N8.jpg&#34;alt=&#34;Ein Klavier im Inneren&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/brutalism-bad-driburg/citation.bibimg/011_N10.jpg&#34;alt=&#34;Ansicht von der Straße&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Ein weiteres Zeichen vergangener Zeiten ist der Zustand des &lt;a href=&#34;https://bad-driburg-aktuell.info/2022/12/11/nach-37-jahren-ist-schluss/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Café Heyse, dass 2022 endgültig schloss&lt;/a&gt;. Im ersten Obergeschoss ist eine eindrucksvolle Sammlung des nicht mehr genutzten Gestühl zu sehen.&lt;/p&gt;
+&lt;ul class=&#34;gallery&#34;&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/brutalism-bad-driburg/citation.bibimg/017_N16.jpg&#34;alt=&#34;Café Heyse&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/brutalism-bad-driburg/citation.bibimg/030_N29.jpg&#34;alt=&#34;Café Heyse - 1. Obergeschoss&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Dass man in Bad Driburg Ende der 1970er Jahre eher mit einem Zuwachs gerechnet hatte, zeigt sich an der Bebauung rund um &amp;ldquo;Am Hellweg&amp;rdquo;: eine weitgehend leere, parallele Fußgängerzone, die mit ihrer Kombination aus Geschäftsflächen und Wohneinheiten wie aus einem Lehrbuch für Städtebau jener Zeit wirkt.&lt;/p&gt;
+&lt;ul class=&#34;gallery&#34;&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/brutalism-bad-driburg/citation.bibimg/028_N27.jpg&#34;alt=&#34;Durchgang von der Fußgängerzone&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/brutalism-bad-driburg/citation.bibimg/024_N23.jpg&#34;alt=&#34;Am Hellweg - Blick Richtung Westen&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/brutalism-bad-driburg/citation.bibimg/026_N25.jpg&#34;alt=&#34;Am Hellweg - Blick Richtung Osten&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;li&gt;
+        &lt;figure&gt;
+          &lt;img src=&#34;https://projektemacher.org/post/christianmahnke/post/brutalism-bad-driburg/citation.bibimg/019_N18.jpg&#34;alt=&#34;Am Hellweg - Blick Richtung Westen&#34;&gt;
+        &lt;/figure&gt;
+      &lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Alle Aufnahmen wurden mit einer Canon AE-1 auf Agfa APX-100 gemacht.&lt;/p&gt;</description></item>
+    <item><title>Kleiderbügel: C. &amp; A. Brenninkmeyer</title>
+        <link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/212</link>
+        <pubDate>Tue, 20 Oct 2026 12:47:44 +0200</pubDate>
+        <guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/212</guid><description>&lt;p&gt;C. &amp;amp; A. Brenninkmeyer&lt;/p&gt;
+</description></item>
+    <item><title>ChristianMahnke.de: KI für Strukturmetadaten</title>
+        <link>https://christianmahnke.de/post/ai-structural-metadata-encoding</link>
+        <pubDate>Fri, 16 Oct 2026 19:52:22 +0200</pubDate>
+        <guid>https://christianmahnke.de/post/ai-structural-metadata-encoding</guid><description>&lt;p&gt;Die &lt;a href=&#34;https://xn--kinderbcher-zhb.projektemacher.org/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Kinderbücher&lt;/a&gt; haben nun Strukturmetadaten&amp;hellip;&lt;/p&gt;
+&lt;p&gt;Sie verbergen sich hinter dem Knopf &amp;ldquo;Inhalt&amp;rdquo; und im Viewer betrachtet werden.&lt;/p&gt;
+&lt;p&gt;Das &amp;ldquo;Besondere&amp;rdquo; daran, sie sind komplett mit Hilfe eines LLMs erstellt.&lt;/p&gt;
+&lt;p&gt;Meine bisherigen OCR Experimente mit KI haben nicht immer die gewünschten Ergebnisse erbracht, aber das lag meist daran, dass ich gleichzeitig Koordinaten erwartet habe, etwas, das allgemeine LLMs nicht wirklich beherrschen, alles was sie tun ist, sich welche ausdenken. Für die einfache Zuordnung, wie sie in dem Fall benötigt wird, sind ihre Fähigkeiten aber mehr als ausreichend: Das Modell muss einfach nur erkennen, welcher Text auf Seite steht. Daraus ergeben sich Kapitel, dazu kommen einfache Strukturen, wie der Buchdeckel und -rücken. Letztere (und einige weitere) wurden über das Prompt vorgegeben.&lt;/p&gt;
+&lt;p&gt;Und wie das Beispiel &lt;a href=&#34;https://xn--kinderbcher-zhb.projektemacher.org/post/vater-ist-im-kriege/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Vater ist im Kriege&lt;/a&gt; zeigt, ist auch Frakturschrift kein Problem.&lt;/p&gt;
+&lt;p&gt;Das Buch &lt;a href=&#34;https://vorsatzpapier.projektemacher.org/post/1x1-des-tapezierens/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;1x1 des Tapezierens – Versuch&amp;rsquo;s mal selber!&lt;/a&gt; auf &lt;a href=&#34;https://vorsatzpapier.projektemacher.org/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Vorsatzpapier!&lt;/a&gt; ist übrigens auch erfasst und es zeigt, dass auch verschachtelte Strukturen funktionieren. Es demonstriert einen anderen Ansatz: Bei diesem Buch wurde einzig das Inhaltsverzeichnis (und initial die Paginierungssequenz) erkannt. Dieser Ansatz ist schneller / kostengünstiger, weil nicht jede Seite bearbeitet werden musste.&lt;/p&gt;</description></item>
+    <item><title>ChristianMahnke.de: IIIF 3D</title>
+        <link>https://christianmahnke.de/post/iiif-3d</link>
+        <pubDate>Fri, 16 Oct 2026 15:00:00 +0200</pubDate>
+        <guid>https://christianmahnke.de/post/iiif-3d</guid><description>&lt;p&gt;In diesem Blog gibt es seit ungefähr 2,5 Jahren auch 3D-Modelle. Nun können sie auch über IIIF (V4) Manifeste betrachtet werden.&lt;/p&gt;
+&lt;h2 id=&#34;iiif-presentation-v4&#34;&gt;
+  IIIF Presentation V4?
+  &lt;a class=&#34;heading-link&#34; href=&#34;#iiif-presentation-v4&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://iiif.io/api/presentation/4.0/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;IIIF (Presentation) V4&lt;/a&gt; ist lange gereift und befindet sich seit April 2026 als &lt;a href=&#34;https://github.com/IIIF/trc/issues/140&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Release Candidate im Abstimmungsverfahren&lt;/a&gt;. Eine wesentliche Neuerung ist die Unterstützung von 3D-Daten. Der neue Container dafür ist &lt;a href=&#34;https://iiif.io/api/presentation/4.0/#scene&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;&lt;code&gt;Scene&lt;/code&gt;&lt;/a&gt;, dazu (oder besser: darin) kommt &lt;code&gt;Model&lt;/code&gt; zum Einsatz. Neben Modellen können auch Lichter und Kameras in einer Szene platziert werden. Modelle können wie im Web üblich als &lt;a href=&#34;https://www.khronos.org/gltf/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;glTF&lt;/a&gt; (bzw. GLB als Binärformat) genutzt werden. Weitere Informationen und Beispiele finden sich bei der &lt;a href=&#34;https://iiif.github.io/3d/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;IIIF 3D Technical Specification Group&lt;/a&gt;, darunter &lt;a href=&#34;https://iiif.github.io/3d/manifests/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Beispiel-Manifeste&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;die-manifeste&#34;&gt;
+  Die Manifeste
+  &lt;a class=&#34;heading-link&#34; href=&#34;#die-manifeste&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Die 3D-Modelle dieses Blogs (für &lt;a href=&#34;https://christianmahnke.de/post/3d-models/&#34;ZgotmplZ&gt;3D Modelle im Browser&lt;/a&gt; und &lt;a href=&#34;https://christianmahnke.de/post/uv-photogrammetry/&#34;ZgotmplZ&gt;UV-Photogrammetrie&lt;/a&gt;) sind jetzt auch als IIIF-Manifeste verfügbar.&lt;/p&gt;
+&lt;p&gt;Alle Seiten mit 3D-Inhalten, ihre Manifeste und der jeweilige Link zum &lt;a href=&#34;https://kasane.ldas.jp&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Kasane&lt;/a&gt;-Viewer:&lt;/p&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Seite&lt;/th&gt;
+					&lt;th&gt;Manifest&lt;/th&gt;
+					&lt;th&gt;Viewer&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;a href=&#34;https://christianmahnke.de/post/3d-models/&#34;ZgotmplZ&gt;3D Modelle im Browser&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://christianmahnke.de/post/3d-models/manifest.json&#34;ZgotmplZ&gt;manifest.json&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://kasane.ldas.jp/viewer?iiif-content=https%3A%2F%2Fchristianmahnke.de%2Fpost%2F3d-models%2Fmanifest.json&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Kasane&lt;/a&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;a href=&#34;https://christianmahnke.de/post/uv-photogrammetry/&#34;ZgotmplZ&gt;UV-Photogrammetrie&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://christianmahnke.de/post/uv-photogrammetry/manifest.json&#34;ZgotmplZ&gt;manifest.json&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://kasane.ldas.jp/viewer?iiif-content=https%3A%2F%2Fchristianmahnke.de%2Fpost%2Fuv-photogrammetry%2Fmanifest.json&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Kasane&lt;/a&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;viewer&#34;&gt;
+  Viewer
+  &lt;a class=&#34;heading-link&#34; href=&#34;#viewer&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h2&gt;
+&lt;p&gt;Ein Manifest ist nur die halbe Miete, gebraucht wird auch ein Viewer, der die &lt;code&gt;Scene&lt;/code&gt;-Klasse darstellen kann. &lt;a href=&#34;https://kasane.ldas.jp&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Kasane&lt;/a&gt; (früher &amp;ldquo;IIIF 3D Viewer&amp;rdquo;, Universität Tokio) ist ein &lt;a href=&#34;https://github.com/nakamura196/iiif-kasane&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Open-Source-Viewer&lt;/a&gt; (MIT), der 3D-Modelle, Bilder, Audio und Video aus IIIF-Manifesten darstellt und mit Annotationen erweitern kann. Das Projekt ist momentan noch nicht auf &lt;a href=&#34;https://github.com/nakamura196/iiif-kasane/issues/263&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;npm&lt;/a&gt; veröffentlicht, der Aufruf eines Manifests erfolgt aber bereits per Deep-Link: &lt;code&gt;https://kasane.ldas.jp/viewer?iiif-content=&lt;/code&gt;&lt;URL-des-Manifests&gt;&lt;/p&gt;
+&lt;p&gt;Weitere IIIF 3D Viewer können auf der Site von Glen Robson &lt;a href=&#34;https://glenrobson.github.io/iiif_stuff/3d-guide/&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;ausprobiert werden&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;update-12112026&#34;&gt;
+  Update 12.11.2026
+  &lt;a class=&#34;heading-link&#34; href=&#34;#update-12112026&#34;&gt;
+    &lt;i class=&#34;fa fa-link&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/h1&gt;
+&lt;p&gt;Mittlerweile lässt sich der &lt;a href=&#34;https://github.com/nakamura196/iiif-kasane&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;Kasane&lt;/a&gt;-Viewer dank der neuen NPM-Distribution &lt;a href=&#34;https://www.npmjs.com/package/iiif-kasane&#34;ZgotmplZ target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;&lt;code&gt;iiif-kasana&lt;/code&gt; 0.4.0&lt;/a&gt;. Hier das Beispiel der Vase aus dem &lt;a href=&#34;https://christianmahnke.de/post/3d-models/&#34;ZgotmplZ&gt;3D-Modelle-Beitrag&lt;/a&gt;:&lt;/p&gt;
+&lt;div class=&#34;iiif-kasane&#34;&gt;
+    &lt;iiif-viewer iiif-content=&#34;https://projektemacher.org/post/3d-models/manifest.json&#34; locale=&#34;en&#34;&gt;&lt;/iiif-viewer&gt;
+&lt;/div&gt;
+&lt;link rel=&#34;preload&#34; as=&#34;style&#34; href=&#34;https://christianmahnke.de/ts/iiif/style.css&#34;&gt;
+&lt;script type=&#34;module&#34; src=&#34;https://projektemacher.org/ts/iiif/kasane.d446c5669dc31d7f3c76846f77ee22e9059440fd6ea13f5798a519d6e23b348e.js&#34; integrity=&#34;sha256-1EbFZp3DHX88doRvd&amp;#43;4i6QWUQP1uoT9XmKUZ1uI7NI4=&#34;&gt;&lt;/script&gt;</description></item>
+    
+  </channel>
+</rss>

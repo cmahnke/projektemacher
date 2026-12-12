@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>My experience with WASM</dc:title>
+      <dc:date>2026-04-26</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/wasm-dx</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>en</dc:language>
+      <dc:subject>JavaScript</dc:subject>
+      <dc:subject>SoftwareDevelopment</dc:subject>
+      <dc:subject>Hugo</dc:subject>
+      <dc:relation>https://www.wikidata.org/wiki/Q20155677</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q111590996</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q114900810</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  

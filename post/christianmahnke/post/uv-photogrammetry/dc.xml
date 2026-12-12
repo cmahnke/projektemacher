@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>UV-Photogrammetrie</dc:title>
+      <dc:date>2024-09-05</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/uv-photogrammetry</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>de</dc:language>
+      <dc:description>3D Modell eines UV-Licht bestrahlten Uranglasobjekts</dc:description>
+      <dc:subject>Light</dc:subject>
+      <dc:subject>Licht2024</dc:subject>
+      <dc:subject>DigitalImages</dc:subject>
+      <dc:subject>HDR</dc:subject>
+      <dc:subject>3D</dc:subject>
+      <dc:subject>Three.js</dc:subject>
+      <dc:subject>Photogrammetry</dc:subject>
+      <dc:subject>Digitisation</dc:subject>
+      <dc:relation>https://christianmahnke.de/post/uv-photogrammetry/manifest.json</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q11391</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q9128</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q221163</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q106239881</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q980672</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q777</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q2471924</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q1030958</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  

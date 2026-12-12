@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/rs/flohmarktfunde/capabilitylist.xml" />
+  <rs:md capability="resourcelist"
+         at="2026-12-12T19:07:38Z"
+         dc:title="Flohmarktfunde" /><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/schale</loc>
+    <lastmod>2014-06-21T23:19:25+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/schale/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/schale/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/stoevchen</loc>
+    <lastmod>2014-06-21T23:19:54+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/stoevchen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/stoevchen/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/super-8-projektor</loc>
+    <lastmod>2014-06-23T11:16:58+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/super-8-projektor/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/super-8-projektor/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/röhrenradio</loc>
+    <lastmod>2014-06-30T00:28:38+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/r%C3%B6hrenradio/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/r%c3%b6hrenradio/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/aschenbecher</loc>
+    <lastmod>2014-06-30T23:22:13+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/aschenbecher/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/aschenbecher/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/aschenbecher2</loc>
+    <lastmod>2014-07-13T00:34:20+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/aschenbecher2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/aschenbecher2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/teller-fuerstenberg</loc>
+    <lastmod>2014-07-18T00:37:19+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/teller-fuerstenberg/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/teller-fuerstenberg/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kerzenhalter</loc>
+    <lastmod>2014-08-03T15:01:56+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kerzenhalter/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kerzenhalter/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/dose</loc>
+    <lastmod>2014-08-30T15:03:11+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/dose/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/dose/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/aschenbecher3</loc>
+    <lastmod>2014-08-30T16:44:00+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/aschenbecher3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/aschenbecher3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/tablett</loc>
+    <lastmod>2014-09-14T15:07:42+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/tablett/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/tablett/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/weinflaschenhalter</loc>
+    <lastmod>2014-09-20T16:44:46+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/weinflaschenhalter/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/weinflaschenhalter/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/schale2</loc>
+    <lastmod>2014-09-20T16:45:27+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/schale2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/schale2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/tonbandgeraet</loc>
+    <lastmod>2014-09-23T11:11:38+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/tonbandgeraet/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/tonbandgeraet/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/tape-deck</loc>
+    <lastmod>2014-12-07T21:26:50+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/tape-deck/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/tape-deck/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kalender</loc>
+    <lastmod>2014-12-17T18:41:13+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kalender/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kalender/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/spielekonsole</loc>
+    <lastmod>2014-12-27T15:06:28+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/spielekonsole/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/spielekonsole/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/spiel</loc>
+    <lastmod>2015-01-25T15:08:34+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/spiel/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/spiel/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/druck-in-mischtechnik</loc>
+    <lastmod>2015-01-29T15:10:09+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/druck-in-mischtechnik/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/druck-in-mischtechnik/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kaffeetassenarzberg</loc>
+    <lastmod>2015-02-13T20:02:08+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kaffeetassenarzberg/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kaffeetassenarzberg/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/schlitten</loc>
+    <lastmod>2015-02-15T23:30:06+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/schlitten/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/schlitten/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/lampenachbildung-einer</loc>
+    <lastmod>2015-03-07T00:28:58+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/lampenachbildung-einer/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/lampenachbildung-einer/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/hummerdeko</loc>
+    <lastmod>2015-03-07T10:58:02+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/hummerdeko/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/hummerdeko/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/filmplakat</loc>
+    <lastmod>2015-03-07T11:11:55+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/filmplakat/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/filmplakat/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/vase</loc>
+    <lastmod>2015-03-07T23:30:47+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/vase/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/vase/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/tortenplatte</loc>
+    <lastmod>2015-03-07T23:32:53+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/tortenplatte/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/tortenplatte/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/radierung</loc>
+    <lastmod>2015-03-12T12:51:32+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/radierung/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/radierung/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/brotschneidemaschine</loc>
+    <lastmod>2015-03-15T14:07:09+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/brotschneidemaschine/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/brotschneidemaschine/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/urkunde</loc>
+    <lastmod>2015-04-03T11:44:47+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/urkunde/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/urkunde/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/fernseher3</loc>
+    <lastmod>2015-04-06T12:52:16+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/fernseher3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/fernseher3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/vase2</loc>
+    <lastmod>2015-05-16T20:03:14+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/vase2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/vase2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/aschenbecher70er-jahre</loc>
+    <lastmod>2015-05-16T20:04:16+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/aschenbecher70er-jahre/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/aschenbecher70er-jahre/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/zahlteller</loc>
+    <lastmod>2015-05-22T11:45:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/zahlteller/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/zahlteller/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/siebdruck</loc>
+    <lastmod>2015-05-23T12:53:35+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/siebdruck/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/siebdruck/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kolorierte-radierung</loc>
+    <lastmod>2015-06-14T12:20:16+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kolorierte-radierung/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kolorierte-radierung/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/lampe3</loc>
+    <lastmod>2015-06-19T21:25:24+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/lampe3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/lampe3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/vase3</loc>
+    <lastmod>2015-07-17T20:03:45+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/vase3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/vase3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/aquarell</loc>
+    <lastmod>2015-08-16T12:03:03+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/aquarell/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/aquarell/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/urkunde3</loc>
+    <lastmod>2015-08-21T08:51:27+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/urkunde3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/urkunde3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kaffeekaennchen</loc>
+    <lastmod>2015-08-21T20:00:37+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kaffeekaennchen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kaffeekaennchen/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/teeglaeser-und-milchgiesser</loc>
+    <lastmod>2015-09-10T20:02:45+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/teeglaeser-und-milchgiesser/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/teeglaeser-und-milchgiesser/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/vase4</loc>
+    <lastmod>2015-09-18T10:24:10+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/vase4/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/vase4/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/schale3</loc>
+    <lastmod>2015-09-18T10:24:59+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/schale3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/schale3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/lampe</loc>
+    <lastmod>2015-09-18T11:18:53+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/lampe/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/lampe/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/stuhl</loc>
+    <lastmod>2015-09-18T14:09:40+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/stuhl/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/stuhl/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/schale-fuerstenberg</loc>
+    <lastmod>2015-09-18T20:01:23+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/schale-fuerstenberg/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/schale-fuerstenberg/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/bueffel</loc>
+    <lastmod>2015-09-23T11:13:15+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/bueffel/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/bueffel/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/tischdeko</loc>
+    <lastmod>2015-09-26T08:44:09+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/tischdeko/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/tischdeko/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/plattenspieler</loc>
+    <lastmod>2015-09-27T08:47:47+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/plattenspieler/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/plattenspieler/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/lampe2</loc>
+    <lastmod>2015-09-27T08:51:53+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/lampe2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/lampe2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/schildein-altes</loc>
+    <lastmod>2015-10-02T08:50:27+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/schildein-altes/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/schildein-altes/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/sammeltasse</loc>
+    <lastmod>2015-10-04T08:48:23+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/sammeltasse/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/sammeltasse/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/urkunde4</loc>
+    <lastmod>2015-10-04T08:50:59+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/urkunde4/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/urkunde4/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/teppich</loc>
+    <lastmod>2015-10-04T14:14:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/teppich/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/teppich/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kaffeedose</loc>
+    <lastmod>2015-10-10T23:04:51+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kaffeedose/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kaffeedose/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/computergrafik</loc>
+    <lastmod>2015-10-11T08:43:29+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/computergrafik/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/computergrafik/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kaffeefilter</loc>
+    <lastmod>2015-10-11T08:46:48+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kaffeefilter/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kaffeefilter/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/bild3</loc>
+    <lastmod>2015-10-11T08:47:18+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/bild3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/bild3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/tortenplatte2</loc>
+    <lastmod>2015-10-11T08:49:03+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/tortenplatte2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/tortenplatte2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/ablage</loc>
+    <lastmod>2015-10-16T20:04:52+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/ablage/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/ablage/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kaffeeservicekaffeeservice</loc>
+    <lastmod>2015-10-18T08:45:49+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kaffeeservicekaffeeservice/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kaffeeservicekaffeeservice/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kugelschreiberhalter</loc>
+    <lastmod>2015-10-18T08:50:07+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kugelschreiberhalter/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kugelschreiberhalter/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/granulatlampe</loc>
+    <lastmod>2015-10-25T19:27:54+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/granulatlampe/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/granulatlampe/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/schale4</loc>
+    <lastmod>2015-10-25T19:28:22+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/schale4/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/schale4/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/karte</loc>
+    <lastmod>2015-10-29T14:11:10+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/karte/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/karte/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/glaskugel</loc>
+    <lastmod>2015-10-29T18:35:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/glaskugel/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/glaskugel/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/blumenhocker</loc>
+    <lastmod>2015-10-29T18:35:47+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/blumenhocker/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/blumenhocker/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/scherenschnittein</loc>
+    <lastmod>2015-10-31T18:27:30+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/scherenschnittein/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/scherenschnittein/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/bildkauf</loc>
+    <lastmod>2015-11-01T18:28:30+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/bildkauf/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/bildkauf/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/spardose</loc>
+    <lastmod>2015-11-01T18:28:52+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/spardose/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/spardose/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/porzellandose-von-fuerstenberg</loc>
+    <lastmod>2015-11-01T18:29:10+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/porzellandose-von-fuerstenberg/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/porzellandose-von-fuerstenberg/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/stuhl2</loc>
+    <lastmod>2015-11-02T10:18:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/stuhl2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/stuhl2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/teller</loc>
+    <lastmod>2015-11-10T00:15:54+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/teller/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/teller/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/kachel-fliese</loc>
+    <lastmod>2015-11-11T00:16:05+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/kachel-fliese/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/kachel-fliese/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/gefaess</loc>
+    <lastmod>2015-11-13T00:42:48+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/gefaess/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/gefaess/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/dose2</loc>
+    <lastmod>2015-11-14T00:18:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/dose2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/dose2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/zuckerdose</loc>
+    <lastmod>2015-11-14T00:18:37+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/zuckerdose/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/zuckerdose/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/glasvase</loc>
+    <lastmod>2015-11-15T12:31:28+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/glasvase/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/glasvase/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/sammeltasse2</loc>
+    <lastmod>2015-11-15T12:31:41+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/sammeltasse2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/sammeltasse2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/zuckerdose2</loc>
+    <lastmod>2015-11-15T12:31:46+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/zuckerdose2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/zuckerdose2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/lampe1</loc>
+    <lastmod>2015-11-15T12:31:50+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/lampe1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/lampe1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/servierplatte</loc>
+    <lastmod>2015-11-15T12:33:03+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/servierplatte/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/servierplatte/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/bild</loc>
+    <lastmod>2015-12-05T21:46:41+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/bild/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/bild/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/urkunde2</loc>
+    <lastmod>2015-12-06T21:08:11+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/urkunde2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/urkunde2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/teekanne</loc>
+    <lastmod>2015-12-06T21:08:17+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/teekanne/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/teekanne/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/sammeltasse3</loc>
+    <lastmod>2015-12-06T21:08:22+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/sammeltasse3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/sammeltasse3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/glasschale</loc>
+    <lastmod>2015-12-06T21:12:26+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/glasschale/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/glasschale/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/bild2</loc>
+    <lastmod>2015-12-12T21:47:19+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/bild2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/bild2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/glasvase2</loc>
+    <lastmod>2015-12-13T21:12:30+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/glasvase2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/glasvase2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/briefwaage</loc>
+    <lastmod>2015-12-20T21:12:38+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/briefwaage/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/briefwaage/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/glasschale2</loc>
+    <lastmod>2016-01-03T21:03:43+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/glasschale2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/glasschale2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/schild</loc>
+    <lastmod>2016-01-10T21:01:16+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/schild/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/schild/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/vasehansa</loc>
+    <lastmod>2016-01-10T21:01:22+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/vasehansa/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/vasehansa/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/glasvase3</loc>
+    <lastmod>2016-01-10T21:01:27+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/glasvase3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/glasvase3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/spielcomputer-logikus</loc>
+    <lastmod>2020-08-02T09:30:28+00:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/spielcomputer-logikus/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/spielcomputer-logikus/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/helvetica-halbfett</loc>
+    <lastmod>2020-09-06T15:38:08+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/helvetica-halbfett/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/helvetica-halbfett/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/mokkaservice</loc>
+    <lastmod>2020-10-11T14:19:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/mokkaservice/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/mokkaservice/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://flohmarktfunde.projektemacher.org/post/farbholzschnitt</loc>
+    <lastmod>2020-12-12T09:45:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/post/flohmarktfunde/post/farbholzschnitt/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://flohmarktfunde.projektemacher.org/post/farbholzschnitt/manifest.json" type="application/ld+json" />
+  </url>
+</urlset>

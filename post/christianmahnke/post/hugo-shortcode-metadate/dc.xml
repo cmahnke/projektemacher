@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>Metadaten für Hugo Shortcodes</dc:title>
+      <dc:date>2024-01-30</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/hugo-shortcode-metadate</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>de</dc:language>
+      <dc:subject>Hugo</dc:subject>
+      <dc:relation>https://www.wikidata.org/wiki/Q110961986</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  

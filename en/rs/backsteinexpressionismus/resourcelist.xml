@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/en/rs/backsteinexpressionismus/capabilitylist.xml" />
+  <rs:md capability="resourcelist"
+         at="2026-12-12T19:08:09Z"
+         dc:title="Backsteinexpressionismus" /><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/kalender-1934-hannoverscher-anzeiger</loc>
+    <lastmod>2020-09-01T20:24:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/kalender-1934-hannoverscher-anzeiger/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/kalender-1934-hannoverscher-anzeiger/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/fuenf-jahre-wesermuende</loc>
+    <lastmod>2020-09-01T20:25:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/fuenf-jahre-wesermuende/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/fuenf-jahre-wesermuende/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/rathaus-ruestringen-1</loc>
+    <lastmod>2020-09-09T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/rathaus-ruestringen-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/rathaus-ruestringen-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-1</loc>
+    <lastmod>2020-09-12T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-2</loc>
+    <lastmod>2020-09-13T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/berlin-und-das-reich</loc>
+    <lastmod>2020-09-18T10:40:10+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/berlin-und-das-reich/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/berlin-und-das-reich/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-3</loc>
+    <lastmod>2020-09-18T18:22:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/rathaus-ruestringen-2</loc>
+    <lastmod>2020-09-21T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/rathaus-ruestringen-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/rathaus-ruestringen-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/chile-haus-1</loc>
+    <lastmod>2020-09-24T18:23:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/chile-haus-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/chile-haus-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/der-baumeister-otto-bartning</loc>
+    <lastmod>2020-09-30T18:25:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/der-baumeister-otto-bartning/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/der-baumeister-otto-bartning/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-4</loc>
+    <lastmod>2020-10-09T18:27:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-4/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-4/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-5</loc>
+    <lastmod>2020-10-15T18:27:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-5/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-5/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/bremen-im-welthandel</loc>
+    <lastmod>2020-10-21T18:27:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/bremen-im-welthandel/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/bremen-im-welthandel/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-6</loc>
+    <lastmod>2020-10-27T18:28:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-6/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-6/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/das-paula-becker-modersohn-haus-in-bremen</loc>
+    <lastmod>2020-11-02T18:29:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/das-paula-becker-modersohn-haus-in-bremen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/das-paula-becker-modersohn-haus-in-bremen/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/architektur-und-bauplastik-der-gegenwart</loc>
+    <lastmod>2020-11-07T19:05:10+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/architektur-und-bauplastik-der-gegenwart/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/architektur-und-bauplastik-der-gegenwart/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-7</loc>
+    <lastmod>2020-11-14T18:29:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-7/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-7/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-8</loc>
+    <lastmod>2020-11-21T18:29:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-8/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-8/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-9</loc>
+    <lastmod>2020-11-28T18:29:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-9/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-9/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/boettcherstrasse-1</loc>
+    <lastmod>2020-12-05T18:43:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/boettcherstrasse-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/boettcherstrasse-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/braunschweig-1</loc>
+    <lastmod>2020-12-12T18:23:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/braunschweig-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/braunschweig-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/die-kunst-40</loc>
+    <lastmod>2021-02-01T18:25:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/die-kunst-40/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/die-kunst-40/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/feierabend-1-1951</loc>
+    <lastmod>2021-03-09T16:53:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/feierabend-1-1951/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/feierabend-1-1951/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/sammelbild-1</loc>
+    <lastmod>2021-03-20T18:23:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/sammelbild-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/sammelbild-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/planetarium-duesseldorf</loc>
+    <lastmod>2021-03-27T19:15:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/planetarium-duesseldorf/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/planetarium-duesseldorf/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/messeturm-koeln-1</loc>
+    <lastmod>2021-04-08T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/messeturm-koeln-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/messeturm-koeln-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/stadthalle-magdeburg-1</loc>
+    <lastmod>2021-04-15T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/stadthalle-magdeburg-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/stadthalle-magdeburg-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/stumm-konzern-duesseldorf</loc>
+    <lastmod>2021-04-22T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/stumm-konzern-duesseldorf/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/stumm-konzern-duesseldorf/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/messegelaende-koeln-1</loc>
+    <lastmod>2021-05-07T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/messegelaende-koeln-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/messegelaende-koeln-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/hans-sachs-haus-1</loc>
+    <lastmod>2021-05-14T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/hans-sachs-haus-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/hans-sachs-haus-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/europa-haus-leipzig</loc>
+    <lastmod>2021-06-05T18:23:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/europa-haus-leipzig/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/europa-haus-leipzig/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/hamburg</loc>
+    <lastmod>2021-06-12T18:23:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/hamburg/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/hamburg/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/leipzig-geschichte-und-ausblick</loc>
+    <lastmod>2021-06-19T18:23:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/leipzig-geschichte-und-ausblick/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/leipzig-geschichte-und-ausblick/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/laboe-1</loc>
+    <lastmod>2021-06-26T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/laboe-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/laboe-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/sakralbauten-in-frankfurt</loc>
+    <lastmod>2021-06-26T18:23:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/sakralbauten-in-frankfurt/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/sakralbauten-in-frankfurt/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/laboe-2</loc>
+    <lastmod>2021-07-03T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/laboe-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/laboe-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/laboe-3</loc>
+    <lastmod>2021-07-10T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/laboe-3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/laboe-3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/der-geist-der-gotik</loc>
+    <lastmod>2021-07-17T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/der-geist-der-gotik/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/der-geist-der-gotik/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/25-jahre-verband-deutscher-licht--und-wasserfachbeamten</loc>
+    <lastmod>2021-08-21T10:40:10+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/25-jahre-verband-deutscher-licht--und-wasserfachbeamten/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/25-jahre-verband-deutscher-licht--und-wasserfachbeamten/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/weit-spannt-sich-der-bogen</loc>
+    <lastmod>2021-08-21T10:40:10+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/weit-spannt-sich-der-bogen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/weit-spannt-sich-der-bogen/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/chile-haus-2</loc>
+    <lastmod>2022-10-20T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/chile-haus-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/chile-haus-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/boerse-essen-1</loc>
+    <lastmod>2022-10-27T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/boerse-essen-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/boerse-essen-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-10</loc>
+    <lastmod>2023-09-11T18:29:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-10/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-10/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/chile-haus-3</loc>
+    <lastmod>2023-10-12T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/chile-haus-3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/chile-haus-3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/boettcherstrasse-2</loc>
+    <lastmod>2023-11-05T18:43:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/boettcherstrasse-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/boettcherstrasse-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/laboe-4</loc>
+    <lastmod>2023-11-19T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/laboe-4/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/laboe-4/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/glocke-bremen</loc>
+    <lastmod>2023-11-26T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/glocke-bremen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/glocke-bremen/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/rheinhalle-1</loc>
+    <lastmod>2023-12-03T19:15:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/rheinhalle-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/rheinhalle-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/rheinhalle-2</loc>
+    <lastmod>2023-12-10T19:15:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/rheinhalle-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/rheinhalle-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/rathaus-oberhausen</loc>
+    <lastmod>2023-12-17T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/rathaus-oberhausen/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/rathaus-oberhausen/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/boerse-essen-2</loc>
+    <lastmod>2023-12-31T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/boerse-essen-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/boerse-essen-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/hannover-1970</loc>
+    <lastmod>2024-01-07T20:25:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/hannover-1970/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/hannover-1970/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/kuestenland</loc>
+    <lastmod>2024-01-14T20:25:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/kuestenland/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/kuestenland/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/chile-haus-4</loc>
+    <lastmod>2024-01-21T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/chile-haus-4/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/chile-haus-4/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/das-oldenburgerland</loc>
+    <lastmod>2024-01-28T20:25:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/das-oldenburgerland/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/das-oldenburgerland/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/stadthalle-magdeburg-2</loc>
+    <lastmod>2024-02-04T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/stadthalle-magdeburg-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/stadthalle-magdeburg-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/messegelaende-koeln-2</loc>
+    <lastmod>2024-02-11T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/messegelaende-koeln-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/messegelaende-koeln-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/boettcherstrasse-3</loc>
+    <lastmod>2024-02-18T18:43:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/boettcherstrasse-3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/boettcherstrasse-3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/chile-haus-5</loc>
+    <lastmod>2024-02-18T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/chile-haus-5/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/chile-haus-5/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-11</loc>
+    <lastmod>2024-02-25T18:29:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/anzeiger-hochhaus-11/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/anzeiger-hochhaus-11/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/boerse-essen-3</loc>
+    <lastmod>2024-03-04T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/boerse-essen-3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/boerse-essen-3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/deutsche-kunst-und-dekoration-dezember-1924</loc>
+    <lastmod>2024-03-10T18:25:06+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/deutsche-kunst-und-dekoration-dezember-1924/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/deutsche-kunst-und-dekoration-dezember-1924/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/deutsche-kunst-und-dekoration-maerz-1925</loc>
+    <lastmod>2024-03-10T18:25:06+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/deutsche-kunst-und-dekoration-maerz-1925/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/deutsche-kunst-und-dekoration-maerz-1925/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/staedtische-krankenanstalten-osnabrueck</loc>
+    <lastmod>2024-03-17T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/staedtische-krankenanstalten-osnabrueck/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/staedtische-krankenanstalten-osnabrueck/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/neues-bauen-in-hannover-1955</loc>
+    <lastmod>2024-06-16T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/neues-bauen-in-hannover-1955/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/neues-bauen-in-hannover-1955/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/hannover-1927</loc>
+    <lastmod>2024-06-23T20:25:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/hannover-1927/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/hannover-1927/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/das-marine-ehrenmal</loc>
+    <lastmod>2024-06-30T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/das-marine-ehrenmal/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/das-marine-ehrenmal/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/laboe-5</loc>
+    <lastmod>2024-06-30T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/laboe-5/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/laboe-5/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/wilhelmshaven-1</loc>
+    <lastmod>2024-07-07T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/wilhelmshaven-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/wilhelmshaven-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/wilhelmshaven-2</loc>
+    <lastmod>2024-07-14T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/wilhelmshaven-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/wilhelmshaven-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/chile-haus-6</loc>
+    <lastmod>2024-07-21T20:13:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/chile-haus-6/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/chile-haus-6/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/boettcherstrasse-4</loc>
+    <lastmod>2024-07-28T18:43:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/boettcherstrasse-4/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/boettcherstrasse-4/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/laboe-6</loc>
+    <lastmod>2024-08-04T18:18:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/laboe-6/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/laboe-6/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/illustrirte-zeitung-4359</loc>
+    <lastmod>2024-08-11T19:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/illustrirte-zeitung-4359/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/illustrirte-zeitung-4359/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/hamburger-anzeiger-35-1927</loc>
+    <lastmod>2024-08-27T18:23:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/hamburger-anzeiger-35-1927/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/hamburger-anzeiger-35-1927/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/hamburger-anzeiger-44-1927</loc>
+    <lastmod>2024-10-29T18:23:07+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/hamburger-anzeiger-44-1927/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/hamburger-anzeiger-44-1927/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://backsteinexpressionismus.projektemacher.org/post/messegelaende-koeln-3</loc>
+    <lastmod>2025-06-17T00:15:07+01:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/backsteinexpressionismus/post/messegelaende-koeln-3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://backsteinexpressionismus.projektemacher.org/post/messegelaende-koeln-3/manifest.json" type="application/ld+json" />
+  </url>
+</urlset>

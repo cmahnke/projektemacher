@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/en/rs/ric-unknownartist/capabilitylist.xml" />
+  <rs:md capability="resourcelist"
+         at="2026-12-12T19:08:10Z"
+         dc:title="Ric - An unknown artist" /><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric01</loc>
+    <lastmod>2019-03-15T11:07:34+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric01/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric01/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric03</loc>
+    <lastmod>2019-03-15T11:12:40+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric03/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric03/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric02</loc>
+    <lastmod>2019-03-15T11:13:51+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric02/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric02/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric04</loc>
+    <lastmod>2019-03-15T11:14:40+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric04/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric04/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric05</loc>
+    <lastmod>2019-03-15T11:15:21+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric05/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric05/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric06</loc>
+    <lastmod>2019-03-15T11:15:56+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric06/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric06/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric07</loc>
+    <lastmod>2019-03-15T11:16:32+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric07/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric07/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric08</loc>
+    <lastmod>2019-03-15T11:17:08+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric08/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric08/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric09</loc>
+    <lastmod>2019-03-15T11:17:28+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric09/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric09/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric10</loc>
+    <lastmod>2019-03-15T11:18:01+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric10/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric10/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric11</loc>
+    <lastmod>2019-03-15T11:18:51+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric11/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric11/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric12</loc>
+    <lastmod>2019-03-15T11:20:48+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric12/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric12/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric13</loc>
+    <lastmod>2019-03-15T11:21:09+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric13/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric13/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric14</loc>
+    <lastmod>2019-03-15T11:21:41+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric14/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric14/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric15</loc>
+    <lastmod>2019-03-15T11:22:11+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric15/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric15/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric16</loc>
+    <lastmod>2019-03-15T11:22:51+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric16/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric16/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric17</loc>
+    <lastmod>2019-03-15T11:23:25+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric17/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric17/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric18</loc>
+    <lastmod>2019-03-15T11:24:23+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric18/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric18/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric19</loc>
+    <lastmod>2019-03-15T11:24:46+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric19/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric19/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric20</loc>
+    <lastmod>2019-03-15T11:25:19+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric20/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric20/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric21</loc>
+    <lastmod>2019-03-15T11:25:43+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric21/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric21/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric22</loc>
+    <lastmod>2019-03-15T11:26:12+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric22/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric22/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric23</loc>
+    <lastmod>2019-03-15T11:28:01+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric23/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric23/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric24</loc>
+    <lastmod>2019-03-15T11:28:45+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric24/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric24/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric25</loc>
+    <lastmod>2019-03-15T11:28:45+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric25/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric25/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/two-sailings-boats-ric16</loc>
+    <lastmod>2019-03-16T18:44:49+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/two-sailings-boats-ric16/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/two-sailings-boats-ric16/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/three-birds-ric09</loc>
+    <lastmod>2019-03-16T19:50:15+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/three-birds-ric09/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/three-birds-ric09/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boat-ric05</loc>
+    <lastmod>2019-03-16T19:50:19+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boat-ric05/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boat-ric05/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric10</loc>
+    <lastmod>2019-03-16T19:50:28+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boats-ric10/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric10/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/four-sailing-boats-ric16</loc>
+    <lastmod>2019-03-16T19:50:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/four-sailing-boats-ric16/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/four-sailing-boats-ric16/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-ship-next-to-a-harbour-ric03</loc>
+    <lastmod>2019-03-16T19:50:34+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-ship-next-to-a-harbour-ric03/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-ship-next-to-a-harbour-ric03/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boat-next-to-a-harbour-ric08</loc>
+    <lastmod>2019-03-16T19:50:37+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boat-next-to-a-harbour-ric08/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boat-next-to-a-harbour-ric08/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/three-boats-ric06</loc>
+    <lastmod>2019-03-16T19:50:41+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/three-boats-ric06/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/three-boats-ric06/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/alley-with-three-lamps</loc>
+    <lastmod>2019-03-16T19:50:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/alley-with-three-lamps/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/alley-with-three-lamps/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailings-boats-ric16</loc>
+    <lastmod>2019-03-16T20:17:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailings-boats-ric16/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailings-boats-ric16/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric06</loc>
+    <lastmod>2019-03-16T21:11:37+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boats-ric06/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric06/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boat-ric05-1</loc>
+    <lastmod>2019-03-17T14:28:35+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boat-ric05-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boat-ric05-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/a-signature-of-fitz-neumann-1881-1919-taken</loc>
+    <lastmod>2019-03-18T21:21:04+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/a-signature-of-fitz-neumann-1881-1919-taken/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/a-signature-of-fitz-neumann-1881-1919-taken/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/rosenthal-fritz-neumann</loc>
+    <lastmod>2019-03-18T21:21:18+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/rosenthal-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/rosenthal-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/another-work-by-our-fritz-neumann</loc>
+    <lastmod>2019-03-18T21:44:57+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/another-work-by-our-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/another-work-by-our-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boats-in-a-harbour-fritz-neumann</loc>
+    <lastmod>2019-03-19T21:49:21+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boats-in-a-harbour-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boats-in-a-harbour-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/duerer-praying-hands-fritz-neumann</loc>
+    <lastmod>2019-03-20T10:48:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/duerer-praying-hands-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/duerer-praying-hands-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/two-dogs-fox-terrier-fritz-neumann</loc>
+    <lastmod>2019-03-20T10:54:19+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/two-dogs-fox-terrier-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/two-dogs-fox-terrier-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/a-dachshund-fritz-neumann</loc>
+    <lastmod>2019-03-20T21:13:48+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/a-dachshund-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/a-dachshund-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/a-kitten-fritz-neumann</loc>
+    <lastmod>2019-03-20T21:27:32+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/a-kitten-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/a-kitten-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/two-prints-from-one-plate-fritz-neumann</loc>
+    <lastmod>2019-03-20T21:33:27+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/two-prints-from-one-plate-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/two-prints-from-one-plate-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/a-stair-alley-better-ric14</loc>
+    <lastmod>2019-03-21T08:59:07+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/a-stair-alley-better-ric14/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/a-stair-alley-better-ric14/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric07</loc>
+    <lastmod>2019-03-21T08:59:10+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boats-ric07/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric07/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric07-2</loc>
+    <lastmod>2019-03-22T19:30:25+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boats-ric07-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric07-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/the-different-signatures-of-our-fritz-neumann</loc>
+    <lastmod>2019-03-24T16:55:45+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/the-different-signatures-of-our-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/the-different-signatures-of-our-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/postcard-fritz-neumann</loc>
+    <lastmod>2019-03-24T18:19:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/postcard-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/postcard-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/two-prints-by-fritz-neumann</loc>
+    <lastmod>2019-03-24T19:30:27+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/two-prints-by-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/two-prints-by-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/an-etching-of-a-wind-mill</loc>
+    <lastmod>2019-03-25T19:30:26+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/an-etching-of-a-wind-mill/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/an-etching-of-a-wind-mill/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-ship-ric25</loc>
+    <lastmod>2019-03-26T19:30:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-ship-ric25/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-ship-ric25/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric10-3</loc>
+    <lastmod>2019-03-26T19:30:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boats-ric10-3/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric10-3/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/a-german-shepherd-fritz-neumann</loc>
+    <lastmod>2019-04-16T08:14:56+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/a-german-shepherd-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/a-german-shepherd-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/foal-fritz-neumann</loc>
+    <lastmod>2019-12-25T12:33:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/foal-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/foal-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric26</loc>
+    <lastmod>2019-12-25T12:33:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric26/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric26/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric05-2</loc>
+    <lastmod>2019-12-25T19:30:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boats-ric05-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric05-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric06-1</loc>
+    <lastmod>2020-02-17T21:11:37+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boats-ric06-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric06-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/wrong-fritz-neumann</loc>
+    <lastmod>2020-03-21T12:32:56+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/wrong-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/wrong-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric-on-tv</loc>
+    <lastmod>2020-03-27T11:07:34+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric-on-tv/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric-on-tv/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/second-jcb-stamp</loc>
+    <lastmod>2020-04-04T16:54:22+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/second-jcb-stamp/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/second-jcb-stamp/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/paris-fritz-neumann</loc>
+    <lastmod>2020-06-05T06:32:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/paris-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/paris-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hanfstaengl-catalog</loc>
+    <lastmod>2020-06-12T22:09:56+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hanfstaengl-catalog/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hanfstaengl-catalog/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailings-boats-fritz-neumann</loc>
+    <lastmod>2020-08-20T10:20:19+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailings-boats-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailings-boats-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric27</loc>
+    <lastmod>2020-08-20T17:32:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric27/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric27/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric28</loc>
+    <lastmod>2020-08-20T17:33:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric28/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric28/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/firebird-ric18</loc>
+    <lastmod>2020-08-22T12:46:28+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/firebird-ric18/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/firebird-ric18/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/under-the-sea-fritz-neumann</loc>
+    <lastmod>2020-08-22T12:51:54+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/under-the-sea-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/under-the-sea-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/three-birds-in-flight-ric09</loc>
+    <lastmod>2020-08-22T13:06:21+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/three-birds-in-flight-ric09/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/three-birds-in-flight-ric09/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sea-gulls-fritz-neumann</loc>
+    <lastmod>2020-08-22T13:14:04+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sea-gulls-fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sea-gulls-fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/albergo-ric24</loc>
+    <lastmod>2020-08-22T13:19:23+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/albergo-ric24/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/albergo-ric24/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/alley-ric20</loc>
+    <lastmod>2020-08-22T13:27:13+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/alley-ric20/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/alley-ric20/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric29</loc>
+    <lastmod>2020-08-22T13:32:42+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric29/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric29/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/uncolourised-version-of-ric27</loc>
+    <lastmod>2020-08-22T13:53:11+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/uncolourised-version-of-ric27/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/uncolourised-version-of-ric27/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/mystery-solved</loc>
+    <lastmod>2020-08-22T15:23:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/mystery-solved/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/mystery-solved/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-charlottenburg</loc>
+    <lastmod>2020-08-29T15:23:44+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-charlottenburg/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-charlottenburg/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-birch-way</loc>
+    <lastmod>2020-09-29T19:08:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-birch-way/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-birch-way/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric30</loc>
+    <lastmod>2020-10-01T18:22:42+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric30/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric30/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric31</loc>
+    <lastmod>2020-10-01T18:32:42+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric31/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric31/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/painting-of-ric-20</loc>
+    <lastmod>2022-03-19T23:28:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/painting-of-ric-20/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/painting-of-ric-20/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/docked-boat-and-glowing-lamp-post-at-twilight-ric33</loc>
+    <lastmod>2022-09-10T17:37:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/docked-boat-and-glowing-lamp-post-at-twilight-ric33/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/docked-boat-and-glowing-lamp-post-at-twilight-ric33/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-painting-genossenschaftsfamilie</loc>
+    <lastmod>2023-05-28T09:50:31+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-painting-genossenschaftsfamilie/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-painting-genossenschaftsfamilie/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boat-cut</loc>
+    <lastmod>2024-02-18T19:50:19+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boat-cut/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boat-cut/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-poodle</loc>
+    <lastmod>2024-05-20T21:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-poodle/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-poodle/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-heron</loc>
+    <lastmod>2024-06-12T21:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-heron/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-heron/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-terrier</loc>
+    <lastmod>2024-06-19T21:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-terrier/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-terrier/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric34</loc>
+    <lastmod>2024-06-22T18:32:42+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric34/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric34/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-boats</loc>
+    <lastmod>2024-06-26T21:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-boats/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-boats/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailings-boats-ric04</loc>
+    <lastmod>2024-07-03T21:11:37+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailings-boats-ric04/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailings-boats-ric04/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-horse</loc>
+    <lastmod>2024-07-10T21:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-horse/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-horse/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-postcard-1</loc>
+    <lastmod>2024-07-17T18:19:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-postcard-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-postcard-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-postcard-2</loc>
+    <lastmod>2024-07-24T18:19:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-postcard-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-postcard-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric-on-tv-2</loc>
+    <lastmod>2024-07-27T11:07:34+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric-on-tv-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric-on-tv-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/another-ric-20</loc>
+    <lastmod>2024-08-02T13:27:13+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/another-ric-20/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/another-ric-20/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric08-2</loc>
+    <lastmod>2024-08-10T19:30:25+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/sailing-boats-ric08-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/sailing-boats-ric08-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-watercolour-paintings</loc>
+    <lastmod>2024-08-17T11:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-watercolour-paintings/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-watercolour-paintings/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-address-book-berlin</loc>
+    <lastmod>2024-08-24T19:08:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-address-book-berlin/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-address-book-berlin/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-ducks</loc>
+    <lastmod>2024-08-31T10:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-ducks/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-ducks/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-postcard-3-miesmacher</loc>
+    <lastmod>2024-09-02T18:19:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-postcard-3-miesmacher/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-postcard-3-miesmacher/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-copyright-records</loc>
+    <lastmod>2024-09-07T15:08:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-copyright-records/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-copyright-records/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/two-ric-prints</loc>
+    <lastmod>2024-09-07T19:30:25+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/two-ric-prints/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/two-ric-prints/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-der-erbhof</loc>
+    <lastmod>2024-09-08T21:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-der-erbhof/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-der-erbhof/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-invoice</loc>
+    <lastmod>2024-09-14T11:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-invoice/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-invoice/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/signature-variant</loc>
+    <lastmod>2024-09-18T19:30:25+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/signature-variant/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/signature-variant/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-kiel</loc>
+    <lastmod>2024-09-21T21:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-kiel/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-kiel/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-spandauer-volksblatt-19-2-1972-article</loc>
+    <lastmod>2024-10-24T19:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-spandauer-volksblatt-19-2-1972-article/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-spandauer-volksblatt-19-2-1972-article/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-civil-register</loc>
+    <lastmod>2024-10-24T19:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-civil-register/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-civil-register/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-academic-college-of-fine-arts</loc>
+    <lastmod>2024-10-27T19:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-academic-college-of-fine-arts/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-academic-college-of-fine-arts/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-further-investigations</loc>
+    <lastmod>2024-10-28T19:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-further-investigations/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-further-investigations/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hedwig-neumann-copyright-entries</loc>
+    <lastmod>2024-10-30T15:08:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hedwig-neumann-copyright-entries/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hedwig-neumann-copyright-entries/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-flamingo</loc>
+    <lastmod>2024-11-01T10:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-flamingo/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-flamingo/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neuman-bird-1</loc>
+    <lastmod>2025-01-03T12:33:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neuman-bird-1/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neuman-bird-1/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-horse-2</loc>
+    <lastmod>2025-01-10T12:33:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-horse-2/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-horse-2/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-three-bird-prints</loc>
+    <lastmod>2025-01-17T12:33:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-three-bird-prints/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-three-bird-prints/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-tiger</loc>
+    <lastmod>2025-03-07T18:32:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-tiger/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-tiger/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-child-dog</loc>
+    <lastmod>2025-04-01T09:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hedwig-klinge-child-dog/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-child-dog/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-magnolias</loc>
+    <lastmod>2025-04-02T09:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hedwig-klinge-magnolias/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-magnolias/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-children-in-bed</loc>
+    <lastmod>2025-04-09T09:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hedwig-klinge-children-in-bed/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-children-in-bed/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-children</loc>
+    <lastmod>2025-04-16T09:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hedwig-klinge-children/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-children/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann</loc>
+    <lastmod>2025-04-18T07:03:44+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-child-in-bed</loc>
+    <lastmod>2025-04-23T09:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hedwig-klinge-child-in-bed/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-child-in-bed/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-child</loc>
+    <lastmod>2025-04-30T09:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hedwig-klinge-child/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-child/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-par-force-hunting</loc>
+    <lastmod>2025-05-07T12:33:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-par-force-hunting/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-par-force-hunting/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-pseudonym</loc>
+    <lastmod>2025-05-14T15:08:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hedwig-klinge-pseudonym/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-pseudonym/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/ric35</loc>
+    <lastmod>2025-08-23T20:32:42+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/ric35/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/ric35/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-lake</loc>
+    <lastmod>2025-11-04T18:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-lake/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-lake/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-cutter-boats</loc>
+    <lastmod>2025-12-07T07:36:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-cutter-boats/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-cutter-boats/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-goldfinch</loc>
+    <lastmod>2025-12-17T07:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-goldfinch/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-goldfinch/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-yacht-in-harbour</loc>
+    <lastmod>2025-12-19T18:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-yacht-in-harbour/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-yacht-in-harbour/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-postcards-cats</loc>
+    <lastmod>2025-12-19T17:19:31+00:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-postcards-cats/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-postcards-cats/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-sunflower</loc>
+    <lastmod>2026-05-30T12:33:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/hedwig-klinge-sunflower/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/hedwig-klinge-sunflower/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-kookaburra-fuerth</loc>
+    <lastmod>2026-10-05T23:30:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-kookaburra-fuerth/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-kookaburra-fuerth/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-pelicans</loc>
+    <lastmod>2026-10-07T21:11:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-pelicans/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-pelicans/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-sailing-yacht</loc>
+    <lastmod>2026-10-07T21:16:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-sailing-yacht/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-sailing-yacht/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-watercolour-grunewald</loc>
+    <lastmod>2026-10-07T21:38:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-watercolour-grunewald/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-watercolour-grunewald/manifest.json" type="application/ld+json" />
+  </url><url>
+    <loc>https://ric-unknownartist.projektemacher.org/post/fritz-neumann-exhibition-1978</loc>
+    <lastmod>2026-10-07T21:58:00+02:00</lastmod>
+    <rs:ln rel="describedby" href="/en/post/ric-unknownartist/post/fritz-neumann-exhibition-1978/dc.xml" type="application/xml" />
+    <rs:ln rel="alternate" href="https://ric-unknownartist.projektemacher.org/post/fritz-neumann-exhibition-1978/manifest.json" type="application/ld+json" />
+  </url>
+</urlset>

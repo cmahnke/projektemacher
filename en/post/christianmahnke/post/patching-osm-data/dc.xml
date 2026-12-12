@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>"Patching" OpenStreetMap data</dc:title>
+      <dc:date>2025-11-17</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/patching-osm-data</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>en</dc:language>
+      <dc:subject>Geodata</dc:subject>
+      <dc:subject>OpenStreetMap</dc:subject>
+      <dc:subject>Python</dc:subject>
+      <dc:subject>Architecture</dc:subject>
+      <dc:subject>Visualisation</dc:subject>
+      <dc:relation>https://www.wikidata.org/wiki/Q12877</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q116859588</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q107385647</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q110609581</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q935780</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q25822040</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q133818614</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q14946528</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  
