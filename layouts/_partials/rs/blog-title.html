@@ -13,7 +13,7 @@
 */ -}}
 {{- $name := . -}}
 {{- $title := $name -}}
-{{- with index site.Data.blogs $name -}}
+{{- with index hugo.Data.blogs $name -}}
   {{- with .title -}}
     {{- if reflect.IsMap . -}}
       {{- $t := index . site.Language.Lang -}}
