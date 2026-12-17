@@ -117,8 +117,8 @@ jobs:
 
       - name: Puppeteer
         run: |
-          npx puppeteer install chrome@stable
-          #npx puppeteer browsers install chrome
+          #npx puppeteer install chrome@stable
+          npx puppeteer browsers install chrome
           ./themes/projektemacher-base/scripts/github/check-js-errors.sh -i
 
       # - name: Archive links
