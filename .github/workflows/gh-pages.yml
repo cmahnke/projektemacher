@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  HUGO_VERSION: 0.170.1
+  HUGO_VERSION: 0.172.2
   DEPENDENCY_MANAGER: npm
   PYTHON_VERSION: '3.13'
 
@@ -78,7 +78,7 @@ jobs:
 
       - uses: pnpm/action-setup@v6
         with:
-          version: 9
+          version: 12
 
       - name: Generate Files
         env:
