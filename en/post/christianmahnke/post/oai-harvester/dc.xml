@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>OAI-PMH Harvester</dc:title>
+      <dc:date>2023-04-16</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/oai-harvester</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>en</dc:language>
+      <dc:subject>Data</dc:subject>
+      <dc:subject>Docker</dc:subject>
+      <dc:subject>Metadata</dc:subject>
+      <dc:relation>https://www.wikidata.org/wiki/Q2115</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q2430433</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  

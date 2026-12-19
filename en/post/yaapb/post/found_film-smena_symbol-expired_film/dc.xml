@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>This is from a film which I found inside the Smena Symbol</dc:title>
+      <dc:date>2017-07-15</dc:date>
+      <dc:identifier>https://yaapb.projektemacher.org/post/found_film-smena_symbol-expired_film</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>en</dc:language>
+      <dc:subject>Found Film</dc:subject>
+      <dc:subject>Smena Symbol</dc:subject>
+      <dc:subject>Expired Film</dc:subject>
+      <dc:source>Found Film 1</dc:source>
+      <dc:relation>https://yaapb.projektemacher.org/post/found_film-smena_symbol-expired_film/manifest.json</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  
