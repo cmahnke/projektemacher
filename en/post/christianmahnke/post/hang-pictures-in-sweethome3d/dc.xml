@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>Hang pictures in Sweet Home 3D</dc:title>
+      <dc:date>2022-11-27</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/hang-pictures-in-sweethome3d</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>en</dc:language>
+      <dc:description>A tool for hanging PDF posters in Sweet Home 3D</dc:description>
+      <dc:subject>3D</dc:subject>
+      <dc:subject>Exhibition</dc:subject>
+      <dc:subject>Blender</dc:subject>
+      <dc:relation>https://www.wikidata.org/wiki/Q1685508</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q42332</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q603967</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>Windows Remote Management</dc:title>
+      <dc:date>2026-03-04</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/windows-remote</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>de</dc:language>
+      <dc:subject>Windows</dc:subject>
+      <dc:subject>Python</dc:subject>
+      <dc:relation>https://www.wikidata.org/wiki/Q975870</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q840410</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q107386415</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q1423114</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  

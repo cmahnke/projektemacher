@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:rs="http://www.openarchives.org/rs/terms/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rs:ln rel="up" href="https://projektemacher.org/en/resourcesync.xml" />
+  <rs:md capability="capabilitylist" />
+  <url>
+    <loc>https://projektemacher.org/en/resourcelist.xml</loc>
+    <rs:md capability="resourcelist" />
+  </url>
+  <url>
+    <loc>https://projektemacher.org/en/changelist.xml</loc>
+    <rs:md capability="changelist" />
+  </url><url>
+      <loc>https://projektemacher.org/en/rs/backsteinexpressionismus/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Backsteinexpressionismus" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/blaufusstoelpel/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Blaufußtölpel" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/briefsteller/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Briefsteller" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/christianmahnke/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="ChristianMahnke.de" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/flohmarktfunde/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Flohmarktfunde" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/haesslicheplastiktiereundzeugs/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Hässliche Plastiktiere und Zeugs" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/kinderbuecher/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Kinderbücher" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/kleiderbuegel/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Kleiderbügel" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/kraehenbeisser/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Krähenbeißer" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/labs.projektemacher/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Projektemacher Labs" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/merch.projektemacher/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Projektemacher Merch" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/never-built/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Never Built Göttingen" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/ric-unknownartist/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Ric - An unknown artist" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/schriftmuster/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Vorsatzpapier" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/vintagereality/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Vintage Reality" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/vorsatzpapier/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Vorsatzpapier" />
+    </url><url>
+      <loc>https://projektemacher.org/en/rs/yaapb/capabilitylist.xml</loc>
+      <rs:md capability="capabilitylist" dc:title="Yaapb" />
+    </url>
+</urlset>
