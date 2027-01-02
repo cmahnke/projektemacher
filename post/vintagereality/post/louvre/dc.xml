@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>Louvre Paris</dc:title>
+      <dc:date>2024-02-16</dc:date>
+      <dc:identifier>https://vintagereality.projektemacher.org/post/louvre</dc:identifier>
+      <dc:type>PhysicalObject</dc:type>
+      <dc:language>de</dc:language>
+      <dc:subject>3D</dc:subject>
+      <dc:subject>Museum</dc:subject>
+      <dc:subject>stereoscopicimage</dc:subject>
+      <dc:subject>photo</dc:subject>
+      <dc:subject>Paris</dc:subject>
+      <dc:subject>Louvre</dc:subject>
+      <dc:subject>france</dc:subject>
+      <dc:coverage>2.3346566, 48.8599137</dc:coverage>
+      <dc:relation>https://vintagereality.projektemacher.org/post/louvre/manifest.json</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q1075988</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  

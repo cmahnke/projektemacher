@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>Extending Pagefind</dc:title>
+      <dc:date>2025-05-30</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/configure-pagefind</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>en</dc:language>
+      <dc:subject>Search</dc:subject>
+      <dc:subject>Pagefind</dc:subject>
+      <dc:subject>Python</dc:subject>
+      <dc:relation>https://www.wikidata.org/wiki/Q978185</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q281876</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q8811</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q364</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q29642950</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  

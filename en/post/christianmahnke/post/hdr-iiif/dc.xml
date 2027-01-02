@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>HDR IIIF</dc:title>
+      <dc:date>2024-08-18</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/hdr-iiif</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>en</dc:language>
+      <dc:description>HDR images via the IIIF Image API</dc:description>
+      <dc:subject>Light</dc:subject>
+      <dc:subject>Licht2024</dc:subject>
+      <dc:subject>DigitalImages</dc:subject>
+      <dc:subject>Digitisation</dc:subject>
+      <dc:subject>HDR</dc:subject>
+      <dc:subject>IIIF</dc:subject>
+      <dc:relation>https://christianmahnke.de/post/hdr-iiif/manifest.json</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q106239881</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q22682088</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q2985103</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q777</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q1952321</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q99738405</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  

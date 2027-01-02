@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <oai_dc:dc xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/OAI_DC.xsd">
+      <dc:title>IIIF Proxy</dc:title>
+      <dc:date>2022-01-26</dc:date>
+      <dc:identifier>https://christianmahnke.de/post/iiif-proxy</dc:identifier>
+      <dc:type>Text</dc:type>
+      <dc:language>de</dc:language>
+      <dc:description>On-the-fly Bildbearbeitung für IIIF Ressourcen</dc:description>
+      <dc:subject>IIIF</dc:subject>
+      <dc:subject>OpenCV</dc:subject>
+      <dc:subject>DigitalImages</dc:subject>
+      <dc:relation>https://www.wikidata.org/wiki/Q504453</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q152838</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q564783</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q628106</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q195076</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q62087795</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q11189</dc:relation>
+      <dc:relation>https://www.wikidata.org/wiki/Q21040628</dc:relation>
+    </oai_dc:dc>
+  </metadata>
+
+  
